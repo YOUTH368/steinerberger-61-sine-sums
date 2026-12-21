@@ -1,0 +1,119 @@
+
+namespace SineSquareTail
+open Stein61 Stein61Fourier Stein61Global Stein61AlmostEverywhere Stein61Rate
+open scoped ENNReal
+
+private theorem inner_double_summable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+    (F : ℕ → E) (hf : Summable fun i => ‖F i‖) :
+    Summable (fun z : ℕ × ℕ => ⟪F z.1, F z.2⟫_ℝ) := by
+  apply Summable.of_norm
+  exact Summable.of_nonneg_of_le (fun _ => norm_nonneg _) (fun z => norm_inner_le_norm (F z.1) (F z.2))
+    (hf.mul_of_nonneg hf (fun _ => norm_nonneg _) fun _ => norm_nonneg _)
+
+private theorem inner_tsum_eq_double_tsum {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [CompleteSpace E]
+    (F : ℕ → E) (hf : Summable fun i => ‖F i‖) :
+    ⟪∑' m, F m, ∑' m, F m⟫_ℝ =
+      ∑' z : ℕ × ℕ, ⟪F z.1, F z.2⟫_ℝ := by
+  have hF := (Summable.of_norm hf).hasSum
+  have hs := (inner_double_summable F hf).hasSum
+  have hr (m : ℕ) : HasSum (fun j => ⟪F m, F j⟫_ℝ) ⟪F m, ∑' i, F i⟫_ℝ :=
+    (innerSL ℝ (F m)).hasSum hF
+  have hl : HasSum (fun j => ⟪F j, ∑' i, F i⟫_ℝ) ⟪∑' i, F i, ∑' i, F i⟫_ℝ :=
+    (innerSLFlip ℝ (∑' i, F i)).hasSum hF
+  exact hl.unique (hs.prod_fiberwise hr)
+
+theorem centeredMoment_sq_eq_sum_inner (n : ℕ) (hn : 0 < n) :
+    (∫ x in (0:ℝ)..1, (centeredSine n x-rateLimit x)^2) =
+      ∑' z : ℕ × ℕ, ⟪centeredTermL2 n z.1, centeredTermL2 n z.2⟫_ℝ := by
+  let F : UnitL2 := ∑' m, centeredTermL2 n m
+  rw [← inner_tsum_eq_double_tsum _ (centeredTermL2_summable_norm n)]
+  change _ = ⟪F,F⟫_ℝ
+  rw [L2.inner_def, intervalIntegral.integral_of_le zero_le_one]
+  change (∫ x, (centeredSine n x-rateLimit x)^2 ∂unitMeasure) = _
+  apply MeasureTheory.integral_congr_ae
+  filter_upwards [ae_centeredError_eq_weighted_cosineTail n hn] with x hx
+  rw [hx]
+  simp [pow_two, F]
+
+def reducedA (z : ℕ × ℕ) : ℕ := (z.1+1) / (z.1+1).gcd (z.2+1)
+def reducedB (z : ℕ × ℕ) : ℕ := (z.2+1) / (z.1+1).gcd (z.2+1)
+def reducedH (z : ℕ × ℕ) : ℕ := min (reducedA z) (reducedB z)
+
+private theorem reduced_positive (z : ℕ × ℕ) : 0 < reducedA z ∧ 0 < reducedB z := by
+  unfold reducedA reducedB
+  have hg := Nat.gcd_pos_of_pos_left (z.2+1) (Nat.succ_pos z.1)
+  exact ⟨Nat.div_pos (Nat.gcd_le_left _ (Nat.succ_pos _)) hg,
+    Nat.div_pos (Nat.gcd_le_right _ (Nat.succ_pos _)) hg⟩
+
+private theorem centered_coeff (j : ℕ) : (4/Real.pi)*sineWeight j = coeff j := by
+  unfold sineWeight coeff
+  rw [div_mul_div_comm]
+  norm_num
+
+def centeredSquareConstant : ℝ :=
+  ∑' z : ℕ × ℕ, coeff z.1 * coeff z.2 * ((reducedH z:ℝ)/(2*(reducedA z:ℝ)*(reducedB z:ℝ)))
+
+/-- Explicit finite-n certificate for the actual centered sine-sum error.
+It compares n times the squared L² error to the exact arithmetic constant. -/
+theorem centeredSquare_finite_error (n : ℕ) (hn : 0 < n) :
+    |(n:ℝ)*(∫ x in (0:ℝ)..1, (centeredSine n x-rateLimit x)^2) -
+      centeredSquareConstant| ≤ 2/(Real.pi^2*n) := by
+  let A (z : ℕ × ℕ) := (reducedA z : ℝ)
+  let B (z : ℕ × ℕ) := (reducedB z : ℝ)
+  let H (z : ℕ × ℕ) := (reducedH z : ℝ)
+  have hA (z : ℕ × ℕ) : 0 < A z := by dsimp [A]; exact_mod_cast (reduced_positive z).1
+  have hB (z : ℕ × ℕ) : 0 < B z := by dsimp [B]; exact_mod_cast (reduced_positive z).2
+  have hB₁ (z : ℕ × ℕ) : 1 ≤ B z := by dsimp [B]; exact_mod_cast (reduced_positive z).2
+  have hH (z : ℕ × ℕ) : 0 < H z := by
+    have hm : 0 < reducedH z := lt_min (reduced_positive z).1 (reduced_positive z).2
+    dsimp [H]
+    exact_mod_cast hm
+  have hHA (z : ℕ × ℕ) : H z ≤ A z := by
+    dsimp [H,A]
+    exact_mod_cast (min_le_left (reducedA z) (reducedB z))
+  have hHB (z : ℕ × ℕ) : H z ≤ B z := by
+    dsimp [H,B]
+    exact_mod_cast (min_le_right (reducedA z) (reducedB z))
+  have hprod (z : ℕ × ℕ) : (H z)^2 ≤ A z*B z := by
+    rw [pow_two]
+    exact mul_le_mul (hHA z) (hHB z) (hH z).le (hA z).le
+  have hC (z : ℕ × ℕ) : |H z/(2*A z*B z)| ≤ 1/2 := by
+    rw [abs_of_nonneg (by positivity)]
+    have hAB : A z ≤ A z*B z := le_mul_of_one_le_right (hA z).le (hB₁ z)
+    have hD : 0 < 2*A z*B z := mul_pos (mul_pos (by norm_num) (hA z)) (hB z)
+    apply (div_le_div_iff₀ hD (by norm_num : (0:ℝ)<2)).2
+    nlinarith [(hHA z).trans hAB]
+  have hpos (j : ℕ) : 0 ≤ coeff j := by
+    rw [← centered_coeff]
+    exact mul_nonneg (by positivity) (sineWeight_nonneg j)
+  have hc := (weighted_error_bound coeff (fun z => H z/(2*A z*B z)) (1/2)
+    coeff_hasSum.summable hpos hC).1
+  have hnR : (0:ℝ) < n := by exact_mod_cast hn
+  have hnum (z : ℕ × ℕ) : (n:ℝ)*⟪centeredTermL2 n z.1, centeredTermL2 n z.2⟫_ℝ =
+      coeff z.1*coeff z.2*(n/(2*A z*B z)*tail (⌊(n:ℝ)/H z⌋₊+1)) := by
+    unfold centeredTermL2
+    rw [inner_smul_left, inner_smul_right, RCLike.conj_to_real, centered_coeff, centered_coeff,
+      inner_cosineTail (Nat.succ_pos z.1) (Nat.succ_pos z.2)]
+    have hfloor : ⌊(n:ℝ)/H z⌋₊ = n / reducedH z := by
+      change ⌊(n:ℝ)/(reducedH z:ℝ)⌋₊ = _
+      exact Nat.floor_div_eq_div n (reducedH z)
+    rw [hfloor]
+    dsimp only [A,B,reducedA,reducedB,reducedH]
+    ring
+  have hm := (inner_double_summable _ (centeredTermL2_summable_norm n)).mul_left (n:ℝ)
+  rw [centeredMoment_sq_eq_sum_inner n hn, ← tsum_mul_left, centeredSquareConstant,
+    ← Summable.tsum_sub hm hc]
+  have he : (∑' z : ℕ × ℕ,
+      ((n:ℝ)*⟪centeredTermL2 n z.1, centeredTermL2 n z.2⟫_ℝ -
+        coeff z.1*coeff z.2*(H z/(2*A z*B z)))) =
+      ∑' z : ℕ × ℕ, coeff z.1*coeff z.2*
+        (n/(2*A z*B z)*tail (⌊(n:ℝ)/H z⌋₊+1)-H z/(2*A z*B z)) := by
+    apply tsum_congr
+    intro z
+    rw [hnum]
+    ring
+  rw [he]
+  exact weighted_scaled_kernel_error hnR A B H hA hB hH hprod
+
+#print axioms centeredSquare_finite_error
+end SineSquareTail

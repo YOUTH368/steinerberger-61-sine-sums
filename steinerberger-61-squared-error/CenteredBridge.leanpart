@@ -1,0 +1,101 @@
+
+namespace SineSquareTail
+open Stein61 Stein61Fourier Stein61Global Stein61AlmostEverywhere Stein61Rate
+open scoped ENNReal
+
+private theorem tailPartial_cosHarmonic (a n N : ℕ) (x : ℝ) :
+    tailPartial a n N x = cosHarmonic (n+N) ((a:ℝ)*x) - cosHarmonic n ((a:ℝ)*x) := by
+  unfold tailPartial cosHarmonic
+  rw [Finset.sum_range_add]
+  rw [add_sub_cancel_left]
+  apply Finset.sum_congr rfl
+  intro k _
+  unfold wave
+  push_cast
+  rw [show x * (↑a * (↑k + ↑n + 1) * (2 * Real.pi)) =
+      2 * Real.pi * (↑a*x) * (↑n + ↑k + 1) by ring,
+    show (k:ℝ)+n+1 = ↑n+↑k+1 by ring]
+  ring
+
+theorem ae_cosineTail_eq_neg_cosTailError (m n : ℕ) :
+    (cosineTail (m+1) n : ℝ → ℝ) =ᵐ[unitMeasure]
+      fun x => -cosTailError n (((m:ℝ)+1)*x) := by
+  apply ae_cosineTail_of_pointwise (by omega)
+  change ∀ᵐ x ∂unitLebesgue, _
+  filter_upwards [a_e_positive_gaps] with x hx
+  let y := (((m:ℝ)+1)*x)
+  have h0 : 0 < circleGap y := hx m
+  have hlim : Tendsto (fun j => cosHarmonic j y) atTop
+      (𝓝 (-Real.log (2*|Real.sin (Real.pi*y)|))) := by
+    rw [abs_sin_eq_sin_circleGap]
+    exact (cosHarmonic_log_limit _ h0 (circleGap_bounds _).2).congr fun j =>
+      (cosHarmonic_circleGap j y).symm
+  have hc : Tendsto (fun N : ℕ => n+N) atTop atTop :=
+    tendsto_atTop_mono (fun i => by omega : ∀ i : ℕ, i ≤ n+i) tendsto_id
+  have hs := (hlim.comp hc).sub_const (cosHarmonic n y)
+  convert hs using 1
+  · funext N
+    simpa only [Nat.cast_add, Nat.cast_one, y, Function.comp_apply] using
+      tailPartial_cosHarmonic (m+1) n N x
+  · unfold cosTailError
+    dsimp only [y]
+    ring
+
+#print axioms ae_cosineTail_eq_neg_cosTailError
+
+theorem norm_cosineTail_le_one {a : ℕ} (ha : 0 < a) (n : ℕ) :
+    ‖cosineTail a n‖ ≤ 1 := by
+  have h := (tail_bounds (Nat.succ_pos n)).2
+  have hN : (1:ℝ) ≤ ((n+1:ℕ):ℝ) := by exact_mod_cast Nat.succ_pos n
+  have h₁ := one_div_le_one_div_of_le (by norm_num : (0:ℝ) < 1) hN
+  have hpow : (1:ℝ) ≤ ((n+1:ℕ):ℝ)^2 := by
+    calc
+      1 = (1:ℝ)^2 := by norm_num
+      _ ≤ _ := pow_le_pow_left₀ zero_le_one hN 2
+  have h₂ := one_div_le_one_div_of_le (by norm_num : (0:ℝ) < 1) hpow
+  simp only [div_one] at h₁ h₂
+  have H := norm_cosineTail_sq ha n
+  nlinarith [norm_nonneg (cosineTail a n)]
+
+def centeredTermL2 (n m : ℕ) : UnitL2 :=
+  ((4/Real.pi)*sineWeight m) • cosineTail (m+1) n
+
+theorem centeredTermL2_summable_norm (n : ℕ) :
+    Summable (fun m => ‖centeredTermL2 n m‖) := by
+  apply Summable.of_nonneg_of_le (fun _ => norm_nonneg _) _
+    (summable_sineWeight.mul_left (4/Real.pi))
+  intro m
+  have hpos := mul_nonneg (by positivity : 0 ≤ 4/Real.pi) (sineWeight_nonneg m)
+  rw [centeredTermL2, norm_smul, Real.norm_eq_abs, abs_of_nonneg hpos]
+  simpa only [mul_one] using mul_le_mul_of_nonneg_left
+    (norm_cosineTail_le_one (Nat.succ_pos m) n) hpos
+
+/-- Actual centered error as the almost-everywhere representative of the
+weighted Hilbert-space cosine tail. The measure is restricted to (0,1]. -/
+theorem ae_centeredError_eq_weighted_cosineTail (n : ℕ) (hn : 0 < n) :
+    (fun x => centeredSine n x - rateLimit x) =ᵐ[unitMeasure]
+      ((∑' m, centeredTermL2 n m : UnitL2) : ℝ → ℝ) := by
+  have hcoe : ∀ m : ℕ, (centeredTermL2 n m : ℝ → ℝ) =ᵐ[unitMeasure] fun x =>
+      ((4/Real.pi)*sineWeight m) * (-cosTailError n (((m:ℝ)+1)*x)) := by
+    intro m
+    unfold centeredTermL2
+    filter_upwards [Lp.coeFn_smul ((4/Real.pi)*sineWeight m) (cosineTail (m+1) n),
+      ae_cosineTail_eq_neg_cosTailError m n] with x h₁ h₂
+    rw [h₁]
+    change ((4/Real.pi)*sineWeight m) * (cosineTail (m+1) n) x = _
+    rw [h₂]
+  have hs : (∑' m, ‖centeredTermL2 n m‖ₑ) ≠ ∞ :=
+    tsum_enorm_ne_top_iff_summable_norm.2 (centeredTermL2_summable_norm n)
+  have hform := ae_centeredSine_error_eq_tail_series n hn
+  change (fun x => centeredSine n x - rateLimit x) =ᵐ[unitMeasure] _ at hform
+  filter_upwards [hform, Lp.coeFn_tsum hs, ae_all_iff.2 hcoe] with x h₁ h₂ h₃
+  rw [h₁,h₂]
+  trans ∑' m : ℕ, (-(4/Real.pi)) * (sineWeight m * cosTailError n (((m:ℝ)+1)*x))
+  · rw [tsum_mul_left]
+  · apply tsum_congr
+    intro m
+    rw [h₃ m]
+    ring
+
+#print axioms ae_centeredError_eq_weighted_cosineTail
+end SineSquareTail

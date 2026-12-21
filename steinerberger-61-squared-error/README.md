@@ -1,0 +1,47 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+# Harmonic sine sums: a finite-cutoff squared-error estimate
+
+Let
+
+    G_n(x) = sum_(k=1)^n (|sin(pi k x)| - 2/pi)/k,
+
+and let G be the almost-everywhere log-sine limit constructed in
+the [companion package](../steinerberger-61-cusp/README.md). Let
+a_m = 4 / [pi (4m^2 - 1)] for positive m. The constant is
+
+    C_2 = (1/2) sum_(m,l >= 1) a_m a_l gcd(m,l) / max(m,l).
+
+For every integer n >= 1,
+
+    | n integral_0^1 (G_n(x) - G(x))^2 dx - C_2 | <= 2/(pi^2 n).
+
+Thus the squared L^2 error is C_2/n with an explicit error of at most
+2/(pi^2 n^2). The endpoint is `SineSquareTail.centeredSquare_finite_error`
+in [CenteredSquareFinite.leanpart](CenteredSquareFinite.leanpart).
+Lean defines the constant using the equivalent coprime variables:
+if g=gcd(m,l), A=m/g, B=l/g, then gcd(m,l)/max(m,l)=min(A,B)/(AB).
+The integral in Lean uses Lebesgue measure restricted to (0,1],
+which is equivalent to [0,1] up to a null set.
+
+The derivation identifies the actual centered remainder with an
+absolutely norm-summable weighted series of L^2 cosine tails, and
+computes mixed correlations by matching frequencies. It then uses
+a uniform reciprocal-square tail bound. This verifies the stated
+p=2 estimate, not the p>1 weak-atom problem, sharpness of the error
+constant, or a result about locations of local minima.
+
+## Replay
+
+In this directory, run `lake update && lake exe cache get`, then
+`sh replay.sh`. Lean 4.33.1 and Mathlib commit
+`0df444a360eaa60ab8c11dca51a86af692955474` are pinned. Keep the
+companion folder next to this one: the replay hashes and reuses its
+unchanged log-sine source. The script builds fresh project imports,
+assembles the endpoint, and checks with warnings as errors. The
+endpoint uses only propext, Classical.choice, and Quot.sound.
+
+The source problem is motivated by [Steinerberger's local-minima
+paper](https://arxiv.org/abs/1610.04090). The present result is a
+global squared-error estimate for its centered sums. AI assisted
+the proof and formalization; independent replay is not journal peer
+review. Lean sources are MIT; proof prose is CC BY 4.0.
