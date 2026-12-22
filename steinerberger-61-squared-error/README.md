@@ -367,3 +367,95 @@ The scaled squared-error residual differs from D by its separately
 proved O(1/n) bound; it is not asserted to be exactly periodic.
 The full cluster set is not asserted to be an interval. All three
 new checks passed independent strict exact replay.
+
+## Uniform truncation for general p > 1
+
+[GeneralLpTail.lean](GeneralLpTail.lean) proves an actual uniform
+L^p truncation estimate for the centered error, not only a
+formal Fourier coefficient comparison. For any finite real p>1,
+n>=2, and M>=0, retain the first M elementary weighted cosine
+tails in E_{n,M}, with the same sign convention as E_n=G_n-G.
+Then
+
+    n^(1/p) ||E_n-E_{n,M}||_p
+      <= [2/(pi(2M+1))] C_p^(1/p),
+    C_p = 4(logSinRateConst+2p)^p + 2/(p-1).
+
+The constant logSinRateConst is defined in the pinned joined
+source. This controls the discarded modes uniformly in n. The
+finite-prefix local scaling and full general-p weak atom law
+are not asserted here.
+
+[GeneralPDenominator.lean](GeneralPDenominator.lean) supplies the
+exact q^(2p+1) rescaling of real power integrals and the abstract
+Banach-space profile approximation for p>=1 and q>=1; the
+coefficient error is bounded by pi^3/(270q^2). Its power-mass
+transfer theorem explicitly assumes the identification of the
+rescaled integral with the profile norm to the p-th power. This
+module alone does not identify the actual sine-limit atomic mass.
+
+## Mean of the actual oscillation
+
+[OscillationMean.lean](OscillationMean.lean) proves, for every N>=0,
+
+    -1/32 <= sum_{0<=n<N} D(n) + N C2/2 <= 0.
+
+This follows from the exact residue potential
+r(r-H)/(2H), r=n mod H, and the exact summation of the
+coefficient-weighted minimum. In particular the Cesaro mean of
+D(n) is -C2/2. The actual scaled second residual also has this
+Cesaro mean, by its separately proved vanishing difference from D.
+The uniform unaveraged partial-sum bound is for D, not for the
+actual residual itself.
+
+## Third-order scalar reciprocal-square tail
+
+[ReciprocalThird.lean](ReciprocalThird.lean) proves, with
+F=x-floor(x)-1/2, the approximation
+
+    tail(floor(x)+1) =
+       1/x + F/x^2 + (F^2-1/12)/x^3 + error,
+
+where |error| <= 7/x^4 for x>=1, and <=10/x^3 for all x>0.
+The proof telescopes the exact rational identity for
+1/t+1/(2t^2)+1/(6t^3). This is the arithmetic input to the
+third-order correction; the actual integrated third-order
+statement is not asserted by this module.
+
+All four modules passed separate source-first mathematical
+review and strict exact-source replay on the pinned versions,
+with standard axioms only.
+
+## Actual local cosine profile
+
+[GeneralLpKernel.lean](GeneralLpKernel.lean) proves that, for each
+fixed nonzero real y, the actual cosTailError n(y/n) converges to
+
+    gamma + log(2*pi*|y|) + integral_0^1 (cos(2*pi*y*t)-1)/t dt,
+
+using its continuous integrand extension at t=0. The right
+Riemann-sum error in the harmonic difference is at most
+|2*pi*y|^2/n for n>=1. The profile has the sign of cosTailError,
+the negative of the omitted cosine tail. This is a pointwise
+local limit, not the full general-p weak measure convergence.
+
+## Actual third-order oscillatory expansion
+
+[ActualThirdOrder.lean](ActualThirdOrder.lean) upgrades the
+second-order estimate of the actual integral I_n to
+
+    I_n = C2/n + D(n)/n^2 + T(n)/n^3 + o(n^-3),
+    T(n) = sum_z w_z H_z (F_z(n)^2 - 1/12),
+
+where w_z=correctionWeight, H_z=reducedH and F_z(n) is
+centeredFraction n H_z. The series defining T(n) is absolutely
+summable, dominated by the previously evaluated weighted minimum
+series. The exact mixed L2 covariance identifies the residual
+with the summed scalar third-order errors; dominated convergence
+then proves n^3(I_n-C2/n-D(n)/n^2)-T(n) tends to zero.
+This is the actual centered-sine squared integral, not a
+truncation or formal arithmetic model. No uniform O(n^-4)
+remainder or general-p weak law is asserted here.
+
+Both new modules passed strict exact-source independent review
+and replay, all printed axioms standard.
