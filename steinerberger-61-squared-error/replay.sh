@@ -37,4 +37,16 @@ run -o "$d/CosineTailShifted.olean" "$d/CosineTailShifted.lean"
 run -o "$d/WaveMulCLM.olean" "$d/WaveMulCLM.lean"
 run "$d/ShiftedTailInfinite.lean"
 run "$d/ShiftedGridArithmetic.lean"
-run "$d/ReciprocalMidpoint.lean"
+run -o "$d/ReciprocalMidpoint.olean" "$d/ReciprocalMidpoint.lean"
+run "$d/WeightedMidpoint.lean"
+run "$d/ShiftGridBounds.lean"
+{
+  printf '%s\n' 'import ReciprocalMidpoint'
+  cat "$d/FinalJoined.lean"
+  sed -n '/^set_option/,$p' WeightedMidpoint.lean
+  cat CenteredSecond.leanpart
+} > "$d/CenteredSecondJoined.lean"
+printf '%s  %s\n' 41744f23dbd8eafe69021b84a7e65e93031f4aad6b8a3c7e17f61e303958375e "$d/CenteredSecondJoined.lean" | sha256sum -c -
+run -o "$d/CenteredSecondJoined.olean" "$d/CenteredSecondJoined.lean"
+run -o "$d/Oscillation.olean" "$d/Oscillation.lean"
+run "$d/ActualOscillation.lean"

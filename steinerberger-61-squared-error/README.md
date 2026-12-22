@@ -104,3 +104,45 @@ S(x)=sum_{j>x} 1/j^2 over positive integers,
 It establishes an explicit scalar second-order error, not a
 second-order asymptotic for the actual squared norm. The new modules
 were individually source-reviewed and strictly independently replayed.
+
+## Actual second-order expansion and absence of a constant correction
+
+Write I(n)=integral_0^1 (G_n-G)^2, where G_n is the original centered
+weighted sine sum and G its actual almost-everywhere limiting function.
+Let a_m=4/[pi(4m^2-1)], g=gcd(m,l), A=m/g, B=l/g, H=min(A,B).
+For every integer n>=1 the new endpoint gives
+
+    |I(n) - C2/n - D(n)/n^2| <= K/n^3,
+    D(n) = sum_{m,l>=1} a_m a_l H^2/(2AB) ({n/H}-1/2),
+    K = (9/2) sum_{m,l>=1} a_m a_l min(m,l) < infinity,
+
+where C2 is the existing exact leading coefficient. Here braces denote
+fractional part. The finite remainder sum is justified by the summability
+of a_m sqrt(m). The arithmetic weighted estimate is in
+[WeightedMidpoint.lean](WeightedMidpoint.lean); the actual endpoint
+`centeredSquare_second_order_error` is assembled from
+[CenteredSecond.leanpart](CenteredSecond.leanpart) and the unchanged
+verified previous module (joined source SHA-256
+41744f23dbd8eafe69021b84a7e65e93031f4aad6b8a3c7e17f61e303958375e).
+
+[Oscillation.lean](Oscillation.lean) proves distinct limits along the
+factorial and factorial-plus-one subsequences for a general summable
+nonnegative weight family with integer moduli, provided one weight with
+modulus greater than one is positive. [ActualOscillation.lean](ActualOscillation.lean)
+specializes the theorem to the actual sine coefficients (the reduced
+min modulus of the pair 2,3 is 2) and proves that the actual sequence
+n^2(I(n)-C2/n) has no real limit. Thus there is no constant second term
+B/n^2 with an o(n^-2) remainder. This is an actual norm statement, not
+a weak measure expansion.
+
+[ShiftGridBounds.lean](ShiftGridBounds.lean) independently establishes
+the explicit shifted affine-grid reciprocal correlation error
+(8+6|h|)/n under its stated real-parameter and cutoff inequalities.
+The new bound is valid when 2|h|<=n. This scalar bound is not yet a
+quantitative Fourier convergence theorem for the actual squared-error
+measure.
+
+The new endpoints were source-first audited by separate reviewers
+and strictly replayed with Lean 4.33.1 / pinned Mathlib,
+standard axioms only. AI assistance was used. No absolute novelty or
+external peer-review claim is made.
