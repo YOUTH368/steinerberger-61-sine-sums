@@ -988,3 +988,34 @@ All four new exact sources were separately rebuilt from the same
 bytes by the independent reviewer, with warnings treated as errors.
 The 13 named axiom checkpoints (including both distribution limits)
 reported only propext, Classical.choice and Quot.sound.
+
+## Quantitative mass-threshold count and cutoff location (all p>1)
+
+For sufficiently large real X, with t_X = κ_p/X^(2p+1),
+[ActualAtomThresholdLocation.lean](ActualAtomThresholdLocation.lean)
+proves that there is a positive integer K such that |K−X|≤2 and
+a reduced denominator q≥1 has B_p(q)>t_X if and only if q≤K.
+The strict threshold convention is part of this conclusion.
+[TotientPrefixRate.lean](TotientPrefixRate.lean) proves the
+classical arithmetic estimate
+
+    |Φ(N)/N²−3/π²| ≤ (2+log N)/(2N)  (integer N≥1),
+
+where Φ(N)=Σ_{q≤N} φ(q), by explicit Möbius summation and rounding.
+Using the exact rational-label count in
+[ActualAtomThresholdCountRate.lean](ActualAtomThresholdCountRate.lean)
+gives, eventually as X→∞,
+
+    |#{r : B_p(den r)>t_X}/X²−3/π²|
+        ≤ [2+log(2X)+15/π²]/X.
+
+The same file proves the exact identity of complementary small-atom
+mass with the denominator tail at K. This is a quantitative form of
+the preceding sharp count asymptotic, not a finite-n weak-rate bound.
+[AtomThresholdLocation.lean](AtomThresholdLocation.lean) and
+[ThresholdPowerShift.lean](ThresholdPowerShift.lean) are independently
+verified scalar threshold-inversion and inverse-power shift
+ingredients. No optimality or priority claim is made for the
+arithmetic error. The five newly listed sources passed strict author
+and independent exact source replay, with only standard axioms at
+their printed endpoints.
