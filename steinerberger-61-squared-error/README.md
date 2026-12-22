@@ -846,13 +846,22 @@ shifted period. Nonresonant local modes have circle gap at least
 c=1/(2M); off all windows every retained mode has gap at least delta.
 
 [GeneralLpIntegralBound.lean](GeneralLpIntegralBound.lean) gives the
-power difference and integrated envelope inequalities for local
-window errors. [GeneralLpCutoffArithmetic.lean](GeneralLpCutoffArithmetic.lean)
+power difference and integrated envelope inequalities, and
+[GeneralLpLocalIntegralRate.lean](GeneralLpLocalIntegralRate.lean)
+proves the actual rescaled single-window integral error for bounded
+Lipschitz tests with nonnegative sup and Lipschitz bounds G,L and
+p>1, under the explicit separation and radius constraints. It is
+unconditional as a local estimate; no unproved global partition bound
+is used. [GeneralLpCutoffArithmetic.lean](GeneralLpCutoffArithmetic.lean)
 verifies the arithmetic choices beta=(p-1)/(5p+4), alpha=3/(5p+4),
 M=floor(n^beta), R=n^alpha and the elementary bounds for n>=32.
-The actual single-window integral module and global partition assembly
-remain separate next steps.
 All exact ingredients have been separately source-audited and strictly
 replayed. A global finite-n rate for the actual general-p measure is
 not yet asserted by this package addition; the earlier full weak limit
 remains proved independently of these quantitative ingredients.
+
+[GeneralLpCutoffAlgebra.lean](GeneralLpCutoffAlgebra.lean) independently
+checks the algebra combining the five elementary cutoff terms and the
+explicit constant once the analytic estimates are available. It is
+conditional on those estimates; the complete finite-period and
+full-measure quantitative rate are not asserted by these ingredients.
