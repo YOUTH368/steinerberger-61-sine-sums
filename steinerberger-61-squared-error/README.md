@@ -146,3 +146,44 @@ The new endpoints were source-first audited by separate reviewers
 and strictly replayed with Lean 4.33.1 / pinned Mathlib,
 standard axioms only. AI assistance was used. No absolute novelty or
 external peer-review claim is made.
+
+## Explicit arithmetic constant and resonance-pair estimate
+
+[MinSum.lean](MinSum.lean) uses nonnegative layer counting, exact
+coefficient tails and the odd Basel sum to prove that the double
+sum appearing in the remainder constant K is exactly 1/2. Thus
+the arithmetic expression K=(9/2) times that sum is 9/4.
+This separate file uses exactly the same coefficient formula; a
+dedicated wrapper replacing K in the actual L2 endpoint is the
+next integration step.
+
+[ShiftedPairSum.lean](ShiftedPairSum.lean) gives exact summability and
+reindexing of the integer shifted resonance-pair double series, and
+proves that for positive m,l,n and integer h satisfying 2|h|<=n,
+
+    |n * S(m,l,n,h) - 1_{gcd(m,l) divides h} gcd(m,l)/max(m,l)|
+       <= (8+6|h|)/n,
+
+where S is the actual sum over k,j>n with m*k-l*j=h, weighted
+by 1/(k*j). Both the no-solution and progression cases are included.
+The exact corrected source (spacing avoids a Lean notation conflict)
+passed a fresh independent modular replay. This is a resonance-pair
+theorem; the actual cosine-tested square-error measure estimate is
+not yet established here.
+
+These two files passed strict source-first independent replay under
+the pinned versions; all checked axioms are standard.
+
+### Related work
+
+The motivating local-minima problem is described by Steinerberger,
+[An amusing sequence of functions](https://arxiv.org/abs/1610.04090),
+and Cheng, Mishne and Steinerberger,
+[The Geometry of Nodal Sets and Outlier Detection](https://arxiv.org/abs/1706.01362).
+General dilated-function L2 convergence and GCD correlations are
+established background; see Aistleitner, Berkes, Seip and Weber,
+[Acta Arithmetica 168 (2015), 221–246](https://doi.org/10.4064/aa168-3-2),
+especially the [preprint](https://arxiv.org/abs/1407.5403), Section 3.
+The contribution here concerns the explicit second-order error
+for this particular centered sine family, not a new general GCD
+correlation principle or a resolution of the motivating maxima problem.
