@@ -284,3 +284,44 @@ target coefficient has absolute value <=2/pi^2, which suffices
 for the same (16+12|h|)/(pi^2*n) bound. The small-frequency
 estimate is unchanged. All five endpoint checks passed strict
 independent replay.
+
+## Actual p=2 weak atomic limit on the unit circle
+
+[ActualSquareMeasure.lean](ActualSquareMeasure.lean) defines the
+actual finite prelimit measures nu_n = n*(G_n-G)^2 dx on the unit
+interval and verifies their density, mass and integral identities.
+[SquareCircleTest.lean](SquareCircleTest.lean) formalizes the
+finite-measure complex circle test functional and passage from
+convergence on Fourier characters to all continuous circle tests.
+[ActualSquareWeak.lean](ActualSquareWeak.lean) joins the actual
+all-frequency cosine discrepancy, the two zero sine identities,
+the finite target grid measure and this density theorem:
+
+    nu_n weakly converges on R/Z to
+    sum_{m,l>=1} a_m*a_l/(2*max(m,l)) *
+      sum_{0<=r<gcd(m,l)} delta_(r/gcd(m,l)).
+
+For all continuous complex-valued functions on R/Z the tested
+integrals converge. The complex Fourier character error is at most
+(16+12|h|)/(pi^2*n) for each integer h and n>=1. This is genuine
+actual squared-error weak convergence with the specified pure atomic
+target, not a conditional covariance statement. It is neither
+total variation convergence nor a result for every exponent p>1.
+
+[SquareGridAtomBridge.lean](SquareGridAtomBridge.lean) identifies
+the exact target mass B(q) at every reduced p/q in [0,1). It
+equals the double weight sum restricted to m,l divisible by q;
+in particular it is positive and depends only on q. With the
+positive leading arithmetic constant kappa=leadSum in
+SquareRational.lean, the exact inequality is
+
+    0 <= q^5 * B(q) - kappa <= kappa/q^2.
+
+Thus the individual atom mass has an explicit denominator-five
+leading law with relative O(q^-2) error. The mass is the limiting
+measure's point mass; the absolutely continuous prelimits themselves
+have zero singleton masses. No claim about topological support being
+only rational points.
+
+All new exact modules passed separate source-first math review and
+strict identical-source independent replay with standard axioms.
