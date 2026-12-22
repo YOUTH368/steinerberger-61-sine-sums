@@ -32,3 +32,5 @@ run -o "$d/FinalJoined.olean" "$d/FinalJoined.lean"
 run "$d/Nonres.lean"
 
 run "$d/SquareRational.lean"
+
+run "$d/CosineTailShifted.lean"

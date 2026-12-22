@@ -70,3 +70,13 @@ Fourier argument for squared-error rational concentration.
 The strict independently replayed Lean theorem is solely about
 the arithmetic series. Identification of W(q) with the atom of
 the actual squared-error measure has NOT been formalized.
+
+## Finite shifted cosine covariance
+
+[CosineTailShifted.lean](CosineTailShifted.lean) extends the finite
+orthogonality calculation to an integer-frequency cosine test
+with absolute frequency at most n. It gives the two exact shifted
+resonance conditions a*k - b*j = h and a*k - b*j = -h in the
+integral of two finite cosine tails. Both indicators contribute
+when h = 0. This is a finite-cutoff result, not a claimed
+infinite-cutoff or weak measure limit.
