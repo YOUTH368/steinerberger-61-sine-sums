@@ -325,3 +325,28 @@ only rational points.
 
 All new exact modules passed separate source-first math review and
 strict identical-source independent replay with standard axioms.
+
+## Quantitative convergence for smooth tests
+
+[ActualSquareQuantitative.lean](ActualSquareQuantitative.lean) proves
+the error bound
+
+    |nu_n(psi) - mu(psi)| <=
+      [sum_h |c_h| (16+12|h|)]/(pi^2*n)
+
+for finite Fourier polynomials psi, and for continuous complex
+circle functions represented by a convergent Fourier series in
+continuous-function norm with the stated weighted absolute
+summability. [ActualSquareC2.lean](ActualSquareC2.lean) verifies the
+smooth test criterion: if continuous circle functions f,f1,f2
+provide everywhere first and second derivatives on periodic real
+lifts, twice integration by parts, Parseval and the signed Basel
+sum yield the bound
+
+    [16 |fhat(0)| + (7/pi^2)
+       sqrt((integral_0^1 |f2(x)|^2 dx)*(pi^2/3))]/(pi^2*n).
+
+This is a C2 derivative-witness criterion; no quantitative
+convergence speed is asserted for arbitrary continuous functions.
+Both new modules passed source-first independent strict Lean replay
+at the pinned versions, all formal checkpoints standard axioms.
