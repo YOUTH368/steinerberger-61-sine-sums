@@ -698,3 +698,63 @@ positive denominator mass for every reduced rational center
 and p>1. Both exact modules passed independent strict replay,
 standard axioms only. The final countable-label domination and
 weak-limit assembly remain separate.
+
+## Full actual general-p weak-circle theorem (final assembly)
+
+The preceding intermediate sections accurately delimit their own
+individual module scopes. The general-p weak convergence described
+as pending there is now completed by the final seven modules.
+
+[GeneralLpRatCount.lean](GeneralLpRatCount.lean) proves exact
+rational resonance membership using the reduced denominator and
+summability of denominator^-s over rational cycle labels for s>2
+by an injective denominator/numerator count. [ActualPCenterBound.lean](ActualPCenterBound.lean)
+proves the uniform finite-prefix profile bound for reduced a/q,
+p>1, M>=0:
+
+    integral_R |P_{M,a/q}|^p
+        <= [(2*pi/9)||K||_p]^p / q^(2p+1).
+
+[ActualPResonanceMass.lean](ActualPResonanceMass.lean) proves both
+actual center-mass convergence and the uniform denominator bound
+for any center whose resonance membership is exactly divisibility
+by q. [GeneralLpRatBridge.lean](GeneralLpRatBridge.lean) identifies
+the actual finite-cycle weak sum with the sum over the exact
+reduced rational cycle subtype, including zero weights outside
+the finite support, and proves a summable-majorant convergence
+theorem on this subtype.
+
+[ActualPUniformLimit.lean](ActualPUniformLimit.lean) assembles the
+actual uniform p-density approximation with successive prefix and
+target limits. [GeneralLpAtomLimit.lean](GeneralLpAtomLimit.lean)
+proves the finite-mode atomic target converges to the explicit
+infinite rational denominator mass series.
+
+**[ActualGeneralPWeak.lean](ActualGeneralPWeak.lean)** proves
+the actual general-p weak-circle theorem:
+
+For every finite real p>1 and every bounded continuous real
+one-periodic test function psi,
+
+    n integral_0^1 psi(x) |G_n(x)-G(x)|^p dx
+      -> sum_{r in Q∩(0,1]} psi(r) B_p(den r).
+
+The interval (0,1] is a representative of the unit circle. Here
+G_n is the original centered harmonic sine sum, G its actual
+pointwise-a.e. limiting representative, and B_p(q) is the
+actual denominator profile's p-power mass from ActualPDenominatorPlus.
+This is not a finite-mode approximation or only an abstract
+conditional theorem. All atoms are strictly positive and, for
+every fixed p>1, B_p(q)=kappa_p q^(-2p-1)+O_p(q^(-2p-3)),
+with kappa_p>0, as independently verified earlier.
+
+The final statement actual_general_p_weak_circle was checked
+in Lean 4.33.1 with the pinned Mathlib revision by two separate
+strict, identical-source replays. All final endpoints depend
+only on propext, Classical.choice and Quot.sound. The proof
+does not assert total variation convergence, the same scaling
+at p=1, unbounded-test convergence, nor that the topological
+support is only the rational points. It addresses a specific
+centered-error weak-limit/asymptotic problem, not a solution of
+every original question about local maxima of the sine sums.
+The literature distinctions documented above remain applicable.
