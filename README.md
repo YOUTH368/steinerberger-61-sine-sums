@@ -16,6 +16,8 @@ Lean proofs of cusp profiles, global limits, rational atoms and quantitative bou
 
 - [Small mass threshold exact integer denominator cutoff](steinerberger-61-squared-error/AtomThresholdExactCutoff.lean), for every real p>1 (no numerical cutoff claimed).
 
+- [Actual p=2 global strict atom mass monotonicity](steinerberger-61-squared-error/P2AtomMassGlobalMonotone.lean), both ordinary and q^5-scaled masses, and [Fourier energy / box Parseval](steinerberger-61-squared-error/P2LipschitzEnergyBoxParseval.lean).
+
 These are centered-error results associated with the sine-sum problem; they do not claim to resolve every original question about local maxima.
 
 ## Provenance

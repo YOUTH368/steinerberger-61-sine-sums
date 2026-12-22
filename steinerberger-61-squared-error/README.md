@@ -913,3 +913,26 @@ small. Equality with the threshold is excluded, as required by the strict
 inequality. This does not give a numerical δ_p or an asymptotic count of
 the atoms exceeding the threshold. Both displayed checkpoints passed
 independent exact strict Lean replay with the three standard axioms.
+
+## Global strict decrease at p=2
+
+[P2AtomMassGlobalMonotone.lean](P2AtomMassGlobalMonotone.lean) proves that
+for the actual p=2 rational grid atom masses, A(q)>A(r) and
+q^5 A(q)>r^5 A(r) for every pair of positive integers q<r.
+Here the grid labels are reduced fractions a/q in [0,1), and q=1
+is represented by 0 modulo one. The proof uses the exact positive
+gcd-reduced series and termwise strict coefficient monotonicity.
+This is global at p=2 and neither claims global monotonicity for
+arbitrary p nor changes the earlier general-p eventual result.
+All four checkpoints passed independent strict exact Lean replay.
+
+## Fourier energy and box averaging
+
+[P2LipschitzEnergyBoxParseval.lean](P2LipschitzEnergyBoxParseval.lean)
+proves a finite H1 energy bound for Lipschitz continuous periodic
+complex tests, extended to the full Fourier sum:
+Σ_h h² |fhat(h)|² ≤ L²/16. The normalized box kernel of width
+0<δ≤1 has Fourier coefficients whose squared absolute values sum
+exactly to 1/δ. Both components are actual circle Fourier statements;
+they are supporting ingredients for a sharper finite-n discrepancy.
+The five checkpoints passed independent exact strict replay.
