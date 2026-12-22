@@ -8,6 +8,7 @@ Lean proofs of cusp profiles, global limits, rational atoms and quantitative bou
 - [steinerberger-61-cusp: statement, toolchain, exact replay](steinerberger-61-cusp/README.md) · [Lean source example](steinerberger-61-cusp/ActualAtomTan.leanpart)
 
 - [Actual general-p weak-circle law (Lean final theorem)](steinerberger-61-squared-error/ActualGeneralPWeak.lean) and [full proofs/replay instructions](steinerberger-61-squared-error/README.md). For every real p>1, the centered-error p-power density multiplied by n has a pure rational-atom weak limit, with positive masses depending on reduced denominators.
+- [Sharp total rational-atom denominator tail](steinerberger-61-squared-error/ActualPRationalTailCount.lean): for every p>1, the actual target mass with denominator > Q is asymptotic to 6κ_p Q^(1−2p)/[π²(2p−1)].
 - [Explicit actual p=2 third-order expansion](steinerberger-61-squared-error/ActualThirdQuantitative.lean), with unscaled remainder O(log n/n⁴), and [quantified circle-test convergence](steinerberger-61-squared-error/ActualSquareC2.lean).
 
 These are centered-error results associated with the sine-sum problem; they do not claim to resolve every original question about local maxima.

@@ -758,3 +758,60 @@ support is only the rational points. It addresses a specific
 centered-error weak-limit/asymptotic problem, not a solution of
 every original question about local maxima of the sine sums.
 The literature distinctions documented above remain applicable.
+
+## Sharp actual total weak-atom tail for large denominators
+
+[TotientPowerTailBase.lean](TotientPowerTailBase.lean) verifies a
+uniform discrete reciprocal-power tail comparison.
+[TotientPowerConvolution.lean](TotientPowerConvolution.lean)
+establishes the absolutely convergent Mobius convolution for
+the strict totient-weighted cutoff, including the reciprocal
+zeta constant sum mu(d)/d²=6/pi².
+[TotientPowerAsymptotic.lean](TotientPowerAsymptotic.lean)
+therefore proves for s>1 the exact limit
+
+    Q^(s-1) sum_{q>Q} phi(q)/q^(s+1)
+       -> 6/[pi²(s-1)].
+
+[ActualPSharpTail.lean](ActualPSharpTail.lean) uses the already
+proved actual denominator mass estimates to show, for every
+finite real p>1, the sharp actual phi-weighted limit
+
+    Q^(2p-1) sum_{q>Q} phi(q) B_p(q)
+       -> 6 kappa_p/[pi²(2p-1)].
+
+The difference from kappa_p times the arithmetic tail is itself
+bounded explicitly by M_p Q^(-2p-1)/(2p+1), with M_p the earlier
+denominator coefficient constant.
+
+**[ActualPRationalTailCount.lean](ActualPRationalTailCount.lean)**
+proves that the denominator-q fiber in the actual rational
+circle labels has exactly phi(q) elements (q=0 empty, q=1
+the single label 1), and identifies the phi-weighted tail with
+the actual weak-limit measure's tail over rational labels whose
+denominator exceeds Q. The preceding sharp limit thus holds for
+the actual target measure, not merely for a combinatorial model.
+All five exact modules passed independent strict replay with
+standard axioms. This is an asymptotic in the denominator cutoff,
+not a finite-n weak-convergence rate.
+
+## Quantitative local kernel ingredients for general p
+
+[GeneralLpKernelRate.lean](GeneralLpKernelRate.lean) verifies the
+explicit finite-n microscopic kernel difference for n>0,
+y!=0 and |y|<=n/2:
+
+    |cosTailError_n(y/n)-K_signed(y)|
+      <= |2*pi*y|²/n + 1/n + pi*|pi*y/n|²/12.
+
+The profile K_signed uses the actual cosine-error sign convention
+in GeneralLpKernel. The bound comes from the harmonic constant,
+Riemann sum, and log-sine half-cell estimates.
+[GeneralLpUniformEnvelope.lean](GeneralLpUniformEnvelope.lean)
+proves the power envelope for the finite prefix and its limiting
+profile with no growing M-dependent coefficient, under the
+stated window separation, delta<=c and n*c>=1.
+
+Both modules passed independent strict replay. These are
+finite-n local ingredients; a global quantitative general-p
+test-function rate is not asserted by this package addition.
