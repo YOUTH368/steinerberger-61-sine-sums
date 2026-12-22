@@ -936,3 +936,24 @@ complex tests, extended to the full Fourier sum:
 exactly to 1/δ. Both components are actual circle Fourier statements;
 they are supporting ingredients for a sharper finite-n discrepancy.
 The five checkpoints passed independent exact strict replay.
+
+## Actual p=2 finite-n Lipschitz discrepancy with exponent 2/3
+
+[P2SharpLipschitzRate.lean](P2SharpLipschitzRate.lean) proves the
+actual finite-n estimate for complex continuous circle tests f,
+with Lipschitz shift constant L and integer n≥1:
+
+    |ν_n(f) − ν_∞(f)| ≤
+      [16 ‖f‖∞/π² + (2 V + 23/π²)L] n^(-2/3),
+
+where ν_n is n times the actual centered squared-error measure,
+ν_∞ the exact p=2 rational grid target, and V its total mass.
+The proof smooths by a box of width n^(-2/3), uses the Fourier
+energy bound and box Parseval to control the smoothed weighted
+Fourier coefficients, and applies the actual quantitative Fourier
+discrepancy. The eleven checkpoints passed independent exact strict
+Lean replay with only standard axioms. This is an improvement in
+the upper bound, not a proof of optimality of exponent 2/3.
+The exact joined module includes the H1/box source internally and
+is compiled separately from P2LipschitzEnergyBoxParseval.lean;
+do not co-import the two declarations under the same namespace.

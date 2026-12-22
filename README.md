@@ -18,6 +18,8 @@ Lean proofs of cusp profiles, global limits, rational atoms and quantitative bou
 
 - [Actual p=2 global strict atom mass monotonicity](steinerberger-61-squared-error/P2AtomMassGlobalMonotone.lean), both ordinary and q^5-scaled masses, and [Fourier energy / box Parseval](steinerberger-61-squared-error/P2LipschitzEnergyBoxParseval.lean).
 
+- **[Actual p=2 Lipschitz discrepancy rate O(n^(-2/3))](steinerberger-61-squared-error/P2SharpLipschitzRate.lean)**, all integer n≥1, explicit bound on complex continuous Lipschitz circle tests, against the actual rational grid weak limit; exponent optimality is not asserted.
+
 These are centered-error results associated with the sine-sum problem; they do not claim to resolve every original question about local maxima.
 
 ## Provenance
