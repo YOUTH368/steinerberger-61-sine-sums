@@ -80,3 +80,27 @@ resonance conditions a*k - b*j = h and a*k - b*j = -h in the
 integral of two finite cosine tails. Both indicators contribute
 when h = 0. This is a finite-cutoff result, not a claimed
 infinite-cutoff or weak measure limit.
+
+## Infinite shifted correlation and arithmetic refinement
+
+[WaveMulCLM.lean](WaveMulCLM.lean) implements bounded multiplication
+by an integer-frequency cosine on the actual L2 space, identifying
+its tested correlation with an iterated series. [ShiftedTailInfinite.lean](ShiftedTailInfinite.lean)
+evaluates the terms of this actual infinite correlation using the
+two shifted resonance conditions for |h| <= n. The series is iterated;
+no exchange of arbitrary infinite sums or quantitative limit is claimed.
+
+[ShiftedGridArithmetic.lean](ShiftedGridArithmetic.lean) identifies
+integer solutions to m*k-l*j=h by the gcd divisibility condition,
+describes the common-frequency progression modulo lcm(m,l), and
+equates the two cutoff inequalities to a single strict cutoff.
+
+[ReciprocalMidpoint.lean](ReciprocalMidpoint.lean) refines the
+unshifted reciprocal-square tail: for every real x>0, with
+S(x)=sum_{j>x} 1/j^2 over positive integers,
+
+    |S(x) - 1/x - (x-floor(x)-1/2)/x^2| <= 9/x^3.
+
+It establishes an explicit scalar second-order error, not a
+second-order asymptotic for the actual squared norm. The new modules
+were individually source-reviewed and strictly independently replayed.

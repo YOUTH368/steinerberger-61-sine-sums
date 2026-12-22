@@ -33,4 +33,8 @@ run "$d/Nonres.lean"
 
 run "$d/SquareRational.lean"
 
-run "$d/CosineTailShifted.lean"
+run -o "$d/CosineTailShifted.olean" "$d/CosineTailShifted.lean"
+run -o "$d/WaveMulCLM.olean" "$d/WaveMulCLM.lean"
+run "$d/ShiftedTailInfinite.lean"
+run "$d/ShiftedGridArithmetic.lean"
+run "$d/ReciprocalMidpoint.lean"
