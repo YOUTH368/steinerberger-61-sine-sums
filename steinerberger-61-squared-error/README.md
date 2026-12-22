@@ -1042,3 +1042,34 @@ measure, not the finite-n weak convergence rate. The constants in
 the error bound are not asserted optimal. This exact source passed
 strict author compilation and independent source replay with
 only standard axioms at both named checkpoints.
+
+## Adaptive quantitative weak error over the full circle
+
+[GeneralPAdaptiveActualRate.lean](GeneralPAdaptiveActualRate.lean) proves,
+for every real p>1, p≠2, the following full finite-n estimate. Let G_n be
+the centered sine sum, let G be its limiting representative, and set
+μ_p to the rational atomic law constructed above. There is C_p>0 such
+that for every n≥2 and every bounded real one-periodic Lipschitz test ψ,
+with sup norm at most G₀ and Lipschitz constant at most L,
+
+    | n∫₀¹ ψ(x)|G_n(x)−G(x)|^p dx − ∫ψ dμ_p |
+      ≤ C_p (G₀+L) n^{−(p−1)/p}.
+
+The precise Lean endpoint uses the actual rational atom series rather
+than an abstract probability measure. The adaptive resonance windows,
+local weighted profile, exterior error and omitted center tail are all
+connected to the actual sine sum; no extra analytic model hypothesis
+remains. The p=2 case is independently covered by the previously
+verified O(n^(−2/3)) result, not by this module. No sharpness is claimed.
+The exact dependency modules are compiled in topological order by replay.sh;
+all SHA256SUMS entries and the reconstructed CenteredSecondJoined source
+are checked before the relevant compilation.
+
+Independent exact source replay: the full endpoint
+`SineSquareTail.actual_general_p_adaptive_rate` and nine supporting printed
+checkpoints compiled with Lean 4.33.1, the pinned Mathlib revision,
+`-j1 -DElab.async=false -DwarningAsError=true`. All ten checkpoints use
+only propext, Classical.choice and Quot.sound. The independent review matched
+the stated finite-n inequality, including small n and the actual rational
+target. This is machine verification and independent AI-assisted review,
+not human peer review.
