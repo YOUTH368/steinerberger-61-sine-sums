@@ -900,3 +900,16 @@ error constant. In particular the actual masses are eventually
 strictly decreasing at integer denominators. The result does not
 assert monotonicity over the entire range or a derivative sign for
 all real q. Both endpoints passed strict exact independent replay.
+
+## Exact denominator cutoff at small atom-mass thresholds
+
+[AtomThresholdExactCutoff.lean](AtomThresholdExactCutoff.lean) proves that for
+every real p>1 there exists δ_p>0 such that, for each 0<t<δ_p, a finite
+integer K satisfies B_p(q)>t if and only if 1<=q<=K (q a positive integer).
+This concerns the actual target rational atom masses, not a surrogate.
+The proof combines positivity, eventual strict decrease and decay to zero;
+a finite exceptional initial set is handled by choosing δ_p sufficiently
+small. Equality with the threshold is excluded, as required by the strict
+inequality. This does not give a numerical δ_p or an asymptotic count of
+the atoms exceeding the threshold. Both displayed checkpoints passed
+independent exact strict Lean replay with the three standard axioms.
