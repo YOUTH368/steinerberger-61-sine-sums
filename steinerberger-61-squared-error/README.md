@@ -815,3 +815,44 @@ stated window separation, delta<=c and n*c>=1.
 Both modules passed independent strict replay. These are
 finite-n local ingredients; a global quantitative general-p
 test-function rate is not asserted by this package addition.
+
+## Explicit error for the actual rational denominator tail
+
+[TotientPowerErrorPointwise.lean](TotientPowerErrorPointwise.lean)
+provides the finite-cutoff small and large divisor error estimates.
+[ActualPRationalTailErrorCombined.lean](ActualPRationalTailErrorCombined.lean)
+uses them with the actual rational label-count theorem to quantify the
+preceding sharp tail law. For p>1 and integer Q>=1, with the prior
+positive profile constant kappa_p and denominator error constant M_p,
+
+    |sum_{den(r)>Q} B_p(den(r)) - 6 kappa_p Q^(1-2p)/[pi²(2p-1)]|
+      <= kappa_p Q^(-2p) [2+log Q+2/(2p-1)]
+         + M_p Q^(-2p-1)/(2p+1).
+
+The sum is over the actual rational labels of the circle, not finite-n
+sample values. Both exact modules were independently source-audited
+and strictly replayed with only standard axioms.
+
+## Quantitative finite-prefix proof ingredients
+
+[GeneralLpPrefixRate.lean](GeneralLpPrefixRate.lean) gives the explicit
+local pointwise finite-prefix difference and
+[GeneralLpEnvelopeIntegrals.lean](GeneralLpEnvelopeIntegrals.lean)
+computes the scalar envelope integral and tail. The rational-window
+geometry is [GeneralLpQuantGeometry.lean](GeneralLpQuantGeometry.lean):
+for M positive, the at most M² actual centers are separated by at least
+M^-2, and windows of radius delta=1/(8 M²) are disjoint and inside a
+shifted period. Nonresonant local modes have circle gap at least
+c=1/(2M); off all windows every retained mode has gap at least delta.
+
+[GeneralLpIntegralBound.lean](GeneralLpIntegralBound.lean) gives the
+power difference and integrated envelope inequalities for local
+window errors. [GeneralLpCutoffArithmetic.lean](GeneralLpCutoffArithmetic.lean)
+verifies the arithmetic choices beta=(p-1)/(5p+4), alpha=3/(5p+4),
+M=floor(n^beta), R=n^alpha and the elementary bounds for n>=32.
+The actual single-window integral module and global partition assembly
+remain separate next steps.
+All exact ingredients have been separately source-audited and strictly
+replayed. A global finite-n rate for the actual general-p measure is
+not yet asserted by this package addition; the earlier full weak limit
+remains proved independently of these quantitative ingredients.
