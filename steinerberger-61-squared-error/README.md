@@ -547,3 +547,90 @@ H_n<=1+log n estimate gives O(log n/n⁴) as n tends to infinity.
 No sharpness of this upper bound or uniform O(n⁻⁴) without the
 logarithm is claimed. ActualThirdQuantitative passed source-first
 independent strict exact replay with only the standard axioms.
+
+## Local weak limits for finite prefixes at general p > 1
+
+[GeneralLpWindow.lean](GeneralLpWindow.lean) proves, for every
+finite prefix M, real p>1, bounded continuous real test psi, and
+fixed real center r, the local window limit
+
+    n integral_{r-delta}^{r+delta} psi(x)|E_{n,M}(x)|^p dx
+       -> psi(r) integral_R |P_{M,r}(y)|^p dy,
+
+whenever the explicit localWindowSeparation M r delta c
+condition holds (delta,c>0). It proves a global integrable
+dominating envelope for the microscopic variable on expanding
+windows and uses exact affine substitution. The separation
+condition puts every resonant dilated window inside a half-cell
+and keeps the nonresonant gaps bounded from zero.
+
+[GeneralLpWindowSeparation.lean](GeneralLpWindowSeparation.lean)
+proves existence of such positive delta,c for every finite M
+and every real center r, and preservation upon shrinking delta.
+Thus the local limit holds on sufficiently small windows
+without an extra mathematical existence hypothesis.
+
+[GeneralLpPartition.lean](GeneralLpPartition.lean) proves the
+finite disjoint-window assembly plus the vanishing normalized
+integral away from all prefix resonance centers. Its conditional
+finite partition theorem explicitly requires separation,
+containment, disjointness, a uniform positive gap on the
+complement, and integrability of the tested functions. These
+hypotheses still need to be discharged for a period of the
+actual finite prefix. The full infinite-prefix weak law is not
+asserted.
+
+## Actual scalar kernel denominator masses
+
+[ActualPDenominatorPlus.lean](ActualPDenominatorPlus.lean) applies
+the generic L^p profile theorem to the previously established
+actual cosTailErrorProfile, proving the explicit denominator
+mass asymptotic with positive leading kappa_p for every p>1.
+Every denominator mass B_p(q) is strictly positive for real
+q>=1 (in particular every integer denominator). Positivity
+uses the actual logarithmic upper bound of the scalar profile
+for y>0, a finite coefficient-weighted logarithmic moment
+and a nonempty interval where each weighted profile is
+negative. This identifies actual profile masses but does not
+yet identify them as the full general-p weak limit.
+
+All four modules passed strict exact independent replay with
+standard axioms only.
+
+[GeneralPDensityComparison.lean](GeneralPDensityComparison.lean)
+proves for arbitrary real L^p functions f,g, p>1 (no restriction
+to finite measure),
+
+    integral ||f|^p-|g|^p|
+      <= p (integral |f-g|^p)^(1/p)
+           (integral (|f|+|g|)^p)^((p-1)/p).
+
+The pointwise power inequality and Holder's inequality prove this
+L¹ density estimate including integrability. It is the stability
+ingredient needed for transfer from a finite Fourier prefix to
+the actual infinite series.
+
+[GeneralPKernelTailPlus.lean](GeneralPKernelTailPlus.lean) extends
+the generic tail result by the absolute discrepancy estimate
+
+    sum_{q>Q} phi(q) |B_p(q)-kappa_p/q^(2p+1)|
+      <= M_p Q^(-2p-1)/(2p+1),
+
+with M_p the explicit coefficient in GeneralPKernelProfile, for
+finite p>=1 and integer Q>=1. This is separate from the actual
+identification of weak-limit atoms; it does not assert a sharp
+totient leading asymptotic. It preserves earlier declarations
+from GeneralPKernelTail; compile those modules separately rather
+than importing both into the same file. Both modules passed
+exact independent strict replay.
+
+[GeneralLpGeometry.lean](GeneralLpGeometry.lean) explicitly
+enumerates the finite resonant centers on a bounded interval
+using integer resonance grids. For nonresonant endpoints, it
+proves there are common sufficiently small mutually disjoint
+local windows around all centers, with the required positive
+separations and a uniformly positive gap on the remaining
+region. Empty prefixes/center lists are included. This
+discharges the geometric conditions of GeneralLpPartition;
+integrability and finite-prefix limit assembly are distinct
+steps. Exact independent strict replay passed all four checks.
