@@ -12,6 +12,8 @@ Lean proofs of cusp profiles, global limits, rational atoms and quantitative bou
 - [Explicit error bound for the same actual denominator tail](steinerberger-61-squared-error/ActualPRationalTailErrorCombined.lean) and [quantitative rational-window ingredients](steinerberger-61-squared-error/GeneralLpLocalIntegralRate.lean) for bounded Lipschitz tests.
 - [Explicit actual p=2 third-order expansion](steinerberger-61-squared-error/ActualThirdQuantitative.lean), with unscaled remainder O(log n/n⁴), and [quantified circle-test convergence](steinerberger-61-squared-error/ActualSquareC2.lean).
 
+- **[Actual finite-n general-p Lipschitz weak rate](steinerberger-61-squared-error/GeneralLpLipschitzRate.lean)**: every real p>1 and n>=32, explicit K_p(G+L)n^(-(p-1)/(5p+4)) for the actual centered-error measure tested against bounded real Lipschitz periodic functions. [Eventual strict decrease](steinerberger-61-squared-error/AtomMassMonotone.lean) of the actual rational denominator masses, with explicit sufficient hypotheses.
+
 These are centered-error results associated with the sine-sum problem; they do not claim to resolve every original question about local maxima.
 
 ## Provenance

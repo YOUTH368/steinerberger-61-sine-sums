@@ -865,3 +865,38 @@ checks the algebra combining the five elementary cutoff terms and the
 explicit constant once the analytic estimates are available. It is
 conditional on those estimates; the complete finite-period and
 full-measure quantitative rate are not asserted by these ingredients.
+
+## Complete actual general-p effective weak law
+
+**[GeneralLpLipschitzRate.lean](GeneralLpLipschitzRate.lean)** now proves the
+complete finite-n estimate for the actual centered harmonic sine error.
+For all real p>1, integers n>=32, real continuous period-one tests ψ with
+|ψ|<=G and Lipschitz constant L>=0,
+
+    |n ∫_0^1 ψ(x)|G_n(x)-G(x)|^p dx - ∑_{r∈Q/Z} ψ(r) B_p(den r)|
+       <= K_p (G+L) n^(-(p-1)/(5p+4)).
+
+The target is the actual rational weak measure from ActualGeneralPWeak,
+not a finite-prefix approximation. Write B=2/π, c0=2π²+2+log(2π),
+S=4(c0+2p)^p+2/(p-1), U=B S^(1/p), K=1+4π²+π³/12,
+C=p B^p(K+2). The explicit K_p equals
+C(2+S)+B^p S+4B^p/(p-1)+(8B)^p+2pU(3U)^(p-1).
+The proof assembles the exact disjoint-window finite-period integral,
+uniform finite-prefix transfer on both sides, and optimizes the cutoff
+M=floor(n^((p-1)/(5p+4))), R=n^(3/(5p+4)).
+The exponent is not claimed optimal or uniform in p. No p=1 claim,
+arbitrary-continuous effective rate, or total variation convergence.
+The exact joined module embeds a separate copy of the cutoff algebra:
+it is compiled independently from GeneralLpCutoffAlgebra, not
+co-imported with it. All six named checkpoints passed strict exact
+source independent replay using only standard axioms.
+
+## Eventual strict decrease of the denominator mass
+
+[AtomMassMonotone.lean](AtomMassMonotone.lean) proves for p>1 and real
+q>=1 that B_p(q+1)<B_p(q) if M_p/q²<=κ_p/2 and
+4M_p<κ_p(2p+1)q, where M_p is the earlier explicit denominator
+error constant. In particular the actual masses are eventually
+strictly decreasing at integer denominators. The result does not
+assert monotonicity over the entire range or a derivative sign for
+all real q. Both endpoints passed strict exact independent replay.
