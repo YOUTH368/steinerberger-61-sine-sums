@@ -133,3 +133,4 @@ run -o "$d/ActualAtomThresholdLocation.olean" "$d/ActualAtomThresholdLocation.le
 run -o "$d/TotientPrefixRate.olean" "$d/TotientPrefixRate.lean"
 run -o "$d/ThresholdPowerShift.olean" "$d/ThresholdPowerShift.lean"
 run -o "$d/ActualAtomThresholdCountRate.olean" "$d/ActualAtomThresholdCountRate.lean"
+run -o "$d/ActualAtomThresholdMassRate.olean" "$d/ActualAtomThresholdMassRate.lean"

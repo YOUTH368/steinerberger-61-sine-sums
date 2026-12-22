@@ -24,6 +24,8 @@ Lean proofs of cusp profiles, global limits, rational atoms and quantitative bou
 
 - [Explicit actual mass-threshold count error](steinerberger-61-squared-error/ActualAtomThresholdCountRate.lean): for every p>1, eventual normalized count error at most [2+log(2X)+15/π²]/X, with [actual exact denominator cutoff](steinerberger-61-squared-error/ActualAtomThresholdLocation.lean) satisfying |K−X|≤2.
 
+- [Explicit complementary small-atom mass error (all p>1)](steinerberger-61-squared-error/ActualAtomThresholdMassRate.lean): eventual normalized O_p(log X/X) estimate with explicit constants, including atoms exactly at the threshold.
+
 These are centered-error results associated with the sine-sum problem; they do not claim to resolve every original question about local maxima.
 
 ## Provenance

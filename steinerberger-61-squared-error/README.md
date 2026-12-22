@@ -1019,3 +1019,26 @@ ingredients. No optimality or priority claim is made for the
 arithmetic error. The five newly listed sources passed strict author
 and independent exact source replay, with only standard axioms at
 their printed endpoints.
+
+## Explicit complementary small-atom mass error (all p>1)
+
+[ActualAtomThresholdMassRate.lean](ActualAtomThresholdMassRate.lean)
+gives the corresponding quantitative result for the complementary
+small-atom mass, including equality at the threshold. Set
+β=2p−1>0, κ=κ_p, M=actualDenominatorErrorConst(p), and
+c=6κ/(π²β). Write H_p(X) for the total mass of actual rational circle
+atoms of individual mass at most κ/X^(2p+1). Eventually as X→∞,
+
+    |X^β H_p(X) − c| ≤
+       κ 2^(β+1)/X · [2+log(2X)+2/β]
+       + M 2^(β+2)/[(β+2)X²]
+       + c · 2β 2^(β+1)/X.
+
+In particular the normalized error is O_p(log X/X). The proof
+uses the actual integer cutoff |K−X|≤2, the explicit denominator
+tail bound, and the independently checked inverse-power shift
+estimate on [1/2,2]. The theorem concerns the limiting atomic
+measure, not the finite-n weak convergence rate. The constants in
+the error bound are not asserted optimal. This exact source passed
+strict author compilation and independent source replay with
+only standard axioms at both named checkpoints.
