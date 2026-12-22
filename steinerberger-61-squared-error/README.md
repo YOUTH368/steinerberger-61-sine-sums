@@ -677,3 +677,24 @@ All three modules passed source-first independent strict exact
 replay with standard axioms only. Full general-p weak-circle
 convergence still requires the infinite-prefix target
 identification and assembly.
+
+## Actual full center masses and rational denominator identification
+
+[ActualPCenterMass.lean](ActualPCenterMass.lean) establishes, for
+every fixed real center r and finite p>1, that the p-th power
+mass of its finite-prefix microscopic profile converges to the
+actual complete resonant weighted series mass as M tends to
+infinity. It identifies the almost-everywhere scalar series
+with the L^p Banach-space limit via absolute norm summability.
+
+[ActualPRationalMass.lean](ActualPRationalMass.lean) proves that at
+a reduced natural fraction a/q, q>0, the resonant modes
+are precisely multiples of q (positive frequency m+1).
+The actual full signed center profile is the negative of the
+denominator-q profile by exact injective series reindexing,
+and therefore its absolute p-th power mass is B_p(q). Thus
+finite center profile masses converge to the actual strictly
+positive denominator mass for every reduced rational center
+and p>1. Both exact modules passed independent strict replay,
+standard axioms only. The final countable-label domination and
+weak-limit assembly remain separate.
