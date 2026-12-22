@@ -223,3 +223,64 @@ denominator divides the grid size). These are the limit functional's
 arithmetic ingredients, not yet a Dirac-measure representation or
 convergence of the actual sine errors. Exact independent strict replay
 and mathematical review passed, four standard-axiom checkpoints.
+
+## Actual error: exact extrema and explicit remainder; quantitative cosine modes
+
+[ExactRemainder.lean](ExactRemainder.lean) identifies the actual
+previous remainder constant with the exact arithmetic value 9/4,
+then proves, for every n>=1,
+
+    |I(n)-C2/n-D(n)/n^2| <= 9/(4*n^3).
+
+This is an explicit bound, not a claim that 9/4 is the smallest
+possible bound. [ActualOscillationExtrema.lean](ActualOscillationExtrema.lean)
+proves the actual scaled second residual R(n)=n^2(I(n)-C2/n)
+has exact real liminf -W/2 and limsup W/2-C2, where
+W=sum_{m,l>=1} a_m a_l min(m,l)/(2 max(m,l)) and C2 is the
+existing exact leading constant. Equivalently its extremal values are
+the convergent sums of the actual correction weights times -1/2
+and (1/2-1/H). This transfers the generic extremal subsequences
+to the true centered-sine-square integral. It does not identify
+the full cluster set.
+
+[ShiftedCovarianceWrapper.lean](ShiftedCovarianceWrapper.lean) connects
+the shifted resonance-pair bound to the actual unweighted cosine-tail
+tested correlation. [ActualFourierError.lean](ActualFourierError.lean)
+then uses the actual weighted L2 representative to prove for
+n>=1 and integer h with 2|h|<=n,
+
+    |n integral_0^1 (G_n-G)^2 cos(2*pi*h*x) dx - F(h)|
+      <= (16+12|h|)/(pi^2*n),
+
+where F(h)=sum_{m,l>=1} a_m a_l gcd(m,l)/(2 max(m,l))
+over pairs whose gcd divides h. The theorem here has the stated
+frequency range. [SquareGridMeasure.lean](SquareGridMeasure.lean)
+independently realizes the generic bounded grid test functional
+as a finite countable sum of Dirac measures; computes its mass
+at any reduced rational p/q in [0,1); and proves concentration
+on rational points. This is not a statement about the closed
+topological support. The full weak convergence of the actual
+squared-error measures to the grid measure is still separate.
+
+These exact five modules passed source-first independent mathematical
+review and strict same-byte replay on pinned Lean/Mathlib, using
+standard axioms only.
+
+[ActualSineReflection.lean](ActualSineReflection.lean) proves that
+the sine-tested actual squared error vanishes by reflection about
+1/2, for integer frequencies. The same exact source was independently
+strictly replayed. This complements the cosine estimate; the passage
+to arbitrary continuous tests is still separate.
+
+[SquareGridSine.lean](SquareGridSine.lean) additionally proves exact
+zero sine modes for the finite grids and their weighted test functional.
+These roots-of-unity identities passed separate independent strict
+replay; they do not alone prove weak convergence.
+
+[ActualFourierAll.lean](ActualFourierAll.lean) extends the quantitative
+actual cosine-mode estimate to **every integer h and every n>=1**:
+when 2|h|>n, the actual total scaled mass is <=4/pi^2 and the
+target coefficient has absolute value <=2/pi^2, which suffices
+for the same (16+12|h|)/(pi^2*n) bound. The small-frequency
+estimate is unchanged. All five endpoint checks passed strict
+independent replay.
