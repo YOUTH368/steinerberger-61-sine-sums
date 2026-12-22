@@ -27,3 +27,6 @@ done
 } > "$d/CenteredSquareJoined.lean"
 printf '%s  %s\n' eefc3f852f0718a3d2794caef7937d345c971baf9000fbe725a8cae9d6cdd0cf "$d/CenteredSquareJoined.lean" | sha256sum -c -
 run "$d/CenteredSquareJoined.lean"
+cp "$d/CenteredSquareJoined.lean" "$d/FinalJoined.lean"
+run -o "$d/FinalJoined.olean" "$d/FinalJoined.lean"
+run "$d/Nonres.lean"

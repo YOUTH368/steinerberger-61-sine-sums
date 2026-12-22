@@ -45,3 +45,14 @@ paper](https://arxiv.org/abs/1610.04090). The present result is a
 global squared-error estimate for its centered sums. AI assisted
 the proof and formalization; independent replay is not journal peer
 review. Lean sources are MIT; proof prose is CC BY 4.0.
+
+## Nonresonant moving arguments
+
+[Nonres.lean](Nonres.lean) proves `cosine_tail_nonresonant`: for
+any real sequence z_n tending to x with sin(pi x) nonzero, the
+signed finite cosine harmonic sum plus log(2 |sin(pi z_n)|)
+tends to zero. The proof gives an eventual O(1/(n+1)) estimate
+along the sequence. The exact 1849-byte module was independently
+source-reviewed and strictly replayed with standard axioms only.
+It does not establish the resonant scaling limit or the general
+p > 1 atomic law.
