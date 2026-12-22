@@ -56,3 +56,17 @@ along the sequence. The exact 1849-byte module was independently
 source-reviewed and strictly replayed with standard axioms only.
 It does not establish the resonant scaling limit or the general
 p > 1 atomic law.
+
+## Candidate rational-point weight coefficients
+
+[SquareRational.lean](SquareRational.lean) proves summability,
+strict positivity of the leading constant, and relative bounds
+on the arithmetic series W(q) for each real q >= 1:
+
+    C <= q^5 W(q) <= (1 + 1/(4q^2-1))^2 C.
+
+This is the candidate denominator weight derived by a paper-only
+Fourier argument for squared-error rational concentration.
+The strict independently replayed Lean theorem is solely about
+the arithmetic series. Identification of W(q) with the atom of
+the actual squared-error measure has NOT been formalized.
