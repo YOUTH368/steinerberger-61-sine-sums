@@ -187,3 +187,39 @@ especially the [preprint](https://arxiv.org/abs/1407.5403), Section 3.
 The contribution here concerns the explicit second-order error
 for this particular centered sine family, not a new general GCD
 correlation principle or a resolution of the motivating maxima problem.
+
+## Exact generic oscillation extrema and paired resonance estimate
+
+[OscillationExtrema.lean](OscillationExtrema.lean) strengthens the
+generic weighted fractional-part oscillator from nonconvergence to
+exact real liminf and limsup for any summable nonnegative weights w
+and positive integer moduli H:
+
+    liminf D(n) = -sum w/2,
+    limsup D(n) = sum w*(1/2 - 1/H).
+
+The lower and upper limits follow from universal bounds and the
+factorial and factorial-minus-one subsequences, respectively.  The
+actual residual has an explicit O(1/n) distance to its correction
+sequence as proved above.  A dedicated actual liminf/limsup wrapper
+is a separate integration step, rather than a claim that this generic
+file alone states the actual sine residual theorem.
+
+[ShiftedPairCombined.lean](ShiftedPairCombined.lean) combines the
+two exact shifted resonance sums with shifts h and -h, including
+the repeated term at h=0. Its scaled error compared with the
+gcd-divisibility target gcd/(2*max) is bounded by (4+3|h|)/n
+for positive m,l,n and 2|h|<=n. The connection to the actual
+cosine-tested covariance and weighted error measure remains separate.
+
+Both exact new modules passed independent mathematical review and
+strict modular replay at the pinned versions; standard axioms only.
+
+[SquareGridTarget.lean](SquareGridTarget.lean) separately formalizes a
+generic summable nonnegative double-grid bounded test functional. It
+proves the finite signed cosine grid sum, the associated gcd-divisibility
+Fourier coefficient, and the reduced-rational grid indicator (one iff its
+denominator divides the grid size). These are the limit functional's
+arithmetic ingredients, not yet a Dirac-measure representation or
+convergence of the actual sine errors. Exact independent strict replay
+and mathematical review passed, four standard-axiom checkpoints.
