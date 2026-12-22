@@ -459,3 +459,91 @@ remainder or general-p weak law is asserted here.
 
 Both new modules passed strict exact-source independent review
 and replay, all printed axioms standard.
+
+## Finite-prefix blow-up and actual limiting kernel integrability
+
+[GeneralLpLocalProfile.lean](GeneralLpLocalProfile.lean) identifies
+the pointwise microscopic limit of each finite Fourier prefix:
+for any fixed real center r and y != 0, only those frequencies
+m with (m+1)r an integer survive at r+y/n, and their limit is
+the original negative coefficient times the scalar profile at
+(m+1)y. No resonance assumption on r is needed.
+
+[GeneralLpEnvelope.lean](GeneralLpEnvelope.lean) proves that the
+actual scalar limiting profile K is in L^p(R) for every finite
+real p>1, by the pointwise bounds for y != 0
+
+    |K(y)|^p <= (logSinRateConst+2p)^p |y|^(-1/2), 0<|y|<=1,
+    |K(y)|^p <= |y|^(-p),  |y|>1.
+
+The single point y=0 does not affect integrability. This verifies
+the kernel needed for general-p analysis.
+
+[GeneralPKernelProfile.lean](GeneralPKernelProfile.lean) removes
+the abstract norm-identification premise from GeneralPDenominator
+for every real L^p(R) kernel (finite p>=1). The actual generic
+profile sums are in L^p and coincide almost everywhere with
+their Hilbert/Banach-space series. For any q>=1, writing
+C=||K||_p, B_p(q) for the mass of the denominator-q profile,
+and kappa_p for its squared-frequency limiting weighted profile
+mass, it proves
+
+    |B_p(q)-kappa_p/q^(2p+1)|
+       <= [p(2*pi*C/9)^(p-1) pi^3 C/270] / q^(2p+3).
+
+Here "mass" means the integral of the p-th power of the absolute
+value; no positivity of kappa_p or actual weak limit is required
+by the generic theorem.
+
+[TruncatedMinSum.lean](TruncatedMinSum.lean) supplies a harmonic
+bound for the third-order residual's truncated-minimum sum:
+for n>=1, f_n(k)=k min(1,k/n) and H_n=sum_{k=1}^n 1/k,
+
+    sum_{m,l>=1} a_m a_l f_n(min(m,l)) <= (8 H_n+4)/(pi^2 n).
+
+The exact weighted layer-cake identity uses the coefficient
+tail, and the bounds for increments below and above n. This is
+a standalone arithmetic majorant.
+
+All four exact modules passed source-first independent strict
+replay with standard axioms. The full general-p weak atom law
+is still not asserted.
+
+## Third-order oscillation: exact upper limit and no constant
+
+[ThirdOscillationExtrema.lean](ThirdOscillationExtrema.lean)
+defines S=sum_z w_z H_z and proves -S/12<=T(n)<=S/6.
+The subsequence n=k! has T(n)→S/6, while n=k!-1 has a strictly
+smaller explicit limit (witness H=2). Because the actual scaled
+third-order residual differs from T(n) by a sequence tending
+to zero, the actual third-order scaled remainder
+n^3(I_n-C2/n-D(n)/n^2) has no finite limit and its exact
+limsup is S/6. No exact liminf is asserted. Six exact checkpoints
+passed independent strict replay, standard axioms only.
+
+[GeneralPKernelTail.lean](GeneralPKernelTail.lean) further proves
+summability of the totient-weighted generic denominator masses
+and the explicit tail for Q>=1,
+
+    sum_{q>Q} phi(q) B_p(q)
+       <= ((2*pi/9)||K||_p)^p * Q^(1-2p)/(2p-1).
+
+It applies to arbitrary real L^p kernels for finite p>=1 and is
+an upper bound, not a sharp totient asymptotic. Exact independent
+strict replay passed three standard checkpoints.
+
+## Explicit quantitative third-order actual expansion
+
+[ActualThirdQuantitative.lean](ActualThirdQuantitative.lean) combines
+the global and large-cutoff third-order reciprocal-tail estimates
+with the truncated minimum majorant. For every n>=1,
+
+    | n^3 (I_n - C2/n - D(n)/n^2) - T(n) |
+        <= (40 H_n+20)/(pi^2 n),  H_n=sum_{k=1}^n 1/k.
+
+Equivalently the absolute unscaled error in the three-term
+expansion is at most (40 H_n+20)/(pi² n⁴). The classical
+H_n<=1+log n estimate gives O(log n/n⁴) as n tends to infinity.
+No sharpness of this upper bound or uniform O(n⁻⁴) without the
+logarithm is claimed. ActualThirdQuantitative passed source-first
+independent strict exact replay with only the standard axioms.
