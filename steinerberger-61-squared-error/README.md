@@ -957,3 +957,34 @@ the upper bound, not a proof of optimality of exponent 2/3.
 The exact joined module includes the H1/box source internally and
 is compiled separately from P2LipschitzEnergyBoxParseval.lean;
 do not co-import the two declarations under the same namespace.
+
+## Mass-threshold distribution of the actual rational atoms (all p>1)
+
+For fixed real p>1, write B_p(q) for the actual weight of an
+individual rational-circle atom of reduced denominator q, and κ_p
+for the earlier positive limiting coefficient of q^(2p+1) B_p(q).
+Set t_X = κ_p / X^(2p+1). As X tends to positive infinity,
+[ActualPAtomDistributionFinal.lean](ActualPAtomDistributionFinal.lean)
+proves
+
+    #{r : B_p(den r) > t_X} / X² → 3 / π²,
+    X^(2p−1) Σ_{r : B_p(den r) ≤ t_X} B_p(den r)
+       → 6 κ_p / [π² (2p−1)].
+
+These count actual rational labels on the circle, not denominator
+classes alone. The second endpoint includes atoms exactly at the
+threshold. The proof uses the classical summatory totient
+asymptotic, proved explicitly by Möbius convolution and dominated
+convergence in
+[TotientSummatory.lean](TotientSummatory.lean) and
+[AtomThresholdPreparation.lean](AtomThresholdPreparation.lean).
+[ActualPAtomCutoffIdentity.lean](ActualPAtomCutoffIdentity.lean)
+provides exact prefix/tail identifications for sufficiently small
+positive thresholds. No finite-X error bound for the threshold
+asymptotics or priority claim is made here. These statements concern
+the limiting atom measure, not the finite-n centered error.
+
+All four new exact sources were separately rebuilt from the same
+bytes by the independent reviewer, with warnings treated as errors.
+The 13 named axiom checkpoints (including both distribution limits)
+reported only propext, Classical.choice and Quot.sound.

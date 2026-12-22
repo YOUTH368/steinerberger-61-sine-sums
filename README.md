@@ -20,6 +20,8 @@ Lean proofs of cusp profiles, global limits, rational atoms and quantitative bou
 
 - **[Actual p=2 Lipschitz discrepancy rate O(n^(-2/3))](steinerberger-61-squared-error/P2SharpLipschitzRate.lean)**, all integer n≥1, explicit bound on complex continuous Lipschitz circle tests, against the actual rational grid weak limit; exponent optimality is not asserted.
 
+- [Actual rational atom mass-threshold distribution (all p>1)](steinerberger-61-squared-error/ActualPAtomDistributionFinal.lean): sharp number of atoms above κ_p/X^(2p+1), and sharp complementary small-atom mass as X→∞.
+
 These are centered-error results associated with the sine-sum problem; they do not claim to resolve every original question about local maxima.
 
 ## Provenance
