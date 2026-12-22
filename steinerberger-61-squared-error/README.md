@@ -634,3 +634,46 @@ region. Empty prefixes/center lists are included. This
 discharges the geometric conditions of GeneralLpPartition;
 integrability and finite-prefix limit assembly are distinct
 steps. Exact independent strict replay passed all four checks.
+
+## Actual finite-prefix weak limit on the entire circle
+
+[GeneralLpPrefixIntegrable.lean](GeneralLpPrefixIntegrable.lean)
+establishes integrability of the finite-prefix p-power density
+against any bounded measurable real test on a compact interval,
+for n>=2 and finite p>1, independently of any resonance-window
+assumptions.
+
+[GeneralLpCycle.lean](GeneralLpCycle.lean) proves the actual
+whole-cycle limit for each fixed finite prefix M, every finite p>1,
+and bounded continuous real period-one psi:
+
+    n integral_0^1 psi(x)|E_{n,M}(x)|^p dx
+      -> sum_{r in finite resonance centers (0,1]}
+          psi(r) integral_R |P_{M,r}(y)|^p dy.
+
+The centers are explicitly enumerated, with r=1 representing
+the periodic endpoint. Shift the period interval to have
+nonresonant endpoints, then apply the now-discharged finite
+window partition conditions. No separation or integrability
+premise remains in this theorem beyond the stated hypotheses.
+
+[ActualPDensityTransfer.lean](ActualPDensityTransfer.lean)
+proves the actual full-to-prefix discrepancy uniformly in n>=2
+and M>=0 for all finite p>1 and globally bounded measurable
+real psi with |psi|<=G:
+
+    | n integral_0^1 psi |E_n|^p
+       - n integral_0^1 psi |E_{n,M}|^p |
+       <= G p A (3A)^(p-1)/(2M+1),
+    A = (2/pi) scalarTailMassConst(p)^(1/p).
+
+Here scalarTailMassConst is the explicit previously defined
+scalar p-power envelope bound. This controls removal of the
+Fourier-prefix truncation on the actual prelimit density; it
+does not by itself identify the limit of the finite atomic
+target masses as M tends to infinity.
+
+All three modules passed source-first independent strict exact
+replay with standard axioms only. Full general-p weak-circle
+convergence still requires the infinite-prefix target
+identification and assembly.
