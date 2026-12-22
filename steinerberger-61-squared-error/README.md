@@ -350,3 +350,20 @@ This is a C2 derivative-witness criterion; no quantitative
 convergence speed is asserted for arbitrary continuous functions.
 Both new modules passed source-first independent strict Lean replay
 at the pinned versions, all formal checkpoints standard axioms.
+
+## Uniform periodic approximation of the actual correction sequence
+
+[OscillationPeriodic.lean](OscillationPeriodic.lean) shows that
+D_R(n), the actual correction's truncated sum over reduced moduli
+H<=R, is exactly R!-periodic (even though its sum may be infinite).
+For all natural R,n,j,
+
+    |D(n)-D_R(n)| <= 1/[pi²*(2R+1)²],
+    |D(n+j*R!)-D(n)| <= 2/[pi²*(2R+1)²].
+
+The proof uses the exact coefficient tail and summability, so the
+actual oscillation D is uniformly approximable by periodic functions.
+The scaled squared-error residual differs from D by its separately
+proved O(1/n) bound; it is not asserted to be exactly periodic.
+The full cluster set is not asserted to be an interval. All three
+new checks passed independent strict exact replay.
