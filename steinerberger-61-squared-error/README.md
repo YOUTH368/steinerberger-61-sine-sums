@@ -1770,3 +1770,49 @@ even when signs differ. [SharpSignedGroupedStrict.lean](SharpSignedGroupedStrict
 then proves strict positivity of the actual total mass for nonzero
 coefficients. Both exact modules independently replayed strictly,
 standard axioms only.
+
+## Lower-rate ingredients for 1<p<2
+
+The actual selected zero rational group gives a positive local
+tent-test term of order α^(2−p)n^(1−p).
+For the other rational points where the tent test is nonzero,
+the denominator exceeds 1/α; the corresponding tested mass
+loss is bounded by a constant times α. The new
+[SharpActualTentPrefixLower.lean](SharpActualTentPrefixLower.lean)
+proves the signed finite prefix tent-test lower estimate
+(c_p α^(2−p)−C_p α)n^(1−p) with explicit scalar midpoint and
+profile-majorant inputs, uniformly in positive mode cutoff.
+All three new sources passed strict independent exact replay.
+The whole-frequency matching lower bound is not claimed by
+these endpoints.
+
+## General weighted mass and second BL convention
+
+[SharpSignedMassRate.lean](SharpSignedMassRate.lean) proves actual
+total mass convergence with quantitative bound
+|M_n−C₂|≤4(Σ|b_i|)²/n for n≥2, where C₂ is the actual positive
+rational-target total mass. Only absolute summability is needed;
+if b is nonzero, M_n is eventually positive.
+[SharpSignedProbabilityComparison.lean](SharpSignedProbabilityComparison.lean)
+proves the corresponding comparison of normalized expectation
+tests and their supremum with the raw norm divided by M_n.
+[SharpSignedBLMaxNorm.lean](SharpSignedBLMaxNorm.lean)
+proves the arbitrary signed weight functional theorem with the
+same exact leading coefficient for the larger alternative
+max-budget test unit ball. All three independently strict replayed.
+
+**[SharpSignedMeasureMaxNorm.lean](SharpSignedMeasureMaxNorm.lean)**
+joins that alternative max-budget norm to the actual finite
+signed-weight density measure and true positive rational atomic
+target. The exact genuine measure-distance limit is again
+Σ b_i²/(i+1)/(4π²), with no coefficient-sign restriction and
+the same absolute/log-moment assumption. Independent strict
+exact-source replay complete with standard axioms only.
+
+[SharpSignedProbabilityScalarLimit.lean](SharpSignedProbabilityScalarLimit.lean)
+proves the exact normalized expectation-test BL supremum coefficient
+(Σ b_i²/(i+1))/(4π² C₂) for nonzero signed absolute/log summable b;
+this is the scalar normalized norm of the actual expectations.
+The probability measure construction and direct norm wrapper have
+passed author Lean compilation; separate exact replays are pending
+unless specifically included below.

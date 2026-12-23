@@ -142,3 +142,11 @@ has not passed independent replay; no matching lower bound claimed.
 the genuine signed-weight target has strictly positive mass for any
 nonzero absolutely summable sequence; each rational atom's strict
 positivity is characterized by resonance with a nonzero weight.
+
+[Actual signed-weight sharp rate under either BL convention](steinerberger-61-squared-error/SharpSignedMeasureMaxNorm.lean):
+the genuine measure theorem holds with the same exact coefficient
+also under max(sup norm, Lipschitz seminorm)≤1.
+[Mass normalization ingredients](steinerberger-61-squared-error/SharpSignedMassRate.lean):
+actual total mass converges at O(1/n) without log moment.
+New finite-prefix subquadratic lower ingredients are independently
+verified; the full matching lower remains separate.
