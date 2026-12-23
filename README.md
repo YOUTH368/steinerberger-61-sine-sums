@@ -131,3 +131,14 @@ and a strictly positive kernel/sum-of-squares identity ensures
 nonnegativity even for mixed-sign coefficients. Exact bounded-test
 identity, atom masses and support are verified. Independent strict
 Lean replay complete with standard axioms only.
+
+[Actual subquadratic sharp upper-rate interfaces](steinerberger-61-squared-error/SharpActualSubquadraticRateDensityBound.lean):
+uniform n^(1-p) finite-prefix and full-frequency upper bounds with
+explicit remaining midpoint/density/target inputs, all new modules
+independently strictly verified. The combined unconditional wrapper
+has not passed independent replay; no matching lower bound claimed.
+
+[Strict positivity of atoms and total mass](steinerberger-61-squared-error/SharpSignedGroupedStrict.lean):
+the genuine signed-weight target has strictly positive mass for any
+nonzero absolutely summable sequence; each rational atom's strict
+positivity is characterized by resonance with a nonzero weight.

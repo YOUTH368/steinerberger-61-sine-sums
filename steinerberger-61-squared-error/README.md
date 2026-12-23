@@ -1739,3 +1739,34 @@ atomic target measure have the exact bounded-Lipschitz limit
 after n/log n scaling, with coefficient Σ b_i²/(i+1)/(4π²).
 All five endpoints passed strict independent exact-source replay
 with standard axioms only.
+
+## Subquadratic sharp-order interfaces, 1<p<2
+
+The exact signed rational-profile test discrepancy and its finite
+prefix aggregate admit uniform order n^(1-p) under the specified
+scalar midpoint/profile-envelope premises. The prefix bound is
+independent of cutoff. The pure limit transfer passes this bound
+to the whole frequency series, without a leftover cutoff loss.
+[SharpActualSubquadraticRateDensityBound.lean](SharpActualSubquadraticRateDensityBound.lean)
+is the resulting actual full-density rate interface with the
+majorant instantiated, retaining the explicitly stated midpoint,
+density-prefix bound, and rational-prefix convergence inputs.
+All eight new modules passed strict author and independent fresh
+exact-source Lean replay, standard axioms only. The three inputs
+each have earlier verified theorem endpoints. The new combined
+unconditional actual upper wrapper has passed author compilation
+only; independent compilation timed out without diagnostics,
+so it is not included or claimed here. This is an upper estimate,
+not the matching lower or a full exact-rate theorem for 1<p<2.
+
+## Strict atom positivity and positive total mass
+
+[SharpSignedGroupedStrictAtom.lean](SharpSignedGroupedStrictAtom.lean)
+proves positivity of a grouped atom at reduced denominator q if
+and only if at least one nonzero coefficient is indexed by a
+positive multiple of q. In particular the atom at zero is strictly
+positive for any nonzero absolutely summable coefficient sequence,
+even when signs differ. [SharpSignedGroupedStrict.lean](SharpSignedGroupedStrict.lean)
+then proves strict positivity of the actual total mass for nonzero
+coefficients. Both exact modules independently replayed strictly,
+standard axioms only.
