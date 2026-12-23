@@ -1320,3 +1320,47 @@ rebuilt source-first verification, without current author module
 caches. Their printed checkpoints use only standard axioms; previous
 exact dependencies were reused within their recorded scope.
 Machine verification is not peer review.
+
+## Actual simple-root oscillatory product and subquadratic lower contribution
+
+[SharpNoncommonActual.lean](SharpNoncommonActual.lean), building on
+the AC amplitude, noncommon leading oscillation and actual remainder
+modules, proves an explicit n-scaled tested product bound for two
+distinct actual modes on a one-sided simple-root interval. The
+hypotheses include a linear lower bound on one circle gap and a
+positive uniform lower bound on the other. The actual full cell
+cover and infinite weighted aggregation are separate.
+
+[ActualSubquadraticPairGlobal.lean](ActualSubquadraticPairGlobal.lean),
+using the actual pointwise and integrated nearest-branch bounds,
+gives a uniform integral bound for 0<r<1 on any set having the
+stated almost-everywhere cover by either internal nearest-grid
+numerator branch of a coprime pair:
+n∫|T_n(ax)T_n(bx)|^r ≤
+n^(1−2r) · 8(1/2)^(1−r)/(1−r)^2.
+The coverage requirement is explicit; this is not yet an
+unconditional full-circle grouped bound.
+
+[SharpTentRingScale.lean](SharpTentRingScale.lean) proves a positive
+lower contribution for the actual finite zero-assigned group with
+the periodic 1-Lipschitz tent-ring test. For p>1, 0<α≤1,
+n≥2, nα≥40 and every positive prefix length M,
+n∫₀¹ tentRing(α,x)|zeroGroupPrefix(n,M,x)|^p dx ≥
+c_p α^(2−p)n^(1−p), with c_p=(coeff 0/200)^p/(6400π)>0.
+The endpoint requires no assumed integrability. The tent-ring
+test has support at nonzero interior rational centers only if
+the denominator q satisfies αq>1. Other signed groups, the full
+actual density and atom-error cancellation are not concluded here.
+
+All twelve new exact sources passed strict author and separate
+source-first independent compilation, using Lean 4.33.1/pinned
+Mathlib, no current author caches, with standard axioms only.
+
+[SubquadraticPairCoverGeometry.lean](SubquadraticPairCoverGeometry.lean)
+establishes the internal closest branch for selected valid
+nearest numerators on [0,1] under strict positive, non-tie gaps
+when the two selected roots are not both endpoints.
+[SharpNoncommonRate.lean](SharpNoncommonRate.lean) specializes
+the actual large simple-root window, starting at root+1/n,
+to an explicit O(1/n) tested-pair bound, under its local gap
+and Lipschitz assumptions.

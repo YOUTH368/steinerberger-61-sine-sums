@@ -41,3 +41,10 @@ additional exact scalar and fixed-grid diagonal asymptotics, common-cell
 oscillatory cancellation, and a positive actual finite zero-group
 integrated window. The full sharp global lower bound and exact
 optimal bounded-Lipschitz constant remain separate.
+
+[Actual local simple-root product bound and subquadratic lower-window scaling](steinerberger-61-squared-error/README.md):
+the actual finite zero-group tent-ring contribution has explicit
+positive rate n^(1−p), uniform over positive prefix lengths;
+the coprime pair estimate covers sets under the stated a.e.
+nearest-cell coverage hypotheses. These are rigorous supporting
+results for the full sharp weak discrepancy, not its conclusion.
