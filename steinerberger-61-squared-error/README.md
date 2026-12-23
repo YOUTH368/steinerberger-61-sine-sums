@@ -1181,3 +1181,55 @@ source SHA-256 aaa8de978260319a612fb69aaa8c95fa768a4979f93c6e7ff75eae1a468454bc
 passed separate author and independent strict replays with only
 the standard three axioms. This is the full actual upper estimate,
 not its asymptotic sharpness or the matching lower bound.
+
+## Scalar oscillatory model and nonlinear mixing ingredients
+
+The actual scalar cosine tail admits the quantified first Abel
+expansion in [SharpScalarAbelBridge.lean](SharpScalarAbelBridge.lean)
+with finite Abel identity in SharpScalarAbelFinite. For all n and
+0<x≤1/2 the exact endpoint bounds
+
+    |2 sin(πx) cosTailError(n,x) − sin((2n+1)πx)/(n+1)|
+      ≤ 1/[(n+1)(n+2) sin(πx)].
+
+[SharpDiagonalActualModelIntegralJoined.lean](SharpDiagonalActualModelIntegralJoined.lean)
+integrates the corresponding squared-tail model on any interval
+0<a≤b≤1/2, using W_n=1/(n+1). The absolute error in replacing
+the weighted actual square integral by the integral of
+W_n² sin²((2n+1)πx)/(4π²x) is bounded by
+
+    W_n² W_(n+1)(1/a−1/b)+W_n²(b−a).
+
+This is an actual controlled diagonal integral comparison, not
+a complete lower bound or a proof of the bounded-Lipschitz limit.
+
+For 1<p<2 the three finite mixing modules, culminating in
+[SubquadraticModeMixing.lean](SubquadraticModeMixing.lean),
+bound the signed p-power discrepancy between a finite sum
+and its partition into groups by an ordered off-diagonal
+mode-pair budget with coefficient powers p/2. They work for
+arbitrary group assignments, not just resonant Fourier grids.
+[NonlinearGroupPairControl.lean](NonlinearGroupPairControl.lean)
+is an analogous nonnegative budget inequality for p>2,
+conditional on the stated local and global Jensen estimates.
+These finite inequalities are ingredients toward, but not a
+verification of, sharp general-p weak convergence rates.
+
+[BLConstantFinite.lean](BLConstantFinite.lean) and
+[BLConstantSeries.lean](BLConstantSeries.lean) prove the exact
+harmonic partial-sum identity and infinite series
+Σ_{m≥1} 1/[m(4m²−1)²]=3/2−2 log 2. This is scalar algebra, not
+an assertion of the actual bounded-Lipschitz limiting constant.
+
+All nine new modules were separately source-audited and rebuilt
+in independent strict Lean 4.33.1 replays (-j1,
+-DElab.async=false, -DwarningAsError=true) as well as author
+strict replays. All printed axioms were standard only. The
+three Abel/diagonal compiled artifacts were byte-identical to
+the author counterparts; earlier exact CenteredSecondJoined
+and related verified prerequisites were reused. Additionally,
+all ten earlier SharpPair upper modules and the direct actual
+measure upper wrapper now have independent strict preferred-flag
+replays; the final actual endpoints were rebuilt without
+current author caches. The package does not yet assert complete
+Lean verification of the sharp lower bounds or general-p rates.

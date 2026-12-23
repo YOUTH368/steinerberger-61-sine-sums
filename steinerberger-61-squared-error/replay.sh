@@ -186,3 +186,14 @@ run -o "$d/ActualFrequencyL2TailSplit.olean" "$d/ActualFrequencyL2TailSplit.lean
 
 # Direct actual atomic measure wrapper.
 run -o "$d/SharpPairMeasureUpper.olean" "$d/SharpPairMeasureUpper.lean"
+
+# Exact scalar diagonal model and finite nonlinear mixing ingredients.
+run -o "$d/SharpScalarAbelFinite.olean" "$d/SharpScalarAbelFinite.lean"
+run -o "$d/SharpScalarAbelBridge.olean" "$d/SharpScalarAbelBridge.lean"
+run -o "$d/SharpDiagonalActualModelIntegralJoined.olean" "$d/SharpDiagonalActualModelIntegralJoined.lean"
+run -o "$d/SubquadraticMixingScalar.olean" "$d/SubquadraticMixingScalar.lean"
+run -o "$d/SubquadraticMixingGroups.olean" "$d/SubquadraticMixingGroups.lean"
+run -o "$d/SubquadraticModeMixing.olean" "$d/SubquadraticModeMixing.lean"
+run -o "$d/NonlinearGroupPairControl.olean" "$d/NonlinearGroupPairControl.lean"
+run -o "$d/BLConstantFinite.olean" "$d/BLConstantFinite.lean"
+run -o "$d/BLConstantSeries.olean" "$d/BLConstantSeries.lean"
