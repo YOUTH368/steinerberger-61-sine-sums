@@ -72,3 +72,15 @@ the n/log n scaled discrepancy of the n-normalized weighted
 off-diagonal sum tends to zero uniformly over the stated
 periodic Lipschitz test family. The diagonal/full sharp
 bounded-Lipschitz limit remains separate.
+
+[Actual diagonal sum and uniform finite Fourier-group mixing](steinerberger-61-squared-error/README.md):
+full diagonal pair sum control, exact a.e. rational group
+selection and local expression, and finite group error
+O(n^(1−p)) uniformly in actual coefficient truncations for
+1<p<2.
+
+[Actual bounded-Lipschitz upper limiting coefficient](steinerberger-61-squared-error/SharpBLUpper.lean):
+exact centered-sine discrepancy and rational atomic limit,
+upper coefficient (6−8 log 2)/π⁴ through the independently
+verified series identity. The matching full lower norm limit
+is not claimed by this release.

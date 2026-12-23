@@ -1456,3 +1456,63 @@ separate final centered-measure decomposition and diagonal norm
 sandwich are not asserted by this endpoint. All seven new exact
 sources passed author's strict and independently rebuilt strict
 Lean 4.33.1 replay, standard axioms and exact checked prior base.
+
+## Actual full diagonal and finite rational-group ingredients
+
+[SharpDiagonalAggregate.lean](SharpDiagonalAggregate.lean) proves
+absolute summability of the n/log n scaled actual diagonal pair
+test errors, and bounds the full absolute diagonal sum by
+(4G/log n)Σ a_i² + L S_n Σ a_i²/(i+1), with
+S_n the actual scalar diagonal moment converging to 1/(4π²).
+The full centered-measure norm sandwich is a separate theorem.
+
+[SharpNearestRootLocal.lean](SharpNearestRootLocal.lean) and
+[SharpActualGroupedLocal.lean](SharpActualGroupedLocal.lean)
+give the exact measurable nearest-root criterion away from
+the null half-grid exceptions, and identify the finite actual
+group at each rational r of denominator q in its rescaled
+local coordinate with the resonant finite sum over q|a,
+|ay|≤n/2. The actual group is periodic.
+[SharpSubquadraticFourierWeights.lean](SharpSubquadraticFourierWeights.lean)
+proves actual Fourier-weight summability of |w_a|^(p/2)
+for every p>1, hence the finite signed Fourier-group mixing
+error estimate for 1<p<2 has a bound of order n^(1−p)
+uniform in the finite truncation size. Passage to the actual
+infinite grouped measure and the atom discrepancy remains
+separate.
+
+[SharpCenteredDecomposition.lean](SharpCenteredDecomposition.lean)
+identifies the scaled tested discrepancy of the actual centered-sine
+density from its exact rational atomic limit with an absolutely
+summable weighted pair series. The exact diagonal plus off-diagonal
+split includes the genuine square-grid measure test, not an
+auxiliary surrogate. Bounded measurable tests suffice for the
+identities; subsequent uniform estimates require the respective
+Lipschitz and periodicity hypotheses.
+
+[SharpBLNormBase.lean](SharpBLNormBase.lean) defines the actual bounded
+Lipschitz discrepancy using periodic test functions with sum of
+sup-norm and Lipschitz budget at most one. The actual supremum
+upper bound follows from a uniform test inequality, and each
+admissible signed test supplies a norm lower bound. The module
+establishes admissibility of the normalized finite-grid cusp
+tests. It is a norm framework rather than the asymptotic limit.
+
+[SharpBLConstantClosed.lean](SharpBLConstantClosed.lean) proves the
+closed form (6−8 log 2)/π⁴ of the exact candidate diagonal BL
+coefficient. It identifies the series, not by itself the actual
+full norm limit.
+
+[SharpBLUpper.lean](SharpBLUpper.lean) proves the actual bounded-
+Lipschitz norm upper limiting coefficient using the exact centered
+decomposition, diagonal aggregate and uniform off-diagonal vanishing.
+[SharpBLGridPrefix.lean](SharpBLGridPrefix.lean) proves the exact
+finite included-grid diagonal lower contribution and convergence of
+its coefficient to the closed-form BL candidate as the finite grid
+grows. The omitted diagonal tail and matching full norm lower limit
+remain separate in this release.
+
+All nine new modules in this release passed author-side and separate
+independent strict exact-source Lean replay with standard axioms,
+using the pinned previously checked dependency closure. This is
+AI-assisted machine verification, not human peer review.
