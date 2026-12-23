@@ -1516,3 +1516,53 @@ All nine new modules in this release passed author-side and separate
 independent strict exact-source Lean replay with standard axioms,
 using the pinned previously checked dependency closure. This is
 AI-assisted machine verification, not human peer review.
+
+## Complete actual sharp bounded-Lipschitz limit at p=2
+
+For the actual centered Fourier sine-harmonic error, let μ_n be
+n|G_n−G|² dx over the unit circle, and let μ be its exact rational
+atomic limit (the actual square-grid measure, defined in the
+prior modules, not a surrogate). Write D_n for the supremum of
+|∫ψ d(μ_n−μ)| over real period-one tests satisfying the sum
+budget ||ψ||∞+Lip(ψ)≤1. The real periodic Lipschitz convention
+equals the usual circle-distance convention, as checked in
+[SharpBLTorus.lean](SharpBLTorus.lean).
+
+The **actual unconditional exact theorem** is
+[SharpBLLimitClosed.lean](SharpBLLimitClosed.lean):
+SineSharpLower.actual_BL_norm_exact_limit_closed,
+lim (n/log n) D_n = (6−8 log 2)/π^4.
+The constant is positive (approximately 0.0046692), so the
+actual BL convergence rate is exactly of order log(n)/n.
+This is not total variation convergence, and it does not assert
+the sharp norm rates for the noncritical real exponents p≠2.
+
+The proof uses the exact actual diagonal/off-diagonal series
+decomposition from the preceding release, the uniform vanishing
+of the entire weighted distinct-mode contribution, the actual
+diagonal uniform upper bound, and finite-grid cusp lower tests.
+[SharpTailMaskGeneric.lean](SharpTailMaskGeneric.lean) gives
+the exact finite prefix/tail splitting of a summable series.
+[SharpDiagonalTailMasked.lean](SharpDiagonalTailMasked.lean)
+bounds the omitted diagonal tail uniformly in the test, then
+its limit vanishes as the finite grid grows.
+[SharpBLLimitAssembly.lean](SharpBLLimitAssembly.lean) proves
+the matching liminf and limsup using these three tail facts;
+[SharpBLLimitMasked.lean](SharpBLLimitMasked.lean) discharges
+all of them for the actual density and actual atom law. No
+auxiliary analytic hypotheses remain in either final theorem.
+The scalar closed-form series identity is in the preceding
+[SharpBLConstantClosed.lean](SharpBLConstantClosed.lean).
+
+All six newly added source files, including the unconditional
+endpoint and closed form endpoint, passed author strict and
+separate independent fresh exact-source Lean replays using
+Lean 4.33.1, pinned Mathlib and
+-j1 -DElab.async=false -DwarningAsError=true. All printed
+axioms are standard (propext, Classical.choice, Quot.sound).
+The new exact-source independent closure used earlier exact
+independently checked caches, not current author artifacts;
+the historical full dependency closure was not cold-rebuilt
+in one invocation. Full ordered replay and source SHA manifest
+are supplied. Machine checking and independent AI-assisted
+review are not human peer review or a priority certification.

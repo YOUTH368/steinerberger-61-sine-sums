@@ -84,3 +84,15 @@ exact centered-sine discrepancy and rational atomic limit,
 upper coefficient (6−8 log 2)/π⁴ through the independently
 verified series identity. The matching full lower norm limit
 is not claimed by this release.
+
+**[Complete actual sharp bounded-Lipschitz norm limit at p=2](steinerberger-61-squared-error/SharpBLLimitClosed.lean)**:
+the actual centered squared-error measure μ_n=n|G_n−G|² dx
+and its exact rational atomic limit μ satisfy
+lim (n/log n) ||μ_n−μ||_BL = (6−8 log 2)/π⁴
+for the real periodic sum-budget BL norm. Both upper and lower
+bounds and the closed constant are now fully Lean-verified
+without additional mathematical hypotheses, independently
+strictly replayed. Full source and ordered replay are linked in
+the [package README](steinerberger-61-squared-error/README.md).
+The p≠2 sharp rates and total variation are not asserted by
+this endpoint.
