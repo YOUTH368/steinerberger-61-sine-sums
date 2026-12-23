@@ -1283,3 +1283,40 @@ replays used fresh work directories and excluded current author
 module caches. This is machine verification and independent
 AI-assisted review, not human peer review or a result
 establishing the sharp order of the global BL distance.
+
+## Actual grid-diagonal limit, local off-diagonal cancellation and grouped lower window
+
+[SharpGridDiagonalFullJoined.lean](SharpGridDiagonalFullJoined.lean)
+proves the actual diagonal limit for the normalized distance to the
+union of the first M+1 rational grids, for each frequency m≤M+1:
+the scaled weighted cosine-tail square has limit
+1/[4π² m (1+1/(2(M+1)))]. This is a single-mode diagonal, not
+the whole quadratic weak-error measure.
+
+[SharpOffdiagLocalACJoined.lean](SharpOffdiagLocalACJoined.lean) gives
+the absolutely-continuous integration-by-parts estimate and common-root
+oscillatory cancellation. [SharpCommonCellOffdiagJoined.lean](SharpCommonCellOffdiagJoined.lean)
+applies it to two distinct actual frequencies on a positive common
+root cell with a Lipschitz test vanishing at the root, with explicit
+leading-frequency and remainder bounds. Global noncommon-cell
+control and infinite-frequency aggregation remain separate.
+
+[SharpGoodPhaseWindow.lean](SharpGoodPhaseWindow.lean) controls a
+continuous sinusoidal good-phase cutoff on every interval of at
+least two periods. [SharpZeroGroupWindowActual.lean](SharpZeroGroupWindowActual.lean)
+combines it with the actual first-mode lower bound and proves an
+integrated positive finite zero-group contribution, p>0, on the
+stated positive half-cell window. No separate integrability assumption
+is required. Other signed groups and full atom-discrepancy lower
+bounds are not covered by this endpoint.
+
+[ReciprocalCellIntegral.lean](ReciprocalCellIntegral.lean) establishes
+the exact reciprocal-power integral around an arbitrary center,
+for scale a>0, R>0 and real r<1, giving
+2R^(1−r)/(a(1−r)), with integrability. A scalar ingredient for p<2.
+
+The seven added sources have exact strict author and independently
+rebuilt source-first verification, without current author module
+caches. Their printed checkpoints use only standard axioms; previous
+exact dependencies were reused within their recorded scope.
+Machine verification is not peer review.

@@ -35,3 +35,9 @@ The cusp package was initially copied unchanged from the [public staging snapsho
 [Adaptive full weak-error estimate](steinerberger-61-squared-error/GeneralPAdaptiveActualRate.lean): actual centered-sine density, p>1, p≠2, bounded periodic Lipschitz tests have error O_p((||ψ||∞+Lip ψ)n^{−(p−1)/p}). The separate p=2 theorem has a stronger n^(−2/3) rate.
 
 [Critical power-summability of the normalized limiting rational atom law](steinerberger-61-squared-error/ActualNormalizedRenyi.lean): for p>1, the power series of the positive normalized atom weights converges exactly for real powers s>2/(2p+1), and the Shannon entropy is finite.
+
+[Actual p=2 local diagonal and off-diagonal limits](steinerberger-61-squared-error/README.md):
+additional exact scalar and fixed-grid diagonal asymptotics, common-cell
+oscillatory cancellation, and a positive actual finite zero-group
+integrated window. The full sharp global lower bound and exact
+optimal bounded-Lipschitz constant remain separate.
