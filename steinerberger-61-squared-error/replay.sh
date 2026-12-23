@@ -310,3 +310,6 @@ run -o "$d/SharpSignedProbabilityComparison.olean" "$d/SharpSignedProbabilityCom
 run -o "$d/SharpSignedBLMaxNorm.olean" "$d/SharpSignedBLMaxNorm.lean"
 run -o "$d/SharpSignedMeasureMaxNorm.olean" "$d/SharpSignedMeasureMaxNorm.lean"
 run -o "$d/SharpSignedProbabilityScalarLimit.olean" "$d/SharpSignedProbabilityScalarLimit.lean"
+run -o "$d/SharpSignedGroupedAtomSquares.olean" "$d/SharpSignedGroupedAtomSquares.lean"
+run -o "$d/SharpSignedNormalizedMeasures.olean" "$d/SharpSignedNormalizedMeasures.lean"
+run -o "$d/SharpSignedProbabilityBLLimit.olean" "$d/SharpSignedProbabilityBLLimit.lean"

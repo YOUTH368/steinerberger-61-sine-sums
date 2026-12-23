@@ -1816,3 +1816,18 @@ this is the scalar normalized norm of the actual expectations.
 The probability measure construction and direct norm wrapper have
 passed author Lean compilation; separate exact replays are pending
 unless specifically included below.
+
+**[SharpSignedProbabilityBLLimit.lean](SharpSignedProbabilityBLLimit.lean)**
+now closes the genuine normalized probability BL norm theorem
+for every nonzero signed absolute/log summable coefficient sequence,
+using the actual normalized squared-density and grouped positive
+rational target measures proved to be probability measures in
+[SharpSignedNormalizedMeasures.lean](SharpSignedNormalizedMeasures.lean).
+The exact limiting coefficient after n/log n scaling is
+Σ b_i²/(i+1)/(4π² C₂), where C₂ is the strictly positive target
+total mass. All new normalization endpoints are independently
+strictly replayed using standard axioms only.
+[SharpSignedGroupedAtomSquares.lean](SharpSignedGroupedAtomSquares.lean)
+also identifies the actual measure atom with half the exact
+infinite denominator-selected prefix sum-of-squares kernel,
+with independent strict verification.

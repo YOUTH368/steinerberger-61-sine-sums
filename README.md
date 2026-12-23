@@ -150,3 +150,10 @@ also under max(sup norm, Lipschitz seminorm)≤1.
 actual total mass converges at O(1/n) without log moment.
 New finite-prefix subquadratic lower ingredients are independently
 verified; the full matching lower remains separate.
+
+**[Exact genuine normalized probability BL asymptotic for signed weights](steinerberger-61-squared-error/SharpSignedProbabilityBLLimit.lean)**:
+for every nonzero real signed absolute/log summable Fourier weight
+sequence, both normalized laws are genuine probabilities (the finite
+law eventually), and their BL distance times n/log n tends to
+Σ b_i²/(i+1)/(4π² C₂). Full new exact independent replay with
+standard axioms. Actual atom square formula also verified.
