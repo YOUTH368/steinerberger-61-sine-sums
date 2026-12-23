@@ -1880,3 +1880,36 @@ nonzero resonance and identical masses at the same reduced
 denominator. Only absolute summability is required. All three
 exact sources passed strict independent fresh replay, standard
 axioms only.
+
+## Normalized tent tests and arbitrary p lower-rate interface
+
+[SharpTentNormalizedBounds.lean](SharpTentNormalizedBounds.lean)
+proves the normalized tent test has sup norm at most 1/4 and
+Lipschitz constant at most 1/2, so it fits the sum-budget BL unit ball.
+[SharpActualTentNormalizedConditional.lean](SharpActualTentNormalizedConditional.lean)
+uses that actual test to produce the positive subquadratic lower
+rate under the remaining explicit midpoint and limit hypotheses.
+[SharpActualTentPrefixLowerParametric.lean](SharpActualTentPrefixLowerParametric.lean)
+extends the signed actual finite-prefix lower estimate to arbitrary
+real p>1 with an explicit supplied mixing estimate and scalar profile
+rate. All three new modules passed strict independent exact replay.
+The actual superquadratic mixed estimate and closed lower theorem
+remain separate.
+
+[SharpSignedNormalizedAtom.lean](SharpSignedNormalizedAtom.lean)
+proves the actual normalized probability atom formula with
+the additional denominator C₂ (the positive total target mass)
+and strict resonance positivity for nonzero signed weights.
+Independent exact-source strict replay passed.
+
+## Superquadratic scalar ingredients
+
+[SharpSuperquadraticCellMass.lean](SharpSuperquadraticCellMass.lean)
+proves exact r-power mass for the actual cosine tail on a full nearest
+grid cell, equal to the unit-period mass divided by its frequency.
+For r>1 this unit-period mass is bounded by an explicit constant
+times 1/n. [SharpSuperquadraticYoung.lean](SharpSuperquadraticYoung.lean)
+proves the localized scaled Young inequality for the reversed
+near/far orientation. These exact sources independently strictly
+replayed; actual superquadratic pair and mixed group rate still
+require the other proof stages.

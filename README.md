@@ -179,3 +179,14 @@ q-multiple coefficient subsequence. Strict positivity iff some
 nonzero weight resonates with q; identical masses for equal
 reduced denominator. Absolute summability only, independent
 strict Lean verification.
+
+[Actual normalized rational atom formula](steinerberger-61-squared-error/SharpSignedNormalizedAtom.lean):
+the explicit denominator-compressed square sum is divided by
+the target total mass C₂ for the genuine probability law;
+strict positivity iff a coefficient resonates with q.
+
+[Normalized tent lower interface and superquadratic scalar ingredients](steinerberger-61-squared-error/README.md):
+new normalized admissible BL tent and parametric finite-prefix
+lower bound for p>1, plus exact local cell power-integral and
+scaled Young control for p>2. Individually independently verified;
+the full superquadratic rate is not claimed.
