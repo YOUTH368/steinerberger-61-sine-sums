@@ -96,3 +96,12 @@ strictly replayed. Full source and ordered replay are linked in
 the [package README](steinerberger-61-squared-error/README.md).
 The p≠2 sharp rates and total variation are not asserted by
 this endpoint.
+
+[Actual rational profile integration and transfer](steinerberger-61-squared-error/README.md):
+new actual local and circle-to-line identities, with conditional
+pointwise and integrated profile bounds for general p and exact
+scalar envelope rates. The complete p≠2 sharp BL theorem still
+requires the full aggregation and comparison.
+
+The [alternative maximum-budget BL norm](steinerberger-61-squared-error/SharpBLMaxNorm.lean)
+has the same exact p=2 limiting coefficient as the sum-budget norm.

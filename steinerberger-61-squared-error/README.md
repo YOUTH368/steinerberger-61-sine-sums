@@ -1566,3 +1566,40 @@ the historical full dependency closure was not cold-rebuilt
 in one invocation. Full ordered replay and source SHA manifest
 are supplied. Machine checking and independent AI-assisted
 review are not human peer review or a priority certification.
+
+## General-p rational profile ingredients and positivity
+
+[SharpBLPositive.lean](SharpBLPositive.lean) proves the strict
+positivity of the previously verified exact p=2 BL limit
+constant from its positive diagonal series.
+
+[SharpProfileMajorantIntegral.lean](SharpProfileMajorantIntegral.lean)
+gives a scalar three-region integrable envelope and exact
+integral estimates, with the appropriate rate orders for
+1<p<2 and p>2. It does not itself establish the actual norm
+asymptotic. [SharpActualRationalProfiles.lean](SharpActualRationalProfiles.lean)
+identifies the actual finite selected-root profile in
+scaled local rational coordinates, including the almost-everywhere
+identity, exterior zero and measurability.
+[SharpRationalConditionalBounds.lean](SharpRationalConditionalBounds.lean)
+proves actual per-rational bounds conditional on an explicit
+scalar midpoint estimate. [SharpRationalPointwiseParametric.lean](SharpRationalPointwiseParametric.lean)
+and [SharpRationalParametricIntegral.lean](SharpRationalParametricIntegral.lean)
+give the actual weighted pointwise and integrated per-rational
+profile errors under explicit scalar majorant and midpoint
+assumptions; the denominator q scaling is exact.
+[SharpRationalCircleTransport.lean](SharpRationalCircleTransport.lean)
+identifies the selected-root circle integral exactly with its
+rescaled lifted integral on the real line.
+The remaining aggregation and discharging of interface assumptions
+are required for the sharp general-p norm statement.
+
+[SharpBLMaxNorm.lean](SharpBLMaxNorm.lean) proves the same
+actual p=2 closed-form norm asymptotic for the alternative
+max-budget convention max(||ψ||∞, Lip ψ)≤1. The larger test
+ball has the same optimized leading coefficient; this is an
+unconditional actual norm theorem.
+
+All eight added source modules passed strict author and separate
+independent fresh exact-source replay, with standard axioms only
+and the pinned previously checked dependency closure.
