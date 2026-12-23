@@ -327,3 +327,5 @@ run -o "$d/SharpActualTentPrefixLowerParametric.olean" "$d/SharpActualTentPrefix
 run -o "$d/SharpSignedNormalizedAtom.olean" "$d/SharpSignedNormalizedAtom.lean"
 run -o "$d/SharpSuperquadraticCellMass.olean" "$d/SharpSuperquadraticCellMass.lean"
 run -o "$d/SharpSuperquadraticYoung.olean" "$d/SharpSuperquadraticYoung.lean"
+
+run -o "$d/SharpActualSubquadraticLowerClosed.olean" "$d/SharpActualSubquadraticLowerClosed.lean"

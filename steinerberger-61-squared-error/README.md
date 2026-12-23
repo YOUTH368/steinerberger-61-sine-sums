@@ -1913,3 +1913,35 @@ proves the localized scaled Young inequality for the reversed
 near/far orientation. These exact sources independently strictly
 replayed; actual superquadratic pair and mixed group rate still
 require the other proof stages.
+
+## Closed matching actual subquadratic lower and sharp order
+
+[SharpActualSubquadraticLowerClosed.lean](SharpActualSubquadraticLowerClosed.lean)
+supersedes the earlier conditional lower status. Its endpoint
+SineSquareTail.sharpActualSubquadraticLower shows that for every
+real 1<p<2 there exist a fixed scale alpha in (0,1] and c_p>0
+such that for every n>=2 with n>=40/alpha,
+
+    E_(p,n)(tentRing_alpha) >= c_p n^(1-p),
+
+where E_(p,n)(psi) is the actual full centered-sine power-error
+density test minus the actual rational atomic target test.
+No midpoint, cutoff, density-prefix limit, or atom convergence
+hypothesis remains. The endpoint uses the unscaled tent witness.
+The earlier exact normalizedTentRing_bounds theorem gives
+tentRing_alpha/2 sup norm at most 1/4, Lipschitz constant at
+most 1/2, and periodicity. By linearity this divided test gives
+a sum-budget BL lower bound with positive constant c_p/2.
+Together with the independently verified closed upper rate in
+SharpActualSubquadraticRateClosed.lean, the sharp order is
+Theta(n^(1-p)) for every real 1<p<2. The explicit supremum
+assembly is a separate formal wrapper; no exact leading
+subquadratic constant or full p>2 result is claimed.
+
+The exact lower source (SHA256 acf9f333ba8aa4dfceb29e3f89c46990f3cf3e84e56d342bd0ccf0031de5ad4e)
+passed strict author compilation and separate independent
+exact-source replay with standard axioms only (propext,
+Classical.choice, Quot.sound). The independent replay reused
+earlier exact independently verified prerequisites in an audited
+89-source closure; it was not one cold rebuild of every
+historical source.

@@ -190,3 +190,15 @@ new normalized admissible BL tent and parametric finite-prefix
 lower bound for p>1, plus exact local cell power-integral and
 scaled Young control for p>2. Individually independently verified;
 the full superquadratic rate is not claimed.
+
+**[Matching closed actual subquadratic lower rate](steinerberger-61-squared-error/SharpActualSubquadraticLowerClosed.lean)**:
+for every real 1<p<2, a fixed periodic tent test gives the actual
+signed full-frequency discrepancy lower bound c_p n^(1−p)
+for all sufficiently large n, with no analytic interface
+assumptions. Dividing the tent by two fits the bounded-Lipschitz
+sum-budget unit ball (the normalized tent bounds are separately
+verified). Combined with the closed actual upper, the sharp
+order is Theta(n^(1−p)). Strict author and independent exact
+Lean replay passed with standard axioms only. This supersedes
+the preceding lower-bound progress status; a direct formal
+supremum wrapper remains separate.
