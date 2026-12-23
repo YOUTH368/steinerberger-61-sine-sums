@@ -1099,3 +1099,75 @@ and independent strict source replay with Lean 4.33.1 and the pinned
 Mathlib; the only reported axioms are propext, Classical.choice and
 Quot.sound. This is independent AI-assisted mathematical and machine
 review, not human peer review.
+
+## Actual bounded-Lipschitz upper estimate at p=2
+
+[SharpPairGlobal.lean](SharpPairGlobal.lean) gives a sharper full-series
+finite-n estimate. For n≥2 and a measurable real period-one test ψ
+with |ψ|≤G and Lip(ψ)≤L, put E_n=centeredSine n−rateLimit,
+s=2/π, and W=Σ_{m≥1} a_m log m, where
+a_m=4/[π(4m²−1)]. The endpoint actual_sharp_test_upper proves
+
+    |n ∫₀¹ ψ(x) E_n(x)² dx − squareGridEval coeff ψ|
+    ≤ 4G s²/n + L B_n (3s²+2sW),
+
+where B_n=∫₀¹ |cosTailError n x| dx. The series for W converges
+and the existing pairTailL1_bound gives
+B_n≤2[(logSinRateConst+2)·2/n+log(n)/n].
+The existing exact squareGridMeasure_integral identifies the
+rational-grid series functional with integration against the
+actual finite atomic measure. Thus this is an actual
+O((G+L) log(n)/n) upper estimate; no frequency cutoff remains.
+The nearest-grid pair bounds are in
+[SharpPairIntegratedJoined.lean](SharpPairIntegratedJoined.lean)
+and [SharpPairTestsFullJoined.lean](SharpPairTestsFullJoined.lean).
+The matching lower bound, sharp order and exact limiting
+bounded-Lipschitz coefficient are not asserted as Lean-verified
+by this package.
+
+## Frequency L2 tail bound
+
+[ActualFrequencyL2TailSplit.lean](ActualFrequencyL2TailSplit.lean)
+proves, for every n,M≥1 and 0≤θ<3/2, that the actual
+centered error minus its M-mode Fourier prefix satisfies
+
+    n∫₀¹ |E_n(x)−E_{n,M}(x)|² dx
+       ≤ 4 M^(−2θ) Σ gcdMomentTerm θ.
+
+The nonnegative series on the right converges for θ<3/2,
+as proved in [WeightedGcdTail.lean](WeightedGcdTail.lean).
+This gives an arbitrarily close to cubic power of M in the
+squared L2 error, uniformly in n, without claiming the
+endpoint θ=3/2 or the full improved general real-p rate.
+The coefficient covariance bound and exact L2 tail
+representation are independently machine-checked sublemmas.
+
+The five new modules of the frequency-tail closure were
+strictly rebuilt by the author and a separate reviewer using
+exact source, pinned Lean 4.33.1 and Mathlib,
+-j1 -DElab.async=false -DwarningAsError=true.
+The independently rebuilt binary modules are identical to
+the author's corresponding compiled modules, and the older
+eight prerequisite source modules match the earlier public
+exact proof closure. All checked theorem axioms are
+propext, Classical.choice and Quot.sound. This is a
+machine check with independent AI-assisted review, not human
+peer review.
+
+
+### Independent p=2 replay scope
+
+All ten new source modules were independently re-elaborated in
+fresh named work directories after a separate source-first mathematical
+audit. The final exact source SHA-256
+9a09d3737de7390f8085035b6ea72ad72d6da2d0062384256b4a8f9fd83f3105
+passed the author strict build and independent strict replay
+(-j1 -DElab.async=false -DwarningAsError=true) using the independently
+rebuilt new-module caches, with the current author-build directory
+entirely excluded. The core integrated nearest-grid and general pair
+test modules also passed those preferred flags with author paths
+excluded. Some individually rebuilt supporting modules used default
+asynchronous elaboration with warnings as errors; previously verified
+exact historical prerequisites were reused. All printed checkpoints
+use only propext, Classical.choice and Quot.sound. This is not a
+claim of a single cold-start rebuild of every historical module.

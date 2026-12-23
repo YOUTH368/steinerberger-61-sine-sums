@@ -164,3 +164,22 @@ run -o "$d/GeneralPAdaptiveActualRate.olean" "$d/GeneralPAdaptiveActualRate.lean
 # Critical power summability of the actual normalized rational atom law.
 run -o "$d/NatWeightedPowerCritical.olean" "$d/NatWeightedPowerCritical.lean"
 run -o "$d/ActualNormalizedRenyi.olean" "$d/ActualNormalizedRenyi.lean"
+
+# Full actual p=2 bounded-Lipschitz sharp-order upper estimate.
+run -o "$d/SharpPairResidues.olean" "$d/SharpPairResidues.lean"
+run -o "$d/SharpPairPointwise.olean" "$d/SharpPairPointwise.lean"
+run -o "$d/SharpPairIntegratedJoined.olean" "$d/SharpPairIntegratedJoined.lean"
+run -o "$d/SharpPairGridAverage.olean" "$d/SharpPairGridAverage.lean"
+run -o "$d/SharpPairLogWeights.olean" "$d/SharpPairLogWeights.lean"
+run -o "$d/SharpPairWeightedAggregate.olean" "$d/SharpPairWeightedAggregate.lean"
+run -o "$d/SharpPairTestCLM.olean" "$d/SharpPairTestCLM.lean"
+run -o "$d/SharpPairTestExpansion.olean" "$d/SharpPairTestExpansion.lean"
+run -o "$d/SharpPairTestsFullJoined.olean" "$d/SharpPairTestsFullJoined.lean"
+run -o "$d/SharpPairGlobal.olean" "$d/SharpPairGlobal.lean"
+
+# Actual Fourier frequency L2 tail, with a nearly cubic decay exponent.
+run -o "$d/WeightedGcdTail.olean" "$d/WeightedGcdTail.lean"
+run -o "$d/CosineCovarianceBound.olean" "$d/CosineCovarianceBound.lean"
+run -o "$d/ActualL2TailIdentity.olean" "$d/ActualL2TailIdentity.lean"
+run -o "$d/WeightedCenteredCovariance.olean" "$d/WeightedCenteredCovariance.lean"
+run -o "$d/ActualFrequencyL2TailSplit.olean" "$d/ActualFrequencyL2TailSplit.lean"
