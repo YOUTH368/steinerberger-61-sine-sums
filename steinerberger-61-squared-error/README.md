@@ -1233,3 +1233,53 @@ measure upper wrapper now have independent strict preferred-flag
 replays; the final actual endpoints were rebuilt without
 current author caches. The package does not yet assert complete
 Lean verification of the sharp lower bounds or general-p rates.
+
+## Exact actual diagonal scalar limit and noncritical-power ingredients
+
+For every fixed 0<b≤1/2 the actual scalar tail has the limit
+
+    (n²/log n) ∫₀ᵇ x cosTailError(n,x)² dx → 1/(8π²).
+
+On the whole unit circle the corresponding integral weighted by
+distance to the nearest integer has limit 1/(4π²).
+The exact theorem and finite estimates are in
+[SharpDiagonalLimitFullJoined.lean](SharpDiagonalLimitFullJoined.lean),
+using the explicit oscillatory logarithmic integral bound in
+[SharpOscillatoryLogDirect.lean](SharpOscillatoryLogDirect.lean).
+This is a full actual scalar diagonal asymptotic, not the global
+bounded-Lipschitz asymptotic; the latter must also address
+off-diagonal terms and the signed test lower bound.
+
+[SuperquadraticModeMixing.lean](SuperquadraticModeMixing.lean) gives
+the exact finite signed mode-to-group inequality for p>2, with
+nonnegative coefficient weights of total at most one. Its
+ordered cross-group budget uses terms w_i w_j |v_i|^(p−1)|v_j|,
+and the constant 4+(p+1)2^(p−1). The underlying signed group
+inequality and weighted Jensen with a zero atom are verified,
+not hypotheses on the actual infinite series.
+
+[SharpZeroGroupActual.lean](SharpZeroGroupActual.lean) verifies
+the dominant first-frequency lower bound for a finite actual
+zero-assigned group on its positive half-cell, when the sine
+phase has absolute value at least 9/10 and the stated small
+reciprocal condition holds. This does not establish positive
+phase measure or the integrated/global lower bound.
+
+[SubquadraticResiduePower.lean](SubquadraticResiduePower.lean)
+bounds the coprime reciprocal residue power sum by 2a/(1−r)
+for 0<r<1. [SharpGroupedProfileBounds.lean](SharpGroupedProfileBounds.lean)
+gives the finite weighted signed grouping comparison and
+common-envelope p-power error, under the stated scalar
+midpoint, exterior and envelope bounds. Actual full-series
+integration and summation remain separate.
+
+All eight new source modules passed strict author and separate
+source-first independent replays of the exact bytes, using
+Lean 4.33.1, pinned Mathlib and
+-j1 -DElab.async=false -DwarningAsError=true.
+All printed axioms were standard only. Prior exact verified
+Abel/model/base dependencies were reused. The independent new
+replays used fresh work directories and excluded current author
+module caches. This is machine verification and independent
+AI-assisted review, not human peer review or a result
+establishing the sharp order of the global BL distance.

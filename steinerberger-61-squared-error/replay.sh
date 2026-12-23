@@ -197,3 +197,13 @@ run -o "$d/SubquadraticModeMixing.olean" "$d/SubquadraticModeMixing.lean"
 run -o "$d/NonlinearGroupPairControl.olean" "$d/NonlinearGroupPairControl.lean"
 run -o "$d/BLConstantFinite.olean" "$d/BLConstantFinite.lean"
 run -o "$d/BLConstantSeries.olean" "$d/BLConstantSeries.lean"
+
+# Exact diagonal asymptotic and sharp-rate supporting inequalities.
+run -o "$d/SharpOscillatoryLogDirect.olean" "$d/SharpOscillatoryLogDirect.lean"
+run -o "$d/SharpDiagonalLimitFullJoined.olean" "$d/SharpDiagonalLimitFullJoined.lean"
+run -o "$d/SuperquadraticGroupMixing.olean" "$d/SuperquadraticGroupMixing.lean"
+run -o "$d/SuperquadraticModeMixing.olean" "$d/SuperquadraticModeMixing.lean"
+run -o "$d/SharpZeroGroupPointwise.olean" "$d/SharpZeroGroupPointwise.lean"
+run -o "$d/SharpZeroGroupActual.olean" "$d/SharpZeroGroupActual.lean"
+run -o "$d/SubquadraticResiduePower.olean" "$d/SubquadraticResiduePower.lean"
+run -o "$d/SharpGroupedProfileBounds.olean" "$d/SharpGroupedProfileBounds.lean"
