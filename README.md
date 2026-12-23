@@ -33,3 +33,5 @@ These are centered-error results associated with the sine-sum problem; they do n
 The cusp package was initially copied unchanged from the [public staging snapshot](https://github.com/YOUTH368/wowii-solved-problems/tree/cfbf8c711a9305e35411b3d8b1d6a0a4fb79cb66). Follow each package’s pinned toolchain, dependencies and replay instructions. The original statements, prior-work credits, and exact scope are documented in the package READMEs. AI assistance was used. Proof prose is CC BY 4.0 and Lean is MIT as indicated in the original packages.
 
 [Adaptive full weak-error estimate](steinerberger-61-squared-error/GeneralPAdaptiveActualRate.lean): actual centered-sine density, p>1, p≠2, bounded periodic Lipschitz tests have error O_p((||ψ||∞+Lip ψ)n^{−(p−1)/p}). The separate p=2 theorem has a stronger n^(−2/3) rate.
+
+[Critical power-summability of the normalized limiting rational atom law](steinerberger-61-squared-error/ActualNormalizedRenyi.lean): for p>1, the power series of the positive normalized atom weights converges exactly for real powers s>2/(2p+1), and the Shannon entropy is finite.

@@ -1073,3 +1073,29 @@ only propext, Classical.choice and Quot.sound. The independent review matched
 the stated finite-n inequality, including small n and the actual rational
 target. This is machine verification and independent AI-assisted review,
 not human peer review.
+
+## Critical atom power summability and finite entropy
+
+[ActualNormalizedRenyi.lean](ActualNormalizedRenyi.lean) concerns the
+actual limiting rational atoms of the centered harmonic sine-sum error.
+For each p>1 normalize the strictly positive atom masses B_p(q) by their
+finite positive total C_p. Write P_p(r)=B_p(den r)/C_p for the resulting
+probability masses on the rational circle. The module verifies that
+these weights sum to one, and that for every real s,
+
+    sum_{r in Q/Z} P_p(r)^s < infinity   iff   (2p+1)s > 2.
+
+In Lean the finite-series condition is `Summable` (not a convention
+assigning zero to a divergent tsum). The endpoint is excluded. This
+identifies the Rényi power-summability threshold 2/(2p+1), and the
+Shannon entropy sum −Σ P_p(r) log P_p(r) is finite. These are results
+about the limiting atom law, not the finite-n error densities. No
+complex meromorphic continuation or zeta-zero result is asserted.
+The elementary weighted-power criterion is in
+[NatWeightedPowerCritical.lean](NatWeightedPowerCritical.lean).
+
+The exact endpoint and seven supporting checkpoints passed both author
+and independent strict source replay with Lean 4.33.1 and the pinned
+Mathlib; the only reported axioms are propext, Classical.choice and
+Quot.sound. This is independent AI-assisted mathematical and machine
+review, not human peer review.

@@ -160,3 +160,7 @@ run -o "$d/GeneralPAdaptiveGapTail.olean" "$d/GeneralPAdaptiveGapTail.lean"
 run -o "$d/AdaptiveExteriorActual.olean" "$d/AdaptiveExteriorActual.lean"
 run -o "$d/AdaptiveOmittedTail.olean" "$d/AdaptiveOmittedTail.lean"
 run -o "$d/GeneralPAdaptiveActualRate.olean" "$d/GeneralPAdaptiveActualRate.lean"
+
+# Critical power summability of the actual normalized rational atom law.
+run -o "$d/NatWeightedPowerCritical.olean" "$d/NatWeightedPowerCritical.lean"
+run -o "$d/ActualNormalizedRenyi.olean" "$d/ActualNormalizedRenyi.lean"
