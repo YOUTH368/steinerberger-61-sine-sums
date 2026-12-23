@@ -313,3 +313,7 @@ run -o "$d/SharpSignedProbabilityScalarLimit.olean" "$d/SharpSignedProbabilitySc
 run -o "$d/SharpSignedGroupedAtomSquares.olean" "$d/SharpSignedGroupedAtomSquares.lean"
 run -o "$d/SharpSignedNormalizedMeasures.olean" "$d/SharpSignedNormalizedMeasures.lean"
 run -o "$d/SharpSignedProbabilityBLLimit.olean" "$d/SharpSignedProbabilityBLLimit.lean"
+run -o "$d/SharpActualTentLowerViaLimits.olean" "$d/SharpActualTentLowerViaLimits.lean"
+run -o "$d/SharpTentScaleChoice.olean" "$d/SharpTentScaleChoice.lean"
+run -o "$d/SharpActualTentFixedScale.olean" "$d/SharpActualTentFixedScale.lean"
+run -o "$d/SharpActualTentFixedScaleDensityBound.olean" "$d/SharpActualTentFixedScaleDensityBound.lean"

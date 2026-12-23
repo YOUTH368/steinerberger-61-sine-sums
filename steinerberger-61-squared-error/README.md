@@ -1831,3 +1831,20 @@ strictly replayed using standard axioms only.
 also identifies the actual measure atom with half the exact
 infinite denominator-selected prefix sum-of-squares kernel,
 with independent strict verification.
+
+[SharpActualTentLowerViaLimits.lean](SharpActualTentLowerViaLimits.lean)
+passes the signed tent lower bound to the actual full frequency
+error and atom target via explicit midpoint and prefix-limit
+hypotheses, with the scalar profile majorant instantiated.
+[SharpTentScaleChoice.lean](SharpTentScaleChoice.lean)
+chooses a fixed α∈(0,1] for which the positive term
+c_p α^(2−p) dominates the negative error C_p α, for every 1<p<2.
+[SharpActualTentFixedScale.lean](SharpActualTentFixedScale.lean)
+therefore proves a conditional positive full-frequency signed
+test lower rate c n^(1−p).
+[SharpActualTentFixedScaleDensityBound.lean](SharpActualTentFixedScaleDensityBound.lean)
+replaces the abstract density-prefix limit by the concrete
+cutoff-error bound. These four sources passed strict independent
+exact-source replay, standard axioms only. The combined
+unconditional lower wrapper is not yet verified; the retained
+inputs are explicit.

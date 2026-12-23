@@ -157,3 +157,10 @@ sequence, both normalized laws are genuine probabilities (the finite
 law eventually), and their BL distance times n/log n tends to
 Σ b_i²/(i+1)/(4π² C₂). Full new exact independent replay with
 standard axioms. Actual atom square formula also verified.
+
+[Conditional actual full-frequency subquadratic lower rate](steinerberger-61-squared-error/SharpActualTentFixedScaleDensityBound.lean):
+a fixed positive tent scale yields the signed test lower of
+order n^(1−p), 1<p<2, with explicit midpoint, density-prefix
+and rational atom convergence inputs. All new interface
+modules independently verified; the closed unconditional
+lower endpoint is still being pursued.
