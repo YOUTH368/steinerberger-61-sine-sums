@@ -105,3 +105,13 @@ requires the full aggregation and comparison.
 
 The [alternative maximum-budget BL norm](steinerberger-61-squared-error/SharpBLMaxNorm.lean)
 has the same exact p=2 limiting coefficient as the sum-budget norm.
+
+[Direct rational-prefix estimates and probability normalization](steinerberger-61-squared-error/README.md):
+actual p=2 mass convergence and a quantitative normalization comparison;
+new exact finite Fourier grouping, rational profile bounds, and
+weighted subquadratic mixing. The complete sharp p≠2 rate remains open here.
+
+**[Actual normalized probability-law sharp BL rate](steinerberger-61-squared-error/SharpProbabilityMeasureLimit.lean)**:
+the two normalized actual probability laws have exact limiting BL
+coefficient (6−8 log 2)/(π⁴ C₂) after scaling by n/log n.
+Both probability laws and the measure-integral identity are Lean verified.

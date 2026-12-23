@@ -1603,3 +1603,60 @@ unconditional actual norm theorem.
 All eight added source modules passed strict author and separate
 independent fresh exact-source replay, with standard axioms only
 and the pinned previously checked dependency closure.
+
+## Direct rational-prefix and probability-normalization estimates
+
+The exact finite Fourier prefix is regrouped by reduced rational
+points in [SharpRationalPrefixIndex.lean](SharpRationalPrefixIndex.lean).
+[SharpPrefixMassDirect.lean](SharpPrefixMassDirect.lean) identifies
+its rational limiting profile and bounds its mass by the inverse
+square of the denominator up to an explicit coefficient.
+[SharpGroupPowerIntegrable.lean](SharpGroupPowerIntegrable.lean)
+proves integrability for the actual rational group.
+[SharpWeightedFiniteGroupMixing.lean](SharpWeightedFiniteGroupMixing.lean)
+proves the weighted finite group mixing estimate of order n^(1-p),
+1<p<2, with the stated bounded-test and integrability hypotheses.
+These are ingredients, not a full sharp general-p theorem.
+
+[SharpProbabilityMass.lean](SharpProbabilityMass.lean) identifies the
+actual finite squared-error mass M_n and positive target mass C₂ and
+proves the quantitative mass convergence. The difference between
+the normalized BL norm and the unnormalized norm divided by M_n
+is at most |M_n-C₂|/M_n for M_n>0, as proved in
+[SharpProbabilityBLComparison.lean](SharpProbabilityBLComparison.lean).
+The norm comparison uses suprema, without needing an attaining test.
+
+Each added source passed strict author and separate independent fresh
+exact-source replay with standard axioms only and the pinned,
+previously checked prerequisite closure.
+
+[SharpWeightedPrefixMixing.lean](SharpWeightedPrefixMixing.lean)
+discharges the full-integrability premise for the actual finite
+centered-sine Fourier prefix. The sum over its rational-root groups
+approximates the tested finite prefix integral at order n^(1-p),
+1<p<2, uniformly in frequency cutoff. Independent exact replay passed.
+The limiting profile approximation and infinite aggregation remain separate.
+
+[SharpSignedAtomPositive.lean](SharpSignedAtomPositive.lean)
+shows positivity of the rational-atom quadratic kernel for every
+finite real signed weight sequence: K_N≥S_N²/(N+1)≥0.
+It is a pure supporting algebraic lemma, independently replayed;
+no infinite signed measure or full generalization is claimed.
+
+[SharpProbabilityBLLimit.lean](SharpProbabilityBLLimit.lean) proves
+the exact normalized expectation-test BL rate, with constant
+(6−8 log 2)/(π⁴ C₂). [SharpProbabilityMeasures.lean](SharpProbabilityMeasures.lean)
+constructs the actual squared-error density law and target atomic
+probability law, proves they are probabilities (for the finite law
+at every positive finite mass), and identifies their test integrals.
+Both exact sources independently strictly replayed.
+
+**[SharpProbabilityMeasureLimit.lean](SharpProbabilityMeasureLimit.lean)**
+closes the actual normalized probability-law BL theorem, not just
+a formal quotient of the test functionals:
+the norm is the supremum of differences of genuine normalized
+density and rational-atomic expectations.
+Its exact limiting coefficient is (6−8 log 2)/(π⁴ C₂).
+All five new probability-normalization modules independently rebuilt
+and replayed successfully, with the prior independently checked
+sharp BL closure, standard axioms only.
