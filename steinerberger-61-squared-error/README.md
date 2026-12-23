@@ -1660,3 +1660,30 @@ Its exact limiting coefficient is (6−8 log 2)/(π⁴ C₂).
 All five new probability-normalization modules independently rebuilt
 and replayed successfully, with the prior independently checked
 sharp BL closure, standard axioms only.
+
+## Arbitrary summable signed Fourier weights
+
+For real weights b_i with Σ|b_i| and Σ|b_i| log(i+1) finite,
+write the actual L² tail combination E_n^b(x)=Σ b_i T_n((i+1)x).
+The signed grid functional is the absolutely convergent weighted
+sum of the gcd rational-grid test averages associated with these
+coefficients. The new five-module chain proves the actual signed L²
+representative, tested square decomposition, uniform vanishing
+of off-diagonal terms after n/log n scaling, and the matching
+diagonal upper and cusp-grid lower ingredients. No sign restriction
+is imposed on the coefficients. Every listed new source passed
+strict exact independent replay with standard axioms only.
+
+**[SharpSignedBLLimit.lean](SharpSignedBLLimit.lean)** joins all of
+these ingredients and proves the complete arbitrary-real-weight
+sharp BL functional asymptotic with the explicit coefficient
+
+    lim (n/log n) signedBLNorm b n = (Σ b_i²/(i+1))/(4π²).
+
+The coefficient is strictly positive if b is not identically zero.
+The target here is the exact absolutely convergent signed grid
+functional; an equivalence to a positive atomic measure for all
+arbitrary signed b is not claimed by this endpoint.
+All six new modules passed independent fresh exact-source strict
+Lean replay, standard axioms only, with exact previously
+independently verified pair-analysis dependencies.

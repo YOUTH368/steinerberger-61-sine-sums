@@ -115,3 +115,10 @@ weighted subquadratic mixing. The complete sharp p≠2 rate remains open here.
 the two normalized actual probability laws have exact limiting BL
 coefficient (6−8 log 2)/(π⁴ C₂) after scaling by n/log n.
 Both probability laws and the measure-integral identity are Lean verified.
+
+**[General real signed weight sharp BL functional theorem](steinerberger-61-squared-error/SharpSignedBLLimit.lean)**:
+for absolute and absolute-log summable real Fourier weights,
+the tested actual squared cosine-tail discrepancy against the
+exact rational-grid functional has coefficient
+Σ b_i²/(i+1)/(4π²) at log n/n. Full independent Lean verification;
+arbitrary signed positive atomic target measure representation is separate.
