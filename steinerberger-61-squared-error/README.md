@@ -1687,3 +1687,55 @@ arbitrary signed b is not claimed by this endpoint.
 All six new modules passed independent fresh exact-source strict
 Lean replay, standard axioms only, with exact previously
 independently verified pair-analysis dependencies.
+
+## Genuine weighted measures and positivity of the signed kernel
+
+[SharpSignedActualMeasure.lean](SharpSignedActualMeasure.lean)
+constructs the actual finite nonnegative squared-tail density measure
+for all absolutely summable real weights and proves its test integral identity.
+[SharpSignedMeasureNonnegative.lean](SharpSignedMeasureNonnegative.lean)
+identifies the exact BL functional theorem with an actual pair
+of finite positive measures when the weights are coefficientwise
+nonnegative, with the same exact coefficient.
+
+[SharpSignedAtomInfinite.lean](SharpSignedAtomInfinite.lean) removes
+the finite-prefix restriction in the rational-atom quadratic kernel:
+for every absolutely summable real sequence w, the absolutely
+convergent sum of w_i w_j/(max(i,j)+1) over all i,j≥0 is nonnegative.
+The proof exhausts the product by square prefixes and applies the
+prior finite positivity lemma. These sources independently passed
+strict exact-source replay with standard axioms only.
+
+[SharpSignedAtomStrictPositive.lean](SharpSignedAtomStrictPositive.lean)
+strengthens the infinite kernel conclusion: a nonzero absolutely
+summable signed sequence yields a strictly positive kernel value.
+[SharpSignedGridGrouping.lean](SharpSignedGridGrouping.lean)
+groups the signed rational grid weights by distinct support points
+and proves absolute summability of the grouped masses and the
+exact equality of the test functionals after regrouping.
+Both exact sources independently passed strict replay.
+
+[SharpSignedAtomSquares.lean](SharpSignedAtomSquares.lean)
+gives the exact infinite sum-of-squares decomposition of the
+max-index kernel, not just an inequality.
+[SharpSignedGroupedKernel.lean](SharpSignedGroupedKernel.lean)
+identifies each distinct rational-grid atom with half the infinite
+kernel of the sparse sequence selected by divisibility by its
+reduced denominator. This proves its actual grouped mass is
+nonnegative, without assuming coefficientwise positivity.
+Both sources passed strict independent exact replay.
+
+**[SharpSignedGroupedMeasure.lean](SharpSignedGroupedMeasure.lean)**
+constructs the true nonnegative distinct-rational-grid atomic
+measure by grouping all contributions at each rational point before
+taking the nonnegative real mass. The grouped kernel has been proved
+nonnegative, so no negative weight is dropped or clipped. The measure
+is finite, its bounded-test integrals coincide with the signed grid
+functional, its individual atom masses are exact, and it has no mass
+outside the rational grids. Consequently for arbitrary real signed
+absolute and absolute-log summable Fourier weights the genuine
+finite squared-tail density measure and genuine positive rational
+atomic target measure have the exact bounded-Lipschitz limit
+after n/log n scaling, with coefficient Σ b_i²/(i+1)/(4π²).
+All five endpoints passed strict independent exact-source replay
+with standard axioms only.

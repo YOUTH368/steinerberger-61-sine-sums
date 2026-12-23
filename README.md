@@ -122,3 +122,12 @@ the tested actual squared cosine-tail discrepancy against the
 exact rational-grid functional has coefficient
 Σ b_i²/(i+1)/(4π²) at log n/n. Full independent Lean verification;
 arbitrary signed positive atomic target measure representation is separate.
+
+**[Arbitrary signed weight genuine rational atomic limit](steinerberger-61-squared-error/SharpSignedGroupedMeasure.lean)**:
+the preceding signed-weight functional theorem is now an actual
+BL measure-distance theorem between two nonnegative finite measures.
+The target combines all contributions at each rational grid point,
+and a strictly positive kernel/sum-of-squares identity ensures
+nonnegativity even for mixed-sign coefficients. Exact bounded-test
+identity, atom masses and support are verified. Independent strict
+Lean replay complete with standard axioms only.
