@@ -1848,3 +1848,15 @@ cutoff-error bound. These four sources passed strict independent
 exact-source replay, standard axioms only. The combined
 unconditional lower wrapper is not yet verified; the retained
 inputs are explicit.
+
+**[SharpActualSubquadraticRateClosed.lean](SharpActualSubquadraticRateClosed.lean)**
+discharges all three remaining mathematical inputs of the preceding
+actual full-density upper-rate interface. For every real 1<p<2,
+n≥2, and periodic bounded Lipschitz test ψ, the actual centered sine
+tail error measure tested against ψ differs from its actual rational
+atomic target by at most C_p(G+L)n^(1−p). There is no additional
+midpoint, finite-prefix density, or atom convergence assumption.
+Strict author and independent fresh exact-source replay both
+passed with standard axioms only, using an audited 77-source local
+closure and previous exact independently checked prerequisites.
+The matching unconditional lower is not claimed by this endpoint.

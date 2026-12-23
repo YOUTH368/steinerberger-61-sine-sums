@@ -317,3 +317,4 @@ run -o "$d/SharpActualTentLowerViaLimits.olean" "$d/SharpActualTentLowerViaLimit
 run -o "$d/SharpTentScaleChoice.olean" "$d/SharpTentScaleChoice.lean"
 run -o "$d/SharpActualTentFixedScale.olean" "$d/SharpActualTentFixedScale.lean"
 run -o "$d/SharpActualTentFixedScaleDensityBound.olean" "$d/SharpActualTentFixedScaleDensityBound.lean"
+run -o "$d/SharpActualSubquadraticRateClosed.olean" "$d/SharpActualSubquadraticRateClosed.lean"

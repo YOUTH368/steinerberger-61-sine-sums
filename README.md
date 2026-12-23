@@ -164,3 +164,10 @@ order n^(1−p), 1<p<2, with explicit midpoint, density-prefix
 and rational atom convergence inputs. All new interface
 modules independently verified; the closed unconditional
 lower endpoint is still being pursued.
+
+**[Closed actual subquadratic upper rate](steinerberger-61-squared-error/SharpActualSubquadraticRateClosed.lean)**:
+for every real 1<p<2, the true all-frequency centered-sine p-error
+measure and actual rational atomic law have bounded-Lipschitz
+test discrepancy O_p(n^(1−p)). All prior scalar and cutoff inputs
+are discharged. Full endpoint independently strict Lean verified;
+matching unconditional lower remains separate.
