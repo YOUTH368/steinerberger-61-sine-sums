@@ -202,3 +202,16 @@ order is Theta(n^(1−p)). Strict author and independent exact
 Lean replay passed with standard axioms only. This supersedes
 the preceding lower-bound progress status; a direct formal
 supremum wrapper remains separate.
+
+[Actual superquadratic asymmetric pair-cover ingredients](steinerberger-61-squared-error/SharpSuperquadraticPairGlobal.lean):
+the physically nearer internal cell admits explicit pointwise and
+integrated asymmetric mixed-tail estimates; the actual noncommon
+selected-root set is covered by the finite cell families. All
+three new exact sources passed separate strict independent Lean
+replays. The weighted global p>2 rate remains separate.
+
+[Actual superquadratic noncommon mixed-pair bound](steinerberger-61-squared-error/SharpSuperquadraticPairBound.lean):
+exact gcd folding and residue sums give an O(1/n) asymmetric
+pair estimate with frequency growth l^(1-1/r) log l (r>1),
+suitable for reciprocal-square weights. Independently strict
+Lean verified; weighted global aggregation remains separate.

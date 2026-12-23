@@ -329,3 +329,11 @@ run -o "$d/SharpSuperquadraticCellMass.olean" "$d/SharpSuperquadraticCellMass.le
 run -o "$d/SharpSuperquadraticYoung.olean" "$d/SharpSuperquadraticYoung.lean"
 
 run -o "$d/SharpActualSubquadraticLowerClosed.olean" "$d/SharpActualSubquadraticLowerClosed.lean"
+
+run -o "$d/SharpSuperquadraticCellPointwise.olean" "$d/SharpSuperquadraticCellPointwise.lean"
+
+run -o "$d/SharpSuperquadraticCellIntegral.olean" "$d/SharpSuperquadraticCellIntegral.lean"
+
+run -o "$d/SharpSuperquadraticPairGlobal.olean" "$d/SharpSuperquadraticPairGlobal.lean"
+
+run -o "$d/SharpSuperquadraticPairBound.olean" "$d/SharpSuperquadraticPairBound.lean"

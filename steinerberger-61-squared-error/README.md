@@ -1945,3 +1945,43 @@ Classical.choice, Quot.sound). The independent replay reused
 earlier exact independently verified prerequisites in an audited
 89-source closure; it was not one cold rebuild of every
 historical source.
+
+## Actual superquadratic asymmetric pair-cover ingredients
+
+[SharpSuperquadraticCellPointwise.lean](SharpSuperquadraticCellPointwise.lean)
+establishes the actual nearer-cell asymmetric product bounds:
+the distant mode is controlled by the positive gap at the cell
+center, and the reversed high/low-power orientation uses the
+previous localized Young inequality.
+[SharpSuperquadraticCellIntegral.lean](SharpSuperquadraticCellIntegral.lean)
+integrates these bounds on each nearer internal cell, using the
+exact cell and whole-period moments.
+[SharpSuperquadraticPairGlobal.lean](SharpSuperquadraticPairGlobal.lean)
+covers the actual distinct-selected-root set for coprime frequencies
+by the two families of nearer internal cells, allowing harmless
+overlap because the density is nonnegative. For pair exponent
+r>1 (corresponding to p=r+1>2), the resulting integrated
+asymmetric mixed density is bounded by the explicit two finite
+reciprocal-gap sums in highPairDensity_integral_cover.
+
+The three exact new sources passed separate strict author and
+independent exact-source replay with standard axioms only.
+Earlier exactly verified cell-mass, Young and actual selector
+prerequisites were reused. The global weighted O(1/n) mixing
+and closed p>2 convergence theorem remain separate.
+
+[SharpSuperquadraticPairBound.lean](SharpSuperquadraticPairBound.lean)
+then evaluates the finite residue reciprocal-gap bounds and folds
+exactly by gcd, to obtain the actual selected noncommon-pair bound
+for arbitrary positive frequencies m,l and every r>1:
+
+    n integral_(distinct selected roots) |T_n(mx)|^r |T_n(lx)| dx
+      <= V_r(n) [2(1+log m)+4 l^(1-1/r)(1+log l)],
+
+where V_r(n) is the scalar r-power tail moment (previously bounded
+by C_r/n). The frequency power exponent 1-1/r is strictly below
+one, so this form is appropriate for summation against reciprocal-
+square Fourier weights. The endpoint superSelectedDensity_integral
+and interval integrability passed separate strict independent
+exact-source replay with standard axioms only. The complete
+weighted mixing aggregate and closed p>2 upper remain separate.
