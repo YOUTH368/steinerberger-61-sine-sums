@@ -1860,3 +1860,23 @@ Strict author and independent fresh exact-source replay both
 passed with standard axioms only, using an audited 77-source local
 closure and previous exact independently checked prerequisites.
 The matching unconditional lower is not claimed by this endpoint.
+
+## Compressed denominator-specific atom formula
+
+The previous exact sparse-index square identity can be reindexed to
+the positive multiples of any reduced denominator q.
+[SharpSignedCompressedKernel.lean](SharpSignedCompressedKernel.lean)
+proves this kernel reindexing and absolute subsequence summability;
+[SharpSignedCompressedAtom.lean](SharpSignedCompressedAtom.lean)
+then obtains the actual compressed square-sum formula. In positive
+index convention c_m=b_(m−1), for every reduced p/q in [0,1),
+
+    μ{p/q} = (1/(2q)) Σ_(h≥1) (Σ_(j=1)^h c_(qj))²/[h(h+1)].
+
+[SharpSignedAtomDenominator.lean](SharpSignedAtomDenominator.lean)
+proves the formula for every such reduced rational, without a
+grid-subtype assumption, and characterizes strict positivity by
+nonzero resonance and identical masses at the same reduced
+denominator. Only absolute summability is required. All three
+exact sources passed strict independent fresh replay, standard
+axioms only.

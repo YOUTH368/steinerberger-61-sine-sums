@@ -171,3 +171,11 @@ measure and actual rational atomic law have bounded-Lipschitz
 test discrepancy O_p(n^(1−p)). All prior scalar and cutoff inputs
 are discharged. Full endpoint independently strict Lean verified;
 matching unconditional lower remains separate.
+
+[Exact compressed rational-atom square-sum formula](steinerberger-61-squared-error/SharpSignedAtomDenominator.lean):
+for every reduced p/q, the genuine signed-weight target atom is
+(1/(2q)) times the weighted sum of squared partial sums of the
+q-multiple coefficient subsequence. Strict positivity iff some
+nonzero weight resonates with q; identical masses for equal
+reduced denominator. Absolute summability only, independent
+strict Lean verification.
