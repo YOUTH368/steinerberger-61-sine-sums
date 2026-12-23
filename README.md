@@ -48,3 +48,15 @@ positive rate n^(1−p), uniform over positive prefix lengths;
 the coprime pair estimate covers sets under the stated a.e.
 nearest-cell coverage hypotheses. These are rigorous supporting
 results for the full sharp weak discrepancy, not its conclusion.
+
+[Unconditional selected noncommon-root subquadratic pair estimate](steinerberger-61-squared-error/ActualSubquadraticSelectedPair.lean):
+all positive integer frequencies, n≥2 and 0<r<1; the actual
+integral bound has no additional nearest-cell coverage hypothesis.
+Full nonlinear mixture and rational atom discrepancy require
+further summation and comparison.
+
+[Actual finite signed subquadratic Fourier-group mixing](steinerberger-61-squared-error/ActualSubquadraticFiniteMixing.lean):
+uniform order n^(1−p) for every finite positive mode set and
+arbitrary real weights, 1<p<2, with explicit coefficients and
+no conditional pair premise. The infinite mixture and atom
+profile comparison remain separate.

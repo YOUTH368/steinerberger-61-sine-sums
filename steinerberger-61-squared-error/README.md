@@ -1364,3 +1364,58 @@ when the two selected roots are not both endpoints.
 the actual large simple-root window, starting at root+1/n,
 to an explicit O(1/n) tested-pair bound, under its local gap
 and Lipschitz assumptions.
+
+## Unconditional actual noncommon pair bound for subquadratic powers
+
+[SharpNearestRootSelector.lean](SharpNearestRootSelector.lean)
+constructs the measurable actual nearest lower-tie cycle-root
+selector, including integer periodicity, exact distance and
+arithmetic gcd folding. Roots and half-grid ties form null
+exceptional sets.
+
+[ActualSubquadraticSelectedPair.lean](ActualSubquadraticSelectedPair.lean)
+now removes the additional coverage hypothesis from the earlier
+actual subquadratic pair estimate. For all positive integer
+frequencies m,l, n≥2 and 0<r<1, the actual selected noncommon-root
+integral over [0,1] satisfies
+n∫1_{different selected nearest cycle roots}|T_n(mx)T_n(lx)|^r dx
+≤ n^(1−2r)·8(1/2)^(1−r)/(1−r)^2.
+This includes equal frequencies (empty noncommon contribution) and
+the exact gcd fold. It does not bound the entire nonlinear
+infinite-mode mixture or its discrepancy from the atom law by itself.
+
+[SharpCommonFullWindow.lean](SharpCommonFullWindow.lean) joins actual
+small and large common-root window estimates for distinct positive
+frequencies, bounded Lipschitz test vanishing at the root, and the
+stated positive half-cell and cutoff conditions, yielding an actual
+O(1/n) signed pair bound. [SharpOffdiagMeshGeometry.lean](SharpOffdiagMeshGeometry.lean)
+gives exact right-halfmesh circle gaps, and
+[SharpMeshReflection.lean](SharpMeshReflection.lean) verifies the
+actual periodic reflection and Lipschitz transport.
+
+[SharpNoncommonFullWindow.lean](SharpNoncommonFullWindow.lean) gives
+the full one-sided simple-root window O(1/n) bound under its local
+gap and cutoff hypotheses, using a separately verified tiny-window
+estimate. [SharpMeshHalfRate.lean](SharpMeshHalfRate.lean) joins the
+complete common/noncommon window estimates to prove the actual
+uniform right-halfmesh O(1/n) bound for distinct coprime frequencies,
+n≥2ab, each j<ab, and a bounded Lipschitz test that vanishes at zero.
+The global whole-circle pair theorem requires the subsequent
+partition sum and periodic gcd fold.
+
+[ActualSubquadraticFiniteMixing.lean](ActualSubquadraticFiniteMixing.lean)
+uses the unconditional selected-root pair result to bound the actual
+finite signed Fourier-group mixing error for every finite positive
+mode set M, arbitrary real weights w, 1<p<2, n≥2. Its n-scaled
+integrated absolute error between the p-power of the actual sum
+and the sum of its nearest-root group p-powers is at most
+(p·2^(p−1)+1) n^(1−p)·8(1/2)^(1−p/2)/(1−p/2)^2
+times (Σ_{m∈M}|w_m|^(p/2))². This is a full actual finite
+group comparison, with no assumed pair estimate. Passage to
+the infinite Fourier mixture and comparison to the rational
+atom profiles remain separate.
+
+All eleven new modules in this release passed author and separate
+source-first independent strict exact-byte Lean 4.33.1 replay
+using the pinned Mathlib, prior checked dependencies and no
+current author caches, with all printed axioms standard.
