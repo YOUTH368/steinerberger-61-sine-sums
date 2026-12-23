@@ -183,3 +183,6 @@ run -o "$d/CosineCovarianceBound.olean" "$d/CosineCovarianceBound.lean"
 run -o "$d/ActualL2TailIdentity.olean" "$d/ActualL2TailIdentity.lean"
 run -o "$d/WeightedCenteredCovariance.olean" "$d/WeightedCenteredCovariance.lean"
 run -o "$d/ActualFrequencyL2TailSplit.olean" "$d/ActualFrequencyL2TailSplit.lean"
+
+# Direct actual atomic measure wrapper.
+run -o "$d/SharpPairMeasureUpper.olean" "$d/SharpPairMeasureUpper.lean"

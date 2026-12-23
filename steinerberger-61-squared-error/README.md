@@ -1171,3 +1171,13 @@ asynchronous elaboration with warnings as errors; previously verified
 exact historical prerequisites were reused. All printed checkpoints
 use only propext, Classical.choice and Quot.sound. This is not a
 claim of a single cold-start rebuild of every historical module.
+
+The direct actual atomic-measure endpoint is now also supplied in
+[SharpPairMeasureUpper.lean](SharpPairMeasureUpper.lean), theorem
+actual_sharp_measure_upper. Its right-hand side substitutes the
+explicit logarithmic bound for B_n, and its left-hand side uses
+the actual integral against squareGridMeasure. The identical
+source SHA-256 aaa8de978260319a612fb69aaa8c95fa768a4979f93c6e7ff75eae1a468454bc
+passed separate author and independent strict replays with only
+the standard three axioms. This is the full actual upper estimate,
+not its asymptotic sharpness or the matching lower bound.
