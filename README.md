@@ -60,3 +60,15 @@ uniform order n^(1−p) for every finite positive mode set and
 arbitrary real weights, 1<p<2, with explicit coefficients and
 no conditional pair premise. The infinite mixture and atom
 profile comparison remain separate.
+
+[Actual all fixed-pair off-diagonal discrepancy](steinerberger-61-squared-error/SharpAllOffdiagRate.lean):
+for each distinct positive frequency pair, the n-scaled actual
+tested product approaches the correct gcd-grid target at
+O(1/n), uniformly over fixed sup-norm/Lipschitz test bounds.
+Pair-dependent constants and cutoffs are explicit in scope.
+
+[Uniform actual full weighted off-diagonal vanishing](steinerberger-61-squared-error/SharpOffdiagUniform.lean):
+the n/log n scaled discrepancy of the n-normalized weighted
+off-diagonal sum tends to zero uniformly over the stated
+periodic Lipschitz test family. The diagonal/full sharp
+bounded-Lipschitz limit remains separate.

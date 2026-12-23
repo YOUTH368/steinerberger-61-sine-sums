@@ -1419,3 +1419,40 @@ All eleven new modules in this release passed author and separate
 source-first independent strict exact-byte Lean 4.33.1 replay
 using the pinned Mathlib, prior checked dependencies and no
 current author caches, with all printed axioms standard.
+
+## Actual global fixed-pair off-diagonal discrepancy
+
+[SharpCoprimeOffdiagRate.lean](SharpCoprimeOffdiagRate.lean)
+sums the full actual mesh and reflected halfmesh for distinct coprime
+frequencies. [SharpCoprimeTestRate.lean](SharpCoprimeTestRate.lean)
+adds the correct limiting mass term for a general bounded periodic
+Lipschitz test. [SharpAllOffdiagRate.lean](SharpAllOffdiagRate.lean)
+removes coprimality by the exact gcd fold. For each fixed distinct
+positive pair m,l, the actual full unit-circle n-scaled test
+discrepancy from its gcd-grid target is O(1/n), uniformly over
+the given sup-norm and Lipschitz bounds. The eventual cutoff
+and constant depend on the pair. [SharpOffdiagEventualDomination.lean](SharpOffdiagEventualDomination.lean)
+is the pure summable-envelope limit lemma for subsequent weighted
+off-diagonal aggregation. [SharpSubquadraticScaleChoice.lean](SharpSubquadraticScaleChoice.lean)
+shows how a fixed sufficiently small tent scale makes the desired
+positive term dominate the two signed loss terms, under an explicit
+assumed discrepancy estimate. It is a conditional scalar assembly,
+not a conclusion about the entire actual discrepancy.
+
+[SharpDiagonalWeightedBoundJoined.lean](SharpDiagonalWeightedBoundJoined.lean)
+proves the actual diagonal pair test comparison to its scalar
+triangular-gap moment, summability of the diagonal coefficients,
+and convergence of the finite included-grid diagonal sum to the
+explicit candidate constant as the grid cutoff grows. The final
+full-measure uniform diagonal/off-diagonal decomposition and
+matching norm limit remain separate.
+
+[SharpOffdiagUniform.lean](SharpOffdiagUniform.lean) proves the
+actual entire weighted distinct-mode off-diagonal error vanishes
+at the n/log n scaling of the n-normalized tested discrepancy,
+uniformly over periodic Lipschitz tests with fixed sup-norm and
+Lipschitz bounds. The actual diagonal is excluded. The still
+separate final centered-measure decomposition and diagonal norm
+sandwich are not asserted by this endpoint. All seven new exact
+sources passed author's strict and independently rebuilt strict
+Lean 4.33.1 replay, standard axioms and exact checked prior base.
