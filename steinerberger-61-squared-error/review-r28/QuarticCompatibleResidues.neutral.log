@@ -1,0 +1,2 @@
+'QuarticProfiniteTransfer.stabilized_residue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.representative_residue' depends on axioms: [propext, Quot.sound]

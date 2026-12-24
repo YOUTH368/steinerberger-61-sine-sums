@@ -2156,3 +2156,8 @@ All 16 new modules passed strict author and independent source-first delta repla
 [ActualQuarticNormalizedProbability.lean](ActualQuarticNormalizedProbability.lean), with [ActualQuarticNormalizedCutoff.lean](ActualQuarticNormalizedCutoff.lean), proves uniform n-scaled tested discrepancy approximation of the actual normalized p4 probability measures by the corresponding finite prefix. All sufficiently large n,M, every continuous periodic unit BL test, errors controlled by a vanishing tail and strictly positive mass denominators. Genuine full probability expectation identity and canonical normalized finite expression are proved. This does **not** assert convergence or nonconvergence of the normalized BL coefficient. Exact SHA-256 c2c7d7863d7e9cb1bc3f2592bd9d9ec4a909a1fb6d532a018af80e85dfbcd9c9.
 
 Five more exact modules independently strict replayed. See [R27 verification](review-r27/README.md).
+
+
+### R28 verified compatible residue arithmetic
+
+[QuarticCompatibleResidues.lean](QuarticCompatibleResidues.lean) proves any divergent natural-number sequence with eventually stable residue modulo a positive integer inherits the corresponding progression limit, and constructs explicit divergent representatives for all coherent assignments over the 2M! grids. This is an independently strictly checked support module, not yet the full infinite-series cluster-set or continuous limit-map theorem. SHA-256 5e750c5d4bef06c7ee2d0352a728f0916d41fc7f2567fd46216722527f8ba315; [neutral replay](review-r28/QuarticCompatibleResidues.neutral.log).

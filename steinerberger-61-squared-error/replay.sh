@@ -500,3 +500,5 @@ run -o "$d/ActualQuarticNormalizedAlgebra.olean" "$d/ActualQuarticNormalizedAlge
 run -o "$d/ActualQuarticNormalizedBounds.olean" "$d/ActualQuarticNormalizedBounds.lean"
 run -o "$d/ActualQuarticNormalizedCutoff.olean" "$d/ActualQuarticNormalizedCutoff.lean"
 run -o "$d/ActualQuarticNormalizedProbability.olean" "$d/ActualQuarticNormalizedProbability.lean"
+
+run -o "$d/QuarticCompatibleResidues.olean" "$d/QuarticCompatibleResidues.lean"
