@@ -610,3 +610,5 @@ run -o "$d/NormalizedQuarticActualBLower.olean" "$d/NormalizedQuarticActualBLowe
 run -o "$d/NormalizedQuarticDenominatorTail.olean" "$d/NormalizedQuarticDenominatorTail.lean"
 run -o "$d/NormalizedQuarticTailRational.olean" "$d/NormalizedQuarticTailRational.lean"
 run -o "$d/NormalizedQuarticFullScalarGap.olean" "$d/NormalizedQuarticFullScalarGap.lean"
+run -o "$d/NormalizedQuarticFullPhase.olean" "$d/NormalizedQuarticFullPhase.lean"
+run -o "$d/NormalizedQuarticFiniteProxyBridge.olean" "$d/NormalizedQuarticFiniteProxyBridge.lean"
