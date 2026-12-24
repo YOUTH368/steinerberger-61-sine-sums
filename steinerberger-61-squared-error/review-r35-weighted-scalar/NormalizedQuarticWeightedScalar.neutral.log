@@ -1,0 +1,4 @@
+'NormalizedQuarticGap.logWeightedIntegral_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.scalarWeighted_near_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.scalarWeighted_mid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.scalarWeighted_far_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

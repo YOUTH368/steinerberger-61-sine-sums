@@ -655,3 +655,6 @@ run -o "$d/NormalizedQuarticScalarPoint.olean" "$d/NormalizedQuarticScalarPoint.
 run -o "$d/QuarticProfileSharperFar.olean" "$d/QuarticProfileSharperFar.lean"
 run -o "$d/NormalizedQuarticFixedFraction.olean" "$d/NormalizedQuarticFixedFraction.lean"
 run -o "$d/NormalizedQuarticFixedPolynomial.olean" "$d/NormalizedQuarticFixedPolynomial.lean"
+run -o "$d/NormalizedQuarticWeightedJensen.olean" "$d/NormalizedQuarticWeightedJensen.lean"
+run -o "$d/NormalizedQuarticFirstOffRational.olean" "$d/NormalizedQuarticFirstOffRational.lean"
+run -o "$d/NormalizedQuarticWeightedScalar.olean" "$d/NormalizedQuarticWeightedScalar.lean"
