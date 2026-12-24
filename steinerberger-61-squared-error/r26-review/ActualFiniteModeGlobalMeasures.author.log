@@ -1,0 +1,7 @@
+'SineResonance.genuine_actual_finite_grid_BL_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.genuine_actual_finite_grid_normalized_BL_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.genuine_actual_finite_grid_probabilities_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

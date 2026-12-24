@@ -281,3 +281,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 **[Actual full finite mixed-mode BL subsequential limits](steinerberger-61-squared-error/ActualFiniteModeAtomPositivity.lean)**: real p>2, arbitrary finite nonzero real coefficients, common denominator/rational residue progression, exact raw and normalized limits for both periodic BL budgets as attained finite LPs. Actual local masses and physical moments and global remainder are verified, no extra analytic premise. [Actual finite quartic raw max-BL nonconvergence](steinerberger-61-squared-error/ActualQuarticFiniteOscillation.lean) proved for nonnegative finite coefficients with positive modes 1 and 2, including explicit two-mode, independently strict Lean. The infinite-frequency exact coefficient oscillation is not yet claimed. Critical p=2 alternative actual cutoff and oscillatory tools supplement the pre-existing exact full critical result.
+
+
+[True global finite-mode measures and probability BL LP limits](steinerberger-61-squared-error/ActualFiniteModeGlobalMeasures.lean): genuine finite withDensity and weighted Dirac objects, actual normalized probabilities, exact periodic BL supremum limits. Independent strict Lean verification of fixed finite frequency mixtures, every p>2.

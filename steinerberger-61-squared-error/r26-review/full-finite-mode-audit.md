@@ -271,3 +271,24 @@ No GitHub write performed.
   .olean newly reused). This verifies both raw and normalized actual
   finite mixed-mode LP limits, not infinite-mode or full probability
   measure wrappers beyond the proved test functionals.
+* R26 final genuine actual global finite mixed-mode Measure wrapper
+  SHA797a1657…5da99 independently strict exit0, three printed endpoints.
+  Actual Measure ℝ n|Σ b_m E_n(mx)|^p on (0,1] for n≥2,
+  zero for exceptional n<2. Grid atom measure sum of nonnegative
+  actual local profile mass Dirac, allows zero masses (no artificial
+  normalization at absent roots). IsFiniteMeasure each, nontrivial
+  coefficients imply true IsProbabilityMeasure of limiting atom
+  law and eventually of actual finite-n normalized law, proved
+  via positive limiting total mass. Generic periodicMeasureBL
+  sSup bounded and nonempty; exact positive-scalar sup product
+  connects actual measure-integral norm multiplied by n to previous
+  raw or normalized discrepancy endpoints, for fixed finite positive
+  modes dividing common Q>0, arbitrary signed coefficients,
+  real p>2, n=Qk+j and either norm budget. Normalized nontrivial
+  family only. This fully proves exact finite-mode actual raw and
+  normalized LP on genuine Lean measures, not unrestricted real-line
+  BL, not uniform Q or growing/infinite support. The circle is
+  represented by period-one tests, so 0 and1 identified. All 73
+  recursive closure source hashes from updated 10-source stage
+  matched existing neutral exact artifacts/fresh copies; no mismatch,
+  no new author .olean reused. No external publication.

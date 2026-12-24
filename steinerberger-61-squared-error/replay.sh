@@ -467,3 +467,5 @@ run -o "$d/CriticalOscillatoryAC.olean" "$d/CriticalOscillatoryAC.lean"
 run -o "$d/CriticalAmplitudeProduct.olean" "$d/CriticalAmplitudeProduct.lean"
 run -o "$d/CriticalInverseSineAmplitude.olean" "$d/CriticalInverseSineAmplitude.lean"
 run -o "$d/CriticalAbelGlobal.olean" "$d/CriticalAbelGlobal.lean"
+
+run -o "$d/ActualFiniteModeGlobalMeasures.olean" "$d/ActualFiniteModeGlobalMeasures.lean"
