@@ -272,3 +272,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 **[Actual critical p=2 single-mode BL constants](steinerberger-61-squared-error/CriticalSumBLLimit.lean)**: for m=1, (n/log n)D_n→1/(4π²) (raw, either sum or max) and 1/(2π²) (normalized, either budget). Exact finite mass and true critical logarithmic first moment, independently strictly Lean-verified. This is not the full multi-frequency leading constant.
+
+
+[Finite-root LP limit interface and attainment](steinerberger-61-squared-error/FiniteModeLPAttainment.lean): exact periodic bounded Lipschitz trace extension, simultaneous cusps, finite LP attainment and conditional local-measure/tail/remainder-to-BL asymptotic transfer. Independent strict Lean verified, with analytic hypotheses explicit; original mixed-frequency analytic closure not yet proved.

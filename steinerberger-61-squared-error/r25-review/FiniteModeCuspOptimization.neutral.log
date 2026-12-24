@@ -1,0 +1,2 @@
+'SingleModeSuperquadratic.strictified_cusp_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.rootObjective_approx_by_cusps' depends on axioms: [propext, Classical.choice, Quot.sound]

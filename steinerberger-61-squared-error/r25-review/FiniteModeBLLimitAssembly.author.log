@@ -1,0 +1,3 @@
+'SingleModeSuperquadratic.finiteMode_BL_limit_of_uniform_and_cusp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

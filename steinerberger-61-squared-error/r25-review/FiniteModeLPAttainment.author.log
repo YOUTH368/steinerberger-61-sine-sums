@@ -1,0 +1,1 @@
+'SingleModeSuperquadratic.LPOptimal_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

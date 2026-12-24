@@ -124,3 +124,36 @@ No GitHub write performed.
   eventually under positive-mass limit. Their four asymptotics are
   genuine integral test supremum identities, not assumed measures.
   Fresh 22nd module strict exit0; all 5 printed standard endpoints.
+* R25 finite-mode conditional LP six modules independently exact strict.
+  All 57 recursive closure source SHA values matched against neutral
+  copies / exact independently replayed prior prerequisites. 28 new
+  source manifest includes all one-mode and finite LP pieces, prior
+  public/cold prerequisites were reused rather than rebuilt now.
+  FiniteModeCircleExtension proves iff admissible trace iff pairwise
+  circle-Lipschitz root data & bounds, with clipped min-of-cones
+  constructive extension and exact local positive cusp under strict gaps.
+  FiniteModeCuspOptimization uses κ∈(0,1), scaled v and budget slack
+  (1−κ)/2 for both G,L; all roots in [0,1) so distinct roots have
+  positive circle separation. Local cusp slope is strictL and objective
+  converges exactly; does not require an impossible cusp at G=0.
+  FiniteModeBLLimitAssembly requires odd scaled test functionals,
+  uniform upper with e_n→0, and convergence for every admissible
+  exact cusp test. Under these explicit inputs proves sup actual tests
+  tends to finite LP optimum under either budget; no actual Fourier
+  analysis implied. LP nonempty and BddAbove from bounded budgets.
+  FiniteModeCellMeasureTransfer supplies two analytic inputs using
+  arbitrary positive measures on real local coordinate with integrable
+  distance, per-root mass correction convergence, first moment
+  convergence, and vanishing exterior first moment for every δ>0.
+  No assumption of probability or actual density, no wrap-around
+  partition constructed here. FiniteModeCellPerturbation includes
+  exact local finite-measure mass/transport decomposition and
+  uniform remainder-to-zero transfer to actual BL sup; still assumes
+  explicit approximation, local mass & moment & exterior limits.
+  FiniteModeLPAttainment: continuous finite-coordinate objective on
+  compact closed feasible product box; nonroot values can be replaced
+  by 0, so max attained with all original feasible values represented.
+  All 10 printed endpoints standard three, six .exit=0. This is
+  constructive geometric/conditional analytic support for future
+  mixed-mode proof; actual finite-mode Fourier analytic hypotheses
+  remain unproved in this package. No external write.

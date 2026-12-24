@@ -1,0 +1,2 @@
+'SingleModeSuperquadratic.localCellTransport_cusp_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.finiteCell_BL_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

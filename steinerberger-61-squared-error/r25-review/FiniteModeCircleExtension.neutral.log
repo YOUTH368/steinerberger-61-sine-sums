@@ -1,0 +1,2 @@
+'SingleModeSuperquadratic.circleExtension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.clippedEnvelope_local_cusp' depends on axioms: [propext, Classical.choice, Quot.sound]
