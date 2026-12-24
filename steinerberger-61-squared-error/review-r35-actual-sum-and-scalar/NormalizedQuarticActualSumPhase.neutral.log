@@ -1,0 +1,1 @@
+'SineResonance.canonicalQuarticSum_phase_props' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'NormalizedQuarticGap.harmonicFloor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.gamma_bounds_tight' depends on axioms: [propext, Classical.choice, Quot.sound]

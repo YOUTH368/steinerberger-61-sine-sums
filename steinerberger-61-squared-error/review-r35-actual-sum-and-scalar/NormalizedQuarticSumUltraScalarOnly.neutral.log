@@ -1,0 +1,2 @@
+'NormalizedQuarticGap.sumUltraScalar_rational_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.sumUltraGap_gt' depends on axioms: [propext, Classical.choice, Quot.sound]

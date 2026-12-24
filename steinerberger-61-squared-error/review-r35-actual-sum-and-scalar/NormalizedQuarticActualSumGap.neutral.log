@@ -1,0 +1,22 @@
+'SineResonance.canonicalQuarticSum_proxy_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalQuarticGrid_sum_gap_from_abstractBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.canonicalQuarticGrid_sum_gap_from_scalarBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_normalized_sum_eventual_grid_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.canonicalQuarticGrid_sum_gap_from_weakScalarBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_normalized_sum_weak_eventual_grid_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.canonicalQuarticGrid_sum_gap_from_ultraScalarBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_normalized_sum_ultra_eventual_grid_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

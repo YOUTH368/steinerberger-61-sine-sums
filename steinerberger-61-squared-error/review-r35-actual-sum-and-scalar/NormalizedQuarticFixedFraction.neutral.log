@@ -1,0 +1,4 @@
+'NormalizedQuarticGap.fixedFraction_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedScale_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedWiden_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedContains_abs' depends on axioms: [propext, Classical.choice, Quot.sound]

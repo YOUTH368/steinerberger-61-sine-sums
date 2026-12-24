@@ -1,0 +1,2 @@
+'NormalizedQuarticGap.correctionIntegrandPolynomial_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.correctionPolynomial_error' depends on axioms: [propext, Classical.choice, Quot.sound]

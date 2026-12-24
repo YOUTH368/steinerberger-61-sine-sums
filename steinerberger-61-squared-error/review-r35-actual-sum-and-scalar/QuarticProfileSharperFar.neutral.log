@@ -1,0 +1,5 @@
+'SineResonance.cosine_remainder_second_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_positive_profile_abs_sharper_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_positive_profile_scaled_abs_sharper_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
