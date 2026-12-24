@@ -1,0 +1,28 @@
+'SuperquadraticMidpointCell.cosine_tail_limit_error_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SuperquadraticMidpointCell.cosine_short_initial_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperquadraticMidpointCell.cosine_tail_limit_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperquadraticMidpointCell.cellAverage_sub_one_abs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperquadraticMidpointCell.cosine_midpoint_limit_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperquadraticMidpointCell.shifted_reciprocal_cosine_cell_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SuperquadraticMidpointCell.finite_cosine_midpoint_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperquadraticMidpointCell.cosine_cell_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperquadraticMidpointCell.reciprocal_cosine_cell_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperquadraticMidpointActual.cosine_integral_from_one_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SuperquadraticMidpointActual.cosine_discrete_tail_signed_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SuperquadraticMidpointActual.cosine_midpoint_signed_improper_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SuperquadraticMidpointActual.cosineImproperFromOne_eq_neg_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SuperquadraticMidpointActual.cosineTailError_uniform_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

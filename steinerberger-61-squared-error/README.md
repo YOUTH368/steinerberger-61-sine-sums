@@ -2004,3 +2004,34 @@ artifacts from the cold author compilation, but rebuilding all six new
 modules. Only standard axioms were printed; logs are in superquad-review/.
 The all-frequency comparison to the actual atomic limit, matching lower
 bound and normalized theorem remain separate. AI assistance was used.
+
+
+## Sharp actual superquadratic tested rate, both directions
+
+For every real p>2 and n≥2, the actual centered sine p-error density
+n|centeredSine(n,x)−rateLimit(x)|^p and the actual rational atomic target
+have tested discrepancy at most C_p(G+L)/n for any measurable real
+period-one ψ with sup bound G and Lipschitz bound L. The complete
+[unconditional upper endpoint](SharpActualSuperquadraticRateClosed.lean)
+SHA-256 36ec1d31048162710beac2d8c8b5e457d869203d67e745a0d914378ee9a8bb46
+discharges all earlier midpoint, density and prefix-limit premises.
+The [matching moving-ring lower](MovingRingActualLower.lean)
+SHA-256 162217f57764626cc22187bdbb008dbb96185cfdd0398d97e880464d6f39d9fa
+proves for every p>1 an eventually valid signed discrepancy ≥c_p/n
+with an explicitly admissible varying periodic test (sup≤1/4, Lip≤1/2).
+Together these establish the sharp Θ(1/n) raw bounded-Lipschitz tested
+order for p>2. The test supremum wrapper and probability normalization
+are separate, and no exact leading coefficient for p>2 is asserted.
+
+The six upper additions and five lower additions strictly passed author
+and independent exact-source replay with only standard axioms. Upper
+closure: 87 sources (75 exact public prerequisites, 12 new across the
+previous and current releases), all 12 new modules independently freshly
+compiled with public source-identical prerequisite artifacts from strict
+compilations. Lower closure: 31 sources, 26 exact public prerequisites
+reused and the five new joined/final modules independently freshly
+compiled. The narrow midpoint module extracts the corresponding exact
+public argument from AdaptiveActualLocalTest.lean, with namespace/import
+isolation; no new midpoint result claimed. Logs in superquad-closed-review/.
+No independently cold full closure claim. AI assistance used; proof prose
+CC BY 4.0, Lean MIT. No priority or journal acceptance claim.

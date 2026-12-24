@@ -1,0 +1,1 @@
+'SineMovingRing.movingRing_lower_of_target_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

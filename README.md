@@ -230,3 +230,16 @@ O(1/n) tested nonlinear mixing of actual centered-error prefixes, uniformly
 in the frequency cutoff, for every p>2. Six new exact sources passed author
 and independent strict replay. This does not yet assert the all-frequency
 rational atomic discrepancy or the full sharp BL theorem.
+
+
+**[Sharp all-frequency superquadratic tested discrepancy](steinerberger-61-squared-error/SharpActualSuperquadraticRateClosed.lean)**:
+for every real p>2, the actual centered-sine power-error law versus its
+actual rational atomic limiting law has upper O((G+L)/n), with no extra
+analytic premise. The [actual admissible moving-test lower](steinerberger-61-squared-error/MovingRingActualLower.lean)
+gives Ω(1/n), proving the sharp raw tested order Θ(1/n). Combined with
+the earlier closed subquadratic and exact quadratic results, the three
+regimes for all real p>1 are n^(1−p), log(n)/n, and 1/n, respectively.
+This statement concerns bounded-Lipschitz tests; the new direct supremum
+and normalized probability-law wrappers are separate. All new exact
+sources passed strict author and independent replays using only standard
+axioms. No claim of solving all local-extrema questions in §61.

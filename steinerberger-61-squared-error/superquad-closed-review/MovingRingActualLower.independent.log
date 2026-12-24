@@ -1,0 +1,4 @@
+'SineMovingRing.movingRing_actual_BL_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.movingRing_half_test_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.movingRing_atom_mass_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.movingRing_actual_discrepancy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

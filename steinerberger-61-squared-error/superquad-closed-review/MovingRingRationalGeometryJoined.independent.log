@@ -1,0 +1,1 @@
+'SineMovingRing.movingRing_rational_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
