@@ -1,0 +1,5 @@
+'NormalizedQuarticGap.sumWeakScalar_rational_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.sumWeakGap_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.normalized_sum_proxy_gap_of_weakScalarBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

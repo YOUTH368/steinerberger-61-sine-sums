@@ -1,0 +1,2 @@
+'NormalizedQuarticGap.weightedMeshRowSum_eq' depends on axioms: [propext]
+'NormalizedQuarticGap.weightedMeshCap' depends on axioms: [propext]

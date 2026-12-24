@@ -1,0 +1,3 @@
+'NormalizedQuarticGap.quartic_two_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.weightedQuartic_near_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.weightedQuartic_far_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

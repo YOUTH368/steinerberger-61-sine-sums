@@ -635,3 +635,6 @@ run -o "$d/NormalizedQuarticWeightedIntegralGrid.olean" "$d/NormalizedQuarticWei
 run -o "$d/NormalizedQuarticSumFinalTransfer.olean" "$d/NormalizedQuarticSumFinalTransfer.lean"
 run -o "$d/NormalizedQuarticFullWeightedConvergence.olean" "$d/NormalizedQuarticFullWeightedConvergence.lean"
 run -o "$d/NormalizedQuarticSumRationalCaps.olean" "$d/NormalizedQuarticSumRationalCaps.lean"
+run -o "$d/NormalizedQuarticWeightedMeshData.olean" "$d/NormalizedQuarticWeightedMeshData.lean"
+run -o "$d/NormalizedQuarticSumWeakRationalCaps.olean" "$d/NormalizedQuarticSumWeakRationalCaps.lean"
+run -o "$d/NormalizedQuarticWeightedNearTail.olean" "$d/NormalizedQuarticWeightedNearTail.lean"
