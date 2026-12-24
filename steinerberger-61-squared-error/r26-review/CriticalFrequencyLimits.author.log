@@ -1,0 +1,4 @@
+'SineSquareTail.criticalFreqMaxBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.criticalFreqNormalMaxBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.criticalFreqSumBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.criticalFreqNormalSumBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

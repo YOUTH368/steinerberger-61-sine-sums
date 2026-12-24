@@ -1,0 +1,1 @@
+'SingleModeSuperquadratic.general_localMass_first_correction' depends on axioms: [propext, Classical.choice, Quot.sound]

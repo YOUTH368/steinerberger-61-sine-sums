@@ -1,0 +1,15 @@
+'SingleModeSuperquadratic.genuine_criticalModeMeasureMaxBL_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleModeSuperquadratic.genuine_criticalModeMeasureSumBL_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleModeSuperquadratic.genuine_criticalModeProbabilityMaxBL_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleModeSuperquadratic.genuine_criticalModeProbabilitySumBL_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleModeSuperquadratic.genuine_critical_probabilities_eventual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

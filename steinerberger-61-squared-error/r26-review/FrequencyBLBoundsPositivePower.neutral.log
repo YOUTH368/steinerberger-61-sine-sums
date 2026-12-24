@@ -1,0 +1,6 @@
+'SingleModeSuperquadratic.freqMaxBL_exact_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.freqNormalMaxBL_exact_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.freqSumBLValues_bounded_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.freqNormalSumBLValues_bounded_gt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

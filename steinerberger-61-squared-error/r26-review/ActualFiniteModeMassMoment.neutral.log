@@ -1,0 +1,4 @@
+'SineResonance.actual_finite_localMass_safeRadius_first_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actual_finite_localMoment_safeRadius_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

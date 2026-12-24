@@ -1,0 +1,5 @@
+'CriticalOriginalConstant.partial_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.partial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.harmonic_diff_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.term_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.criticalWeight_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]

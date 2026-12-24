@@ -275,3 +275,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 [Finite-root LP limit interface and attainment](steinerberger-61-squared-error/FiniteModeLPAttainment.lean): exact periodic bounded Lipschitz trace extension, simultaneous cusps, finite LP attainment and conditional local-measure/tail/remainder-to-BL asymptotic transfer. Independent strict Lean verified, with analytic hypotheses explicit; original mixed-frequency analytic closure not yet proved.
+
+
+**[Critical arbitrary fixed frequency exact BL](steinerberger-61-squared-error/CriticalFrequencyMeasures.lean)**: at p=2 every m≥1 has exact true periodic measure nD/log n limits 1/(4π²m) raw and 1/(2π²m) normalized, both norm budgets. Actual finite mixed Fourier local first mass and moment correction on rational progression and pure-profile Fourier inversion/positivity have also passed independent strict Lean verification. Full mixed-circle analytical assembly and all-frequency exact limit are still separate.

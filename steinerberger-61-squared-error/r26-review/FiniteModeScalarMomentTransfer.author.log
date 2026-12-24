@@ -1,0 +1,1 @@
+'SingleModeSuperquadratic.general_localMoment_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

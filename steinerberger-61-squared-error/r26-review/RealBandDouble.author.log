@@ -1,0 +1,3 @@
+'SineResonance.bandKernel_continuousAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.bandDouble_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.bandDouble_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

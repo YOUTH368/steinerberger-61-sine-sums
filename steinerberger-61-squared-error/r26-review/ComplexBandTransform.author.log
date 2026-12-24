@@ -1,0 +1,3 @@
+'SineResonance.complexBand_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.complexBand_fourier_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.complexBand_fourier_profile' depends on axioms: [propext, Classical.choice, Quot.sound]

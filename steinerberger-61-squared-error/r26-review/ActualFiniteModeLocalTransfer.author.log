@@ -1,0 +1,3 @@
+'SineResonance.finiteModeProfile_power_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_mode_uniform_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteMode_uniform_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
