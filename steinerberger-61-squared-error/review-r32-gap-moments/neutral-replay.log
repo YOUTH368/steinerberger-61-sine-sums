@@ -1,0 +1,52 @@
+NormalizedQuarticLogIntegral exit=0
+'NormalizedQuarticGap.shiftedLogIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.shiftedLogIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticScalarMoments exit=0
+'NormalizedQuarticGap.scalarProfile_L3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.scalarProfile_L4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticMixtureUpper exit=0
+'NormalizedQuarticGap.resPrefix_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fullResPower_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualResProfile_L3_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualResProfile_L4_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticM1LogWeight exit=0
+'NormalizedQuarticGap.logSqIntegral_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.logSqTerm_tsum_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fullResWeight_one_log_sum_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticM1Lower exit=0
+'NormalizedQuarticGap.fullResProfile_one_log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fullResProfile_one_fourth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualResProfile_one_M1_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticKRProxy exit=0
+'NormalizedQuarticGap.proxy_test_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.proxyCenter_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.proxyCenter_lower_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticKRLPGAP exit=0
+'NormalizedQuarticGap.proxy_origin_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.normalized_maxLP_proxy_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticActualB exit=0
+'NormalizedQuarticGap.actualCubicCoefficient_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualB_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticExplicitEmpiricalCutoff exit=0
+'SineSquareTail.actualQuartic_normalized_periodic_explicit_sharp_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.actualQuartic_normalized_eventual_explicit_sharp_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuarticProfiniteTransfer.cesaro_test_fixed_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_normalized_cesaro_tests_explicit_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_raw_cesaro_tests_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_joint_cesaro_tests_explicit_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
