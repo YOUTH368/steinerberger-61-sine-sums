@@ -1,0 +1,106 @@
+QuarticMomentGapAbstract
+'SineResonance.quartic_moment_gap_of_log_and_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticSumBudgetGap
+'SingleModeSuperquadratic.LPOptimal_sum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.LPOptimal_sum_gap_of_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticGridSumMomentTransfer
+'SineResonance.actual_quartic_grid_sum_LP_gap_of_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticOriginalSumConditionalComplete
+'SineResonance.originalQuarticScaledSumBL_eq_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_finite_quartic_sumBL_progression_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_sumBL_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_sum_factorial_limits_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_no_limit_of_distinct_factorials' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticNormalizedWeightLog
+'SineResonance.logSqTerm_tsum_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.normalizedResWeight_log_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.normalizedResProfile_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.normalizedResProfile_log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticNormalizedWeightMoment
+'SineResonance.normalizedResProfile_four_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.normalizedResProfile_firstMoment_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.normalizedResProfile_moment_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticScaledMomentGap
+'SineResonance.finiteResProfile_image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.quartic_scaled_moment_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticReducedDenom
+'SineResonance.grid_resonance_iff_dvd' depends on axioms: [propext, Quot.sound]
+
+QuarticCanonicalGridMomentGap
+'SineResonance.gridMomentGap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.gridMomentGap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.gridMomentGap_aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_canonical_quartic_grid_sum_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticOriginalSumOscillation
+'SineResonance.actualOriginalQuartic_raw_sumBL_factorial_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualOriginalQuartic_raw_sumBL_no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualQuarticNormalizedFiniteSymmetry
+'SingleModeSuperquadratic.LPOptimal_eq_of_c_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteNormalizedQuarticLP_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualQuarticNormalizedFactorialComplete
+'SineSquareTail.quarticNormalized_norm_uniform_cutoff_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticNormalizedPrefix_residue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticNormalized_factorial_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticNormalizedResidueLP_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticNormalized_factorials_same_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticNormalized_genuine_factorials_same_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+QuarticResidueCompactness
+'QuarticProfiniteTransfer.extract_stabilized_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.coherentGrids_isClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticProfiniteResidueLimits
+'SineResonance.actualOriginalQuartic_stabilized_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_compatible_residue_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+QuarticProfiniteClusterSet
+'SineResonance.actualOriginalQuartic_cluster_limits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_measure_cluster_limits_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+QuarticProfiniteLimitMap
+'SineResonance.quarticProfiniteLimit_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_measure_cluster_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_measure_cluster_set_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+QuarticProfiniteExtrema
+'SineResonance.actualOriginalQuartic_profinite_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticSumProfiniteClusterMap
+'SineResonance.actualOriginalQuartic_sum_stabilized_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_sum_compatible_residue_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualOriginalQuartic_sum_cluster_limits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_sum_measure_cluster_limits_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.quarticSumProfiniteLimit_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_sum_measure_cluster_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_sum_measure_cluster_set_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+QuarticSumProfiniteExtrema
+'SineResonance.actualOriginalQuartic_sum_profinite_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]

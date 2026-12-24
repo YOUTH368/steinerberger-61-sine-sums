@@ -296,3 +296,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 [Two honest factorial limit values](steinerberger-61-squared-error/QuarticFactorialLimitTransfer.lean): full original p4 raw max scaled distance converges to distinct finite numbers along n=2k! and n=2k!−1. [Actual normalized probability uniform cutoff](steinerberger-61-squared-error/ActualQuarticNormalizedProbability.lean) proved separately, no normalized oscillation claim. Both exact new results independently strictly verified.
+
+
+**[Raw sum-BL original full quartic oscillation](steinerberger-61-squared-error/QuarticOriginalSumOscillation.lean)** and [normalized probability common factorial limit](steinerberger-61-squared-error/ActualQuarticNormalizedFactorialComplete.lean): the raw sum and max distances have distinct two factorial sublimits, but normalization makes the same pair equal separately for either budget. **[Full raw max](steinerberger-61-squared-error/QuarticProfiniteLimitMap.lean) and [raw sum](steinerberger-61-squared-error/QuarticSumProfiniteClusterMap.lean) profinite cluster maps** characterize every finite subsequential limit as a compact continuous image; finite LP extrema approximate the exact cluster extrema. Exact independently strict Lean verified. See [verification and scope](steinerberger-61-squared-error/review-r29/README.md).
