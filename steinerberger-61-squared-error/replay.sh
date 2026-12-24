@@ -388,3 +388,8 @@ run -o "$d/OneModeBLNormAssembly.olean" "$d/OneModeBLNormAssembly.lean"
 run -o "$d/OneModeActualCircleMoment.olean" "$d/OneModeActualCircleMoment.lean"
 run -o "$d/OneModeActualMaxBL.olean" "$d/OneModeActualMaxBL.lean"
 run -o "$d/OneModeActualMaxBLLimit.olean" "$d/OneModeActualMaxBLLimit.lean"
+
+run -o "$d/OneModeActualNormalizedMaxBL.olean" "$d/OneModeActualNormalizedMaxBL.lean"
+run -o "$d/OneModeClippedMoment.olean" "$d/OneModeClippedMoment.lean"
+run -o "$d/OneModeActualSumBL.olean" "$d/OneModeActualSumBL.lean"
+run -o "$d/OneModeActualNormalizedSumBL.olean" "$d/OneModeActualNormalizedSumBL.lean"

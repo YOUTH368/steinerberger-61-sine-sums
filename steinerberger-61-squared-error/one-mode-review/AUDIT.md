@@ -70,3 +70,33 @@ No GitHub write performed.
   Applies to one actual raw cosine mode, unnormalized; no assertion for
   sum-budget BL, normalized case, or actual multi-frequency sine series.
   All 14 new modules have strict exit 0 and printed endpoints standard.
+* R25 normalized max-budget exact endpoint appended: nonzero actual half
+  mass implies normalized probability test, finite sSup equals halfMoment /
+  halfMass via the same gap−1 extremizer. Positivity of limiting mass and
+  convergence force eventual positive denominator, and actual moment
+  asymptotics give n D_n→A_p/M_p without any extra hypothesis for p>2,
+  A_p=∫ℝ |y| |P(y)|^p. Unlike the raw case the mass deficit cancels.
+  This is one-mode probability-vs-δ0, not multi-frequency normalized atom
+  measure. Fresh strict exit0 and standard printed endpoint only.
+* R25 fixed clipping extension (p>2, ε>0 independently, not uniform
+  shrinking ε), exact centered-circle convergence
+  n²∫ min(|x|,ε)|E_n(x)|^p dx→A_p by micro rescaling and DCT;
+  integrable envelope established via unclipped weighted profile.
+  This gives the clipped witness lower bound after dividing by 1+ε.
+  Fresh strict exit0 standard three.
+* R25 raw one-mode sum-budget norm (G,L≥0, G+L≤1) exact first-order
+  asymptotic nD_n→max(M_p/2,A_p) for p>2. Actual weighted bound is a
+  convex combination of mass deficit and transport; constant test 1
+  realizes the former and min(circleGap,ε)/(1+ε) the latter's limiting
+  A_p/(1+ε) for every fixed ε>0. No unjustified exchange of ε and n;
+  existing independently verified abstract assembly applies. A_p>0
+  proved by local open support away from zero. Actual sSup nonempty /
+  bounded above. Fresh strict exit0 with only standard three.
+* FINAL normalized sum-budget exact asymptotic nD_n→A_p/M_p for p>2.
+  Mass term cancels exactly because finite measure is normalized against
+  δ0. Upper follows Lipschitz ≤1; fixed clipped tests give
+  A_p/(M_p(1+ε)), denominator eventually positive by mass convergence,
+  and abstract clipped-test assembly takes the supremum. Same limiting
+  coefficient as normalized max-budget, without a finite-n equality
+  claim for sum-budget. Actual probability from one cosine mode only.
+  Fresh 18th module strict exit0 printed standard three axioms.
