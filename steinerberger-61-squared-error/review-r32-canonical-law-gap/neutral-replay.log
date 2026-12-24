@@ -1,0 +1,54 @@
+MetricEmpiricalTransport exit=0
+'MetricEmpiricalWeak.empirical_integral_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MetricEmpiricalWeak.empirical_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MetricEmpiricalWeak.empirical_weak_same_of_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CoherentEmpiricalLaw exit=0
+'SineResonance.coherent_empirical_subseq_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_joint_empirical_uniform_pushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+CoherentUniformUniqueness exit=0
+'SineResonance.coherentCylinder_nesting' does not depend on any axioms
+'SineResonance.coherentCylinderFamily_generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.coherent_uniform_probability_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CoherentEmpiricalFull exit=0
+'SineResonance.coherent_empirical_any_limit_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.coherent_empirical_full_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CoherentTranslationInvariant exit=0
+'SineResonance.coherentTranslate_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.coherentTranslate_preimage_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.coherent_uniform_translation_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticJointMarginals exit=0
+'SineResonance.actualQuartic_joint_coordinate_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_joint_canonical_uniform_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticJointFiniteLawRate exit=0
+'SineResonance.actualQuartic_joint_finite_law_test_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticActualBLower exit=0
+'NormalizedQuarticGap.actualB_two_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualB_three_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticDenominatorTail exit=0
+'NormalizedQuarticGap.reciprocalPower_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.W1_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.W2_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.W3_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.qWeightMass_tail_bound4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.qWeightMass_tail_bound7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.denominator_aggregate_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticTailRational exit=0
+'NormalizedQuarticGap.denominator_Bbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.denominator_Obar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.denominator_Tbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticFullScalarGap exit=0
+'NormalizedQuarticGap.actualMtotal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualEcap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualFullScalarMargin_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
