@@ -1,0 +1,3 @@
+'SineSquareTail.sharpSuperGroupMixingError_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.sharpSuperSelectedDensity_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.sharpSuperGroupMixingError_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

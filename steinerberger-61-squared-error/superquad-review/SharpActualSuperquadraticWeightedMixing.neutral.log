@@ -1,0 +1,4 @@
+'SineSquareTail.sharpSuperFourier_pairBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.sharpSuperFourier_group_mixing_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.sharpSuperWeightedGroupMixing_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.sharpSuperWeightedPrefixMixing' depends on axioms: [propext, Classical.choice, Quot.sound]

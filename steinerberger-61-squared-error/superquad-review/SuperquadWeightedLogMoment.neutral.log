@@ -1,0 +1,3 @@
+'SuperquadraticMixing.summable_log_power_weight_of_inv_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

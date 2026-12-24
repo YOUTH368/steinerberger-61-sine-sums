@@ -223,3 +223,10 @@ power-error density lower bound of order 1/n. The same test has O(a²) atomic ma
 under the stated rational denominator bound. Five exact sources author and
 independently strictly replayed. The direct identification of the actual atomic
 target and probability-normalized sharp p>2 result are separate.
+
+
+[Actual superquadratic finite-frequency group mixing](steinerberger-61-squared-error/SharpActualSuperquadraticWeightedMixing.lean):
+O(1/n) tested nonlinear mixing of actual centered-error prefixes, uniformly
+in the frequency cutoff, for every p>2. Six new exact sources passed author
+and independent strict replay. This does not yet assert the all-frequency
+rational atomic discrepancy or the full sharp BL theorem.

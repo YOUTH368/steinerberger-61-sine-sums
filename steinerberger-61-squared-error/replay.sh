@@ -337,3 +337,10 @@ run -o "$d/SharpSuperquadraticCellIntegral.olean" "$d/SharpSuperquadraticCellInt
 run -o "$d/SharpSuperquadraticPairGlobal.olean" "$d/SharpSuperquadraticPairGlobal.lean"
 
 run -o "$d/SharpSuperquadraticPairBound.olean" "$d/SharpSuperquadraticPairBound.lean"
+
+run -o "$d/SuperquadWeightedLogMoment.olean" "$d/SuperquadWeightedLogMoment.lean"
+run -o "$d/SuperquadFourierWeightCore.olean" "$d/SuperquadFourierWeightCore.lean"
+run -o "$d/SuperquadPairMomentAlgebra.olean" "$d/SuperquadPairMomentAlgebra.lean"
+run -o "$d/SharpActualSuperquadraticModeMixing.olean" "$d/SharpActualSuperquadraticModeMixing.lean"
+run -o "$d/SharpSuperquadFourierSummability.olean" "$d/SharpSuperquadFourierSummability.lean"
+run -o "$d/SharpActualSuperquadraticWeightedMixing.olean" "$d/SharpActualSuperquadraticWeightedMixing.lean"

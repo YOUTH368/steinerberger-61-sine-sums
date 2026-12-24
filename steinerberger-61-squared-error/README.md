@@ -1985,3 +1985,22 @@ square Fourier weights. The endpoint superSelectedDensity_integral
 and interval integrability passed separate strict independent
 exact-source replay with standard axioms only. The complete
 weighted mixing aggregate and closed p>2 upper remain separate.
+
+
+## Actual superquadratic finite-prefix weighted mixing
+
+For every real p>2, the nearest-root nonlinear mixing error between the
+actual centered-sine finite-frequency prefix and its rational-root grouped
+powers, tested against any bounded measurable function, has an O(G/n)
+bound uniform in the frequency cutoff (G is the test sup bound).
+The proof integrates the noncommon-root asymmetric pair estimate and
+sums the actual reciprocal-square coefficients with power-log moments.
+The [actual weighted endpoint](SharpActualSuperquadraticWeightedMixing.lean)
+SHA-256 10c1eec819fcf82fca2e3547af1f6a520387f24061bf6a92162ae70ab615ab26
+has no additional analytic premise beyond the displayed hypotheses.
+The six new exact sources (see SHA256SUMS and replay.sh) passed strict
+source-first independent replay, reusing public exact prerequisite
+artifacts from the cold author compilation, but rebuilding all six new
+modules. Only standard axioms were printed; logs are in superquad-review/.
+The all-frequency comparison to the actual atomic limit, matching lower
+bound and normalized theorem remain separate. AI assistance was used.
