@@ -1,0 +1,13 @@
+import MovingRingCore
+#print axioms SineMovingRing.movingRing_nonneg
+#print axioms SineMovingRing.movingRing_le
+#print axioms SineMovingRing.movingRing_periodic
+#print axioms SineMovingRing.circleGap_nearest_int
+#print axioms SineMovingRing.circleGap_le_dist_int
+#print axioms SineMovingRing.circleGap_le_abs_sub_add
+#print axioms SineMovingRing.movingRing_lip_one
+#print axioms SineMovingRing.movingRing_measurable
+#print axioms SineMovingRing.movingRing_eq_on_window
+#print axioms SineMovingRing.actualErrorPower_integrable
+#print axioms SineMovingRing.movingRing_actualPower_integrable
+#print axioms SineMovingRing.movingRing_density_lower

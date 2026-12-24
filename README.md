@@ -215,3 +215,11 @@ exact gcd folding and residue sums give an O(1/n) asymmetric
 pair estimate with frequency growth l^(1-1/r) log l (r>1),
 suitable for reciprocal-square weights. Independently strict
 Lean verified; weighted global aggregation remains separate.
+
+
+[Actual moving-ring density lower and rational-target test comparison](steinerberger-61-moving-ring-lower/README.md):
+for every p>1 a scale-b/n periodic Lipschitz ring detects an actual centered-sine
+power-error density lower bound of order 1/n. The same test has O(a²) atomic mass
+under the stated rational denominator bound. Five exact sources author and
+independently strictly replayed. The direct identification of the actual atomic
+target and probability-normalized sharp p>2 result are separate.
