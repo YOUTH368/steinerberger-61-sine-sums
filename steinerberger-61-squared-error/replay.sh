@@ -384,3 +384,7 @@ run -o "$d/OneModeMassIntegrationByParts.olean" "$d/OneModeMassIntegrationByPart
 run -o "$d/OneModeActualCircleMass.olean" "$d/OneModeActualCircleMass.lean"
 run -o "$d/SingleModeActualFirstMoment.olean" "$d/SingleModeActualFirstMoment.lean"
 run -o "$d/OneModeBLNormAssembly.olean" "$d/OneModeBLNormAssembly.lean"
+
+run -o "$d/OneModeActualCircleMoment.olean" "$d/OneModeActualCircleMoment.lean"
+run -o "$d/OneModeActualMaxBL.olean" "$d/OneModeActualMaxBL.lean"
+run -o "$d/OneModeActualMaxBLLimit.olean" "$d/OneModeActualMaxBLLimit.lean"

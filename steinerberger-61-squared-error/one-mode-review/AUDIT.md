@@ -48,3 +48,25 @@ All 11 copied files now have strict exit 0 and their printed endpoint
 axiom sets contain only propext, Classical.choice, Quot.sound.
 The exact new source SHAs and actual prior dependency matches are attached.
 No GitHub write performed.
+* R25 appended exact circle first-moment bridge: for all p>2,
+  n²∫_{−1/2}^{1/2}|x| |E_n(x)|^p dx→∫ℝ|y| |P(y)|^p.
+  This is distance from zero on the centered unit period, not an
+  uncentered coordinate moment. The source has fresh strict exit0,
+  as does the actual scaling identity used therein. No BL norm assembly
+  is inferred without the remaining exact upper/lower test argument.
+* Actual one-mode max-budget BL finite identity, independently strict:
+  for n≥2, p>2, under halfMass n p≤M, equals M−halfMass + halfMoment.
+  The actual admissible periodic function ψ(x)=circleGap(x)−1 has global
+  supremum |ψ|≤1 and Lipschitz constant ≤1, and realizes the upper bound
+  exactly. Both nonempty/BddAbove of the test supremum are constructed.
+  The condition on mass is explicit here; a further eventual-sign
+  assembly is needed for an unconditional asymptotic theorem.
+* FINAL unconditional actual one-mode max-budget BL asymptotic passes.
+  p>2, norm budget max(sup norm, Lipschitz constant)≤1, period one:
+  n D_n→M/2+∫ℝ |y| |P(y)|^p dy. Mass M>0 is proved via actual
+  derivative at y=1 and local open support, so the signed correction
+  forces eventual mass deficit. Limits combined with finite norm
+  identity; neither external analytic assumption nor a mere upper bound.
+  Applies to one actual raw cosine mode, unnormalized; no assertion for
+  sum-budget BL, normalized case, or actual multi-frequency sine series.
+  All 14 new modules have strict exit 0 and printed endpoints standard.

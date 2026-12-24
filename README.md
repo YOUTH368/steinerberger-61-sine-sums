@@ -260,3 +260,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 [Single-mode exact first-order mass correction, p>2](steinerberger-61-squared-error/OneModeActualCircleMass.lean): n(n∫₀¹|E_n|^p−C_p)→−C_p/2 for the actual one-mode cosine tail. The actual microscopic absolute first moment also converges, with strict independent Lean verification. Not yet the exact multi-frequency BL coefficient.
+
+
+**[Exact one-mode raw max-BL constant, p>2](steinerberger-61-squared-error/OneModeActualMaxBLLimit.lean)**: for the actual single frequency cosine tail, nD_n→C_p/2+A_p, with actual mass and absolute first moment profile integrals. Strict independent Lean proof of exact direct test supremum and limit, no extra assumptions. This is not the precise constant for the original full multi-frequency problem.
