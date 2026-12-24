@@ -1,0 +1,2 @@
+'SingleModeSuperquadratic.freqMaxBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.freqNormalMaxBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

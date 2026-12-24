@@ -1,0 +1,4 @@
+'SineResonance.scalar_abel_actual_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_nonresonant_first_order_via_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.abelU_rational_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_nonresonant_rational_progression' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SingleModeSuperquadratic.freqSumBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.freqNormalSumBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

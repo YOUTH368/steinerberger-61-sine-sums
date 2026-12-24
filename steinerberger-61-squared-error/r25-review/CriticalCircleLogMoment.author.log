@@ -1,0 +1,3 @@
+'SineSquareTail.criticalCircleMoment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.criticalCircleMoment_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.criticalCircleMoment_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

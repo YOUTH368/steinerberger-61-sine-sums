@@ -1,0 +1,2 @@
+'SingleModeSuperquadratic.freqTest_eq_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.freqNormalTest_eq_average' depends on axioms: [propext, Classical.choice, Quot.sound]

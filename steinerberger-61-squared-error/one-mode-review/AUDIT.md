@@ -100,3 +100,27 @@ No GitHub write performed.
   coefficient as normalized max-budget, without a finite-n equality
   claim for sum-budget. Actual probability from one cosine mode only.
   Fresh 18th module strict exit0 printed standard three axioms.
+* R25 general fixed single positive integer frequency m now independently
+  strict. Averaging over all m preimages preserves sup norm and divides
+  Lipschitz bound by m, ties actual period-one integral and uniform
+  m-grid atom evaluation to base function. Converse sharp test is obtained
+  by composition with m*x (scaled circle-gap transport). Hence four
+  exact fixed-m limits for all real p>2: raw max M/2+A/m, raw sum
+  max(M/2,A/m), normalized max and sum A/(mM). Clipped witness argument
+  supplies sum-case limit, not a finite-n identity. No uniform m→∞,
+  no arbitrary coefficient or multiple-mode assertion. All three fresh
+  exact copied modules strict exit0; six printed standard endpoints.
+* R25 actual Lean Measure ℝ wrapper independently strict (SHA5d89a713…).
+  Nonnegative finite density n|E_n(mx)|^p on (0,1] and finite atomic
+  measure with m atoms, each M_p/m at j/m for j=0,…,m−1. All grid
+  masses positive for fixed m>0 and p>2; no duplicated endpoints.
+  Atom at 0 is correctly identified with endpoint 1 by allowed
+  period-one test functions; thus this is periodic BL on circle
+  represented by real measures, NOT unrestricted real-line BL.
+  Total univ masses are ENNReal.ofReal of actual halfMass and M_p,
+  proving finite mass (even where no explicit IsFiniteMeasure
+  instance is declared). Probability wrappers have actual
+  IsProbabilityMeasure, atom unconditionally and finite-n law
+  eventually under positive-mass limit. Their four asymptotics are
+  genuine integral test supremum identities, not assumed measures.
+  Fresh 22nd module strict exit0; all 5 printed standard endpoints.

@@ -266,3 +266,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 **[All four single-mode exact BL asymptotic constants](steinerberger-61-squared-error/OneModeActualNormalizedSumBL.lean)**: for p>2, actual raw and probability-normalized periodic BL, sum and max budgets, exact limits nD_n are C_p/2+A_p (raw max), max(C_p/2,A_p) (raw sum), A_p/C_p (normalized both). Strict independent Lean verification; m=1 only.
+
+
+**[Actual fixed positive frequency exact constants](steinerberger-61-squared-error/OneModeFrequencyMeasures.lean)**: for each fixed m≥1, real p>2, the actual finite and eventual probability measures with m-root target have exact periodic BL leading constants as above, with A_p replaced by A_p/m. [Critical actual p=2 first moment](steinerberger-61-squared-error/CriticalCircleLogMoment.lean) has exact coefficient 1/(4π²) in the n²/log n scaling. Actual finite rational phase and quartic pointwise/positive reciprocal-band ingredients verified, but full infinite-frequency exact constant and oscillation remain separate.

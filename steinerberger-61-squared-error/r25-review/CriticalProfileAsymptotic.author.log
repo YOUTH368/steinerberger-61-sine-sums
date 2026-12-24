@@ -1,0 +1,3 @@
+'SineSquareTail.cosineTailRemainder_second_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.cosineTailRemainder_integral_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualProfile_far_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]

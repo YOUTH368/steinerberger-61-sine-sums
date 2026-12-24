@@ -1,0 +1,3 @@
+'SineSquareTail.profile_log_moment_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.critical_double_cos_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.critical_profile_log_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

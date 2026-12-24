@@ -1,0 +1,3 @@
+'SineResonance.finiteResProfile_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteResProfile_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteResP4_mass_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
