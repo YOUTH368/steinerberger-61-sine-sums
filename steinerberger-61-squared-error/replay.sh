@@ -526,3 +526,6 @@ run -o "$d/QuarticGenericExtremaLimit.olean" "$d/QuarticGenericExtremaLimit.lean
 run -o "$d/QuarticActualExtremaLimit.olean" "$d/QuarticActualExtremaLimit.lean"
 run -o "$d/QuarticRawClusterApproximation.olean" "$d/QuarticRawClusterApproximation.lean"
 run -o "$d/QuarticNormalizedProfiniteClusterMap.olean" "$d/QuarticNormalizedProfiniteClusterMap.lean"
+run -o "$d/ActualQuarticNormalizedGeneralSymmetry.olean" "$d/ActualQuarticNormalizedGeneralSymmetry.lean"
+run -o "$d/ActualQuarticNormalizedShiftTransfer.olean" "$d/ActualQuarticNormalizedShiftTransfer.lean"
+run -o "$d/QuarticNormalizedProfiniteExtrema.olean" "$d/QuarticNormalizedProfiniteExtrema.lean"

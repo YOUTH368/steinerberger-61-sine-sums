@@ -1,0 +1,24 @@
+ActualQuarticNormalizedGeneralSymmetry
+exit=0
+'SineResonance.finiteNormalizedQuarticLP_any_residue_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ActualQuarticNormalizedShiftTransfer
+exit=0
+'QuarticProfiniteTransfer.factorial_fixed_shift_residue_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.quarticNormalized_factorial_fixed_shift_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.quarticNormalized_factorial_fixed_shift_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticNormalized_no_limit_of_fixed_shift_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+QuarticNormalizedProfiniteExtrema
+exit=0
+'SineSquareTail.actualOriginalQuartic_normalized_profinite_extrema' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
