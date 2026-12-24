@@ -269,3 +269,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 **[Actual fixed positive frequency exact constants](steinerberger-61-squared-error/OneModeFrequencyMeasures.lean)**: for each fixed m≥1, real p>2, the actual finite and eventual probability measures with m-root target have exact periodic BL leading constants as above, with A_p replaced by A_p/m. [Critical actual p=2 first moment](steinerberger-61-squared-error/CriticalCircleLogMoment.lean) has exact coefficient 1/(4π²) in the n²/log n scaling. Actual finite rational phase and quartic pointwise/positive reciprocal-band ingredients verified, but full infinite-frequency exact constant and oscillation remain separate.
+
+
+**[Actual critical p=2 single-mode BL constants](steinerberger-61-squared-error/CriticalSumBLLimit.lean)**: for m=1, (n/log n)D_n→1/(4π²) (raw, either sum or max) and 1/(2π²) (normalized, either budget). Exact finite mass and true critical logarithmic first moment, independently strictly Lean-verified. This is not the full multi-frequency leading constant.

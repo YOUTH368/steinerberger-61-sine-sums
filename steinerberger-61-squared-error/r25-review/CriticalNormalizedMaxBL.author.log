@@ -1,0 +1,4 @@
+'SingleModeSuperquadratic.normalizedOneModeMaxBL_exact_gt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleModeSuperquadratic.criticalNormalizedMaxBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SineSquareTail.criticalHalfMass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.criticalHalfMass_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.criticalProfileMass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

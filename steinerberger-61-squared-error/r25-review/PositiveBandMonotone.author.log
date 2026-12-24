@@ -1,0 +1,2 @@
+'SineResonance.bandTriple_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.bandTriple_eventually_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SineResonance.bandKernel_cos_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_band_cos_transform_profile' depends on axioms: [propext, Classical.choice, Quot.sound]

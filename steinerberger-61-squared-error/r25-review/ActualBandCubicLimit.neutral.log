@@ -1,0 +1,2 @@
+'SineResonance.bandProfile_cube_cos_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_band_cubic_cos_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

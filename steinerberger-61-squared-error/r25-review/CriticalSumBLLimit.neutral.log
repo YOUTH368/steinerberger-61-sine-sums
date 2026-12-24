@@ -1,0 +1,2 @@
+'SineSquareTail.criticalSum_BL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.criticalNormalizedSumBL_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
