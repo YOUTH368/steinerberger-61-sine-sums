@@ -1,0 +1,3 @@
+'CriticalOriginalConstant.pairTail_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.pair_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.tendsto_of_uniform_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

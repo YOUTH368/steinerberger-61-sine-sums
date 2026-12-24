@@ -1,0 +1,3 @@
+'CriticalOriginalConstant.sup_abs_test_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.actual_critical_BL_cutoff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.actual_critical_BL_cutoff_max' depends on axioms: [propext, Classical.choice, Quot.sound]

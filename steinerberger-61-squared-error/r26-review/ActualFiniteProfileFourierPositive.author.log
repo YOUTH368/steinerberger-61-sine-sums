@@ -1,0 +1,2 @@
+'SineResonance.finiteResProfile_fourier_cube_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_finite_res_profile_cube_cos_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

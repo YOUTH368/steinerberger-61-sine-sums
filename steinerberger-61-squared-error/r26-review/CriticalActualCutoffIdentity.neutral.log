@@ -1,0 +1,5 @@
+'CriticalOriginalConstant.critical_actual_test_eq_pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.critical_actual_scaled_test_eq_pair_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalOriginalConstant.critical_actual_test_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

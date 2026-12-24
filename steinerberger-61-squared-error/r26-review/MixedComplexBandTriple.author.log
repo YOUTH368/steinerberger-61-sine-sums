@@ -1,0 +1,4 @@
+'SineResonance.mixedComplexTriple_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.mixedComplexTriple_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.mixedComplexTriple_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.mixedComplexTriple_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]

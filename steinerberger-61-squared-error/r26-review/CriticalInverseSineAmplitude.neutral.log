@@ -1,0 +1,4 @@
+'CriticalOriginalConstant.critical_inverse_product_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.critical_actual_sine_amplitude_oscillation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

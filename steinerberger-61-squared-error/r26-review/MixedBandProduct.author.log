@@ -1,0 +1,3 @@
+'SineResonance.mixedBand_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.mixedBand_eventually_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.mixed_band_profile_dom' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SineResonance.rationalCellSource_mass_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.rationalCellTransport_moment_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.rationalCellTransport_tail_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.rationalCellTransport_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]

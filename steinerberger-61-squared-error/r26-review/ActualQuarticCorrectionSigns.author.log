@@ -1,0 +1,3 @@
+'SineResonance.modeCorrection_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.modeCorrection_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteProfile_cube_modeCorrection_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

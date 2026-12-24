@@ -1,0 +1,3 @@
+'SineResonance.actual_finite_quartic_maxBL_progression_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_finite_quartic_maxBL_no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_two_mode_quartic_maxBL_no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

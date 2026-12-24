@@ -1,0 +1,2 @@
+'SineResonance.actualGrid_remainder_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualGrid_integral_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]

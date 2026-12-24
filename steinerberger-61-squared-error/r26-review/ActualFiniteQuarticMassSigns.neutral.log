@@ -1,0 +1,2 @@
+'SineResonance.quarticLocalCorrection_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.nonresCorrection_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

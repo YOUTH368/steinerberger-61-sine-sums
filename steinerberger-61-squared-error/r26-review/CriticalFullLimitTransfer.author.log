@@ -1,0 +1,7 @@
+'CriticalOriginalConstant.criticalWeight_eq_actual_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.full_actual_critical_sum_BL_of_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalOriginalConstant.full_actual_critical_max_BL_of_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

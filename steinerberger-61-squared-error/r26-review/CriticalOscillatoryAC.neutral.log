@@ -1,0 +1,3 @@
+'CriticalOriginalConstant.ac_oscillatory_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.inv_square_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.critical_annulus_oscillatory_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

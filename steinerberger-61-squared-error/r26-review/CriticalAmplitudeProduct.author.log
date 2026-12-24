@@ -1,0 +1,3 @@
+'CriticalOriginalConstant.amplitude_deriv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.critical_amplitude_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.critical_amplitude_oscillation' depends on axioms: [propext, Classical.choice, Quot.sound]

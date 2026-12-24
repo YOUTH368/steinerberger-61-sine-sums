@@ -1,0 +1,1 @@
+'SineResonance.actual_quartic_aggregate_correction_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

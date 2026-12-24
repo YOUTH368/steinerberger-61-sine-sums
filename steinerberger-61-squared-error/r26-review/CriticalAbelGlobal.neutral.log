@@ -1,0 +1,2 @@
+'CriticalOriginalConstant.scalar_abel_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.scalar_abel_leading_abs' depends on axioms: [propext, Classical.choice, Quot.sound]

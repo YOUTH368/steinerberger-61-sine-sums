@@ -1,0 +1,6 @@
+'CriticalOriginalConstant.critWeight_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.critScaledPair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.actual_critical_pair_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalOriginalConstant.actual_critical_pair_cutoff_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
