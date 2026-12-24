@@ -1,0 +1,2 @@
+'NormalizedQuarticGap.weightedMeshBand_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.weightedMeshWhole_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

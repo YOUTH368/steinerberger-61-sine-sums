@@ -1,0 +1,1 @@
+'NormalizedQuarticGap.weightedQuartic_whole_from_caps' depends on axioms: [propext, Classical.choice, Quot.sound]

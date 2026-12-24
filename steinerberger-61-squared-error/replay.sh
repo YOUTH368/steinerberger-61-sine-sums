@@ -638,3 +638,5 @@ run -o "$d/NormalizedQuarticSumRationalCaps.olean" "$d/NormalizedQuarticSumRatio
 run -o "$d/NormalizedQuarticWeightedMeshData.olean" "$d/NormalizedQuarticWeightedMeshData.lean"
 run -o "$d/NormalizedQuarticSumWeakRationalCaps.olean" "$d/NormalizedQuarticSumWeakRationalCaps.lean"
 run -o "$d/NormalizedQuarticWeightedNearTail.olean" "$d/NormalizedQuarticWeightedNearTail.lean"
+run -o "$d/NormalizedQuarticWeightedMomentCombine.olean" "$d/NormalizedQuarticWeightedMomentCombine.lean"
+run -o "$d/NormalizedQuarticWeightedMeshBridge.olean" "$d/NormalizedQuarticWeightedMeshBridge.lean"
