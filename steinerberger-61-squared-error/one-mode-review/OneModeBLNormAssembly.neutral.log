@@ -1,0 +1,5 @@
+'SingleModeSuperquadratic.tendsto_sum_budget_of_clipped_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleModeSuperquadratic.tendsto_max_budget_of_joint_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.tendsto_normalized_transport' depends on axioms: [propext, Classical.choice, Quot.sound]

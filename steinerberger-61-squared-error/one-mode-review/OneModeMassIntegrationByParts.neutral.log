@@ -1,0 +1,3 @@
+'SingleModeSuperquadratic.oneModeMicroMass_first_correction_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

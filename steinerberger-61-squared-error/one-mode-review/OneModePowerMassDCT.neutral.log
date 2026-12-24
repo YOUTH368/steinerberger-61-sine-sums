@@ -1,0 +1,6 @@
+'SingleModeSuperquadratic.truncatedPowerCorrection_integral_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleModeSuperquadratic.truncatedProfileTail_integral_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

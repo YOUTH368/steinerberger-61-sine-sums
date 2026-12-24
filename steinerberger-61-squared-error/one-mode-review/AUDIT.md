@@ -1,0 +1,50 @@
+# Independent source-first audit — R25 one microscopic cosine mode
+
+Author files copied byte-for-byte before replay; source manifest records immutable versions.
+Replayed in isolated directory using Lean 4.33.1, Mathlib commit
+0df444a360eaa60ab8c11dca51a86af692955474, warningAsError=true.
+Only source-identical previously independent artifacts are reused:
+SharpSuperMidpointNarrow, SuperquadraticGroupMixing, GeneralLpWindow,
+GeneralLpEnvelope (exact comparison against author's prerequisite copies),
+and independently replayed SingleModeActualProfileDerivative.
+All fresh endpoints are built from neutral source copies; no new author
+.olean reused. Per-module .exit and .neutral.log files govern actual status.
+
+Mathematical scope:
+* Midpoint cell estimate is for all real A, k>=1, with centered cell
+  [-1/2,1/2] and error |A|/(4k²)+1/(2k³). Finite telescoping and
+  conditional midpoint tail transfer are subsequently instantiated at the
+  *actual* signed discrete tail and improper integral.
+* The actual profile P(y) is the negative of the improper cosine-tail
+  integral, with log-singular behavior at 0; n(error(n,y/n)-P(y))→
+  +cos(2πy)/2 for y≠0. Sign agrees with the omitted initial half-cell.
+  This is not a claim at y=0.
+* |·|^p first derivative applies even at P=0 for actual p>1.
+  The integrable power-difference envelope requires p>2; DCT works on
+  expanding micro-window [-n/2,n/2], omits the single singular point
+  only a.e., and explicitly controls the profile mass outside window.
+* Combination yields first correction to micro mass
+  M_n=∫_{|y|≤n/2}|error(n,y/n)|^p, M=∫ℝ|P(y)|^p:
+  n(M_n−M)→∫ p|P|^(p−2)P cos(2πy)/2. No extra analytic assumption.
+* Actual first absolute moment of the microscopic profile and convergence
+  of truncated |y| weighted microscopic moment are separately verified
+  in root's SingleModeActualFirstMoment (for p>2).
+* Integration by parts exploits derivative of y|P(y)|^p/2,
+  equal to |P|^p/2 + p|P|^(p−2)P cos(2πy)/2. Boundary contributions
+  vanish at ±∞ and zero; two one-sided fundamental theorem arguments give
+  exact correction coefficient −M/2 when p>2. This reduces the mass
+  correction to a closed scalar multiple, not yet the BL norm correction.
+* These are one-mode actual analytic ingredients. They neither by
+  themselves establish the actual periodic-circle rescaling equality,
+  nor the bounded-Lipschitz norm exact coefficient, nor multimode constants.
+  No originality or priority claim made.
+* Appended actual circle identity: M_n=n∫₀¹|error(n,x)|^p dx,
+  by change of variables and actual period-one property. Consequently
+  n(n∫₀¹|error(n,x)|^p dx−M)→−M/2 for all real p>2, no extra analytical
+  premise. This endpoint was independently replayed, not inferred from
+  micro mass alone.
+  
+All 11 copied files now have strict exit 0 and their printed endpoint
+axiom sets contain only propext, Classical.choice, Quot.sound.
+The exact new source SHAs and actual prior dependency matches are attached.
+No GitHub write performed.

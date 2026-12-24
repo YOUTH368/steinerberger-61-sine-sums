@@ -1,0 +1,3 @@
+'SingleModeSuperquadratic.improved_finite_cosine_midpoint_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

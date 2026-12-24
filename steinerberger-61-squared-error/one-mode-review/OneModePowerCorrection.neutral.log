@@ -1,0 +1,5 @@
+'SingleModeSuperquadratic.actual_power_correction_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.reciprocal_power_le_profile_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleModeSuperquadratic.actual_power_correction_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]

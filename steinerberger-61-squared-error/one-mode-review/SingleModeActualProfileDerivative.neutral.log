@@ -1,0 +1,3 @@
+'SineSquareTail.rescaledCosDiff_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualProfile_primitive_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualProfile_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]

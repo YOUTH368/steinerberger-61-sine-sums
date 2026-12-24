@@ -257,3 +257,6 @@ leading constant for the general multi-frequency case is claimed.
 
 **Genuine raw and probability-normalized sharp BL norms, 1<p<2.**
 The actual finite density and exact rational atomic measures, and their normalized probability laws, have sharp order Θ(n^(1−p)) under both periodic BL test budgets (sum and max). See [normalized theorem](steinerberger-61-squared-error/MovingRingNormalizedSubquadraticBL.lean) and [raw theorem](steinerberger-61-squared-error/MovingRingActualRawSubquadraticBL.lean). Five new exact sources passed independent strict replay. The normalization lower absorbs the mass error with a fixed suitably small ring scale. No exact general leading constant or absolute priority claim.
+
+
+[Single-mode exact first-order mass correction, p>2](steinerberger-61-squared-error/OneModeActualCircleMass.lean): n(n∫₀¹|E_n|^p−C_p)→−C_p/2 for the actual one-mode cosine tail. The actual microscopic absolute first moment also converges, with strict independent Lean verification. Not yet the exact multi-frequency BL coefficient.

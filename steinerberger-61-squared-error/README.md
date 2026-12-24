@@ -2069,3 +2069,8 @@ Steinerberger §61, no priority claim. AI assistance used.
 ## Subquadratic genuine measure norm, 1<p<2
 
 The actual normalized and raw periodic BL distances have two-sided order Θ(n^(1−p)), for every real 1<p<2, under both sum and max budgets. [Normalized endpoint](MovingRingNormalizedSubquadraticBL.lean) SHA-256 e2e1ef5cc6ff9d6f7c9cd72fae0eb6ed6a7f5d6ce7371e23a4083010cb741c80; [raw endpoint](MovingRingActualRawSubquadraticBL.lean) SHA-256 82ec6a674384b1e04cc5ce77cb9c5b90fe3ab633f3ddd985cfc5e443becf6a0c. Five exact new sources passed strict author and independent source-first replay; 121-source combined closure, exact previously compiled public prerequisites reused (not a cold full closure). Details and independent logs in subquad-measure-review/. No exact leading coefficient claimed. AI assistance used.
+
+
+## Single-frequency exact first-order mass correction, p>2
+
+[OneModeActualCircleMass.lean](OneModeActualCircleMass.lean), SHA-256 8bab70bedf7c3d576412d463c8901b8ed12ebf6403cdce4550abe9fb380ac6a9, proves for every real p>2 that n(n∫₀¹|E_n(x)|^p dx−C_p)→−C_p/2, where E_n is the actual one-mode cosine tail and C_p is the integral of the actual rescaled signed profile to absolute power p. [SingleModeActualFirstMoment.lean](SingleModeActualFirstMoment.lean) proves the actual microscopic weighted first absolute moment is integrable and converges. The separately verified abstract BL norm assembly handles norm algebra under scalar hypotheses, not yet the complete actual exact BL theorem. All 13 exact new sources passed strict author and independent source-first replay (standard axioms only); previously compiled exact prereqs reused. See one-mode-review/. No full multi-frequency exact constant claimed, no priority claim.

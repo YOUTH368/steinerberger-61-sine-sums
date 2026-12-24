@@ -1,0 +1,5 @@
+'SineSquareTail.singleMode_weightedEnvelope_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.singleMode_actualProfile_firstMoment_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.singleMode_actual_firstMoment_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

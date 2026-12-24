@@ -1,0 +1,4 @@
+'SingleModeSuperquadratic.scaled_initial_half_cell_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleModeSuperquadratic.actual_scalar_first_correction_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
