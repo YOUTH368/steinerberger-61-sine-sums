@@ -1,0 +1,5 @@
+'SineMovingRing.actualFinitePowerMeasure_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.actualAtomPowerMeasure_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.actualRawPowerMeasure_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.actualRawPowerMeasure_BL_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.actualRawPowerBL_sharp_order' depends on axioms: [propext, Classical.choice, Quot.sound]

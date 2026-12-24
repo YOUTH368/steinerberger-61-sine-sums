@@ -2035,3 +2035,32 @@ public argument from AdaptiveActualLocalTest.lean, with namespace/import
 isolation; no new midpoint result claimed. Logs in superquad-closed-review/.
 No independently cold full closure claim. AI assistance used; proof prose
 CC BY 4.0, Lean MIT. No priority or journal acceptance claim.
+
+
+## Genuine raw and normalized probability measures: sharp BL norm, p>2
+
+[MovingRingActualProbabilityMeasures.lean](MovingRingActualProbabilityMeasures.lean)
+constructs the actual finite density measure using withDensity, and the exact
+countable rational atomic measure as a weighted sum of Dirac laws. It proves
+their total masses and the actual normalized probability laws, together with
+integral identities for the original normalized expectation functionals.
+
+[MovingRingActualRawSharpBL.lean](MovingRingActualRawSharpBL.lean)
+(SHA-256 66e16a2a4a752599785198a402a4808241beeeb6ab0852c3dc4b5d1dec7dd2aa)
+and [MovingRingNormalizedSharpBL.lean](MovingRingNormalizedSharpBL.lean)
+(SHA-256 ff27945d01b93bdd0f7d0260cd7140d7b4703986ba00e6d97238c3c656e99ef4)
+prove direct nonempty bounded Lipschitz-test supremum distances of the genuine
+actual raw finite and normalized probability measures have sharp order Θ_p(1/n)
+for every real p>2, under both the sum and max BL conventions. Probability
+normalization is eventual; all needed positivity, integrability and mass
+bounds are proved. No exact leading coefficient for the multi-frequency p>2
+case is asserted. The separate actual raw sum-budget test-functional supremum
+is [SharpActualSuperquadraticBLTwoSided.lean](SharpActualSuperquadraticBLTwoSided.lean).
+
+All seven new exact modules passed strict author and independent source-first
+fresh replays, using only standard axioms. Final union raw closure 98 sources;
+normalized 97. Reviewer reused exact source-matched previously independently
+compiled upper and lower prerequisites, and freshly built each new endpoint.
+Not a separate cold replay of every dependency. Exact logs in
+superquad-measure-review/. No claim to solve all local-extrema questions in
+Steinerberger §61, no priority claim. AI assistance used.

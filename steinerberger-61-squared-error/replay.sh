@@ -356,3 +356,11 @@ run -o "$d/MovingRingRationalGeometryJoined.olean" "$d/MovingRingRationalGeometr
 run -o "$d/MovingRingAtomsAbstractJoined.olean" "$d/MovingRingAtomsAbstractJoined.lean"
 run -o "$d/MovingRingLowerTransferJoined.olean" "$d/MovingRingLowerTransferJoined.lean"
 run -o "$d/MovingRingActualLower.olean" "$d/MovingRingActualLower.lean"
+
+run -o "$d/MovingRingNormalizedLower.olean" "$d/MovingRingNormalizedLower.lean"
+run -o "$d/MovingRingActualProbabilityMeasures.olean" "$d/MovingRingActualProbabilityMeasures.lean"
+run -o "$d/MovingRingNormalizedUpperTransfer.olean" "$d/MovingRingNormalizedUpperTransfer.lean"
+run -o "$d/MovingRingNormalizedSharpBL.olean" "$d/MovingRingNormalizedSharpBL.lean"
+run -o "$d/MovingRingActualRawSharpBL.olean" "$d/MovingRingActualRawSharpBL.lean"
+run -o "$d/SharpActualSuperquadraticBLFunctional.olean" "$d/SharpActualSuperquadraticBLFunctional.lean"
+run -o "$d/SharpActualSuperquadraticBLTwoSided.olean" "$d/SharpActualSuperquadraticBLTwoSided.lean"

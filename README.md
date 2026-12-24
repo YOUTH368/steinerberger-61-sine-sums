@@ -243,3 +243,13 @@ This statement concerns bounded-Lipschitz tests; the new direct supremum
 and normalized probability-law wrappers are separate. All new exact
 sources passed strict author and independent replays using only standard
 axioms. No claim of solving all local-extrema questions in §61.
+
+
+**[Genuine raw and probability-normalized sharp BL norms, p>2](steinerberger-61-squared-error/MovingRingNormalizedSharpBL.lean)**:
+actual withDensity finite measure and countable weighted Dirac atomic measure,
+positive finite masses and genuine normalized probabilities. Direct
+supremum sharp Θ(1/n) theorems for both sum and max BL test budgets, for raw
+and normalized laws, are now strictly Lean verified independently. See
+[raw actual measure BL](steinerberger-61-squared-error/MovingRingActualRawSharpBL.lean).
+The earlier tested p>2 rate is upgraded to the actual measure norm; no
+leading constant for the general multi-frequency case is claimed.

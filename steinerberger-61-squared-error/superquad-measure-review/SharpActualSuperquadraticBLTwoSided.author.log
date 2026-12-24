@@ -1,0 +1,3 @@
+'SineSquareTail.actualGeneralPBLNorm_superquadratic_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

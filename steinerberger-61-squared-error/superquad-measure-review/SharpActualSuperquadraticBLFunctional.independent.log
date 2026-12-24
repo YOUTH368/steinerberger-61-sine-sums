@@ -1,0 +1,2 @@
+'SineSquareTail.actualGeneralPBLValues_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualGeneralPBLNorm_superquadratic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
