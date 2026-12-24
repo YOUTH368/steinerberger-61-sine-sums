@@ -1,0 +1,56 @@
+NormalizedQuarticGapRational
+exit=0
+'NormalizedQuarticGap.gap_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.gap_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.normalized_gap_strong_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.proxySaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticBoxInteger
+exit=0
+'NormalizedQuarticBox.box21_exact' does not depend on any axioms
+
+NormalizedQuarticBoxCompressedQ3
+exit=0
+'NormalizedQuarticBox.q3P_correct' depends on axioms: [propext, Quot.sound]
+'NormalizedQuarticBox.q3box1_exact' does not depend on any axioms
+'NormalizedQuarticBox.q3box2_exact' does not depend on any axioms
+'NormalizedQuarticBox.q3box1_threshold' does not depend on any axioms
+'NormalizedQuarticBox.q3box2_threshold' does not depend on any axioms
+
+NormalizedQuarticElementary
+exit=0
+'NormalizedQuarticGap.gamma_lt_three_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.log_two_pi_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.one_sub_cos_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.one_sub_cos_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticBoxIntegral
+exit=0
+'NormalizedQuarticBox.tripleBoxIntegral_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticPhaseFive
+exit=0
+'NormalizedQuarticGap.phaseFive_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseFive_q2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseFive_q3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseFive_q4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseFive_q5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseFive_q6' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticWeightRational
+exit=0
+'NormalizedQuarticGap.q3_weight_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.q2_weight_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticProfileLocal
+exit=0
+'NormalizedQuarticGap.correction_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.correction_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.profile_near_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.profile_middle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticCutoffPolynomialRate
+exit=0
+'SineSquareTail.quartetActualMajorant_le_growthProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetPowerEnvelope_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_cutoff_polynomial_rate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,41 @@
+/- SPDX-License-Identifier: MIT -/
+import NormalizedQuarticBoxInteger
+set_option warningAsError true
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+namespace NormalizedQuarticBox
+
+/-- Exact, nonuniform interval endpoints in units of 1/3. The stronger
+q=3 weight bound is (59/100)*36/(36k²−1). -/
+def q3points : List Int := [-192,-180,-168,-156,-144,-132,-120,-108,-96,-84,-72,-66,-60,-54,-48,-42,-36,-35,-33,-31,-29,-27,-25,-23,-21,-19,-17,-15,-13,-11,-9,-8,-7,-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7,8,9,11,13,15,17,19,21,23,25,27,29,31,33,35,36,42,48,54,60,66,72,84,96,108,120,132,144,156,168,180,192]
+def q3P : Array Nat := #[0,10285714,12803196,13917747,14543833,14944277,15222269,15426466,15582783,15706282,15806309,15888972,15958429,16017610,16068637,16113086,16152152,16186757,16217623,16245325,16270326,16293003,16313665,16332569,16349930,16365930,16380723,16394440,16407195,16419085,16430196,16440602,16450367,16459549,16468199,16476362,16484078,16491382,16498307,16504881,16511131,16517079,16522748,16528156,16533321,16538259,16542984,16547510,16551850,16556014,16560014,16563858,16567556,16571116,16574545,16577850,16581038,16584115,16587087,16589959,16592736,16595423,16598024,16600543,16602984,16605350,16607645,16609872,16612034,16614134,16616174,16618157,16620086,16621962,16623788,16625565,16627296,16628982,16630625,16632227,16633789,16635313,16636800,16638251,16639668,16641052,16642404,16643725,16645016,16646278,16647512,16648719,16649900,16651056,16652187,16653295,16654380,16655442,16656483,16657503,16658503,16659483,16660444,16661386,16662310,16663217,16664106,16664979,16665836,16666677,16667503,16668314,16669111,16669894,16670663,16671419,16672162,16672892,16673610,16674316,16675010,16675693,16676364,16677024,16677674,16678314,16678943,16679563,16680173,16680773,16681364]
+
+def q3Psum (n : Nat) : Nat :=
+  (List.range n).foldl (fun s k=>s+pden*36/(36*(k+1)^2-1)) 0
+
+theorem q3P_correct : q3P = ((List.range 131).map q3Psum).toArray := by decide
+
+def q3lower (a b : Int) : Nat :=
+  let mn := if a ≤ 0 ∧ 0 ≤ b then 0 else min a.natAbs b.natAbs
+  let mx := max a.natAbs b.natAbs
+  if mx=0 then 0 else den*59*3*q3P[mn/3]!/(100*2*mx*pden)
+
+def q3intervals : List (Int×Int) := q3points.zip (q3points.drop 1)
+
+def q3box (m : Int) : Nat :=
+  let I := q3intervals
+  let vals := I.map fun (a,b)=>(a,b,(b-a).natAbs*q3lower a b)
+  vals.foldl (fun s (a,b,A)=>s+vals.foldl (fun t (c,d,B)=>t+A*B*q3lower (m-b-d) (m-a-c)) 0) 0
+
+theorem q3box1_exact : q3box 1 = 3044448898725302 := by decide
+theorem q3box2_exact : q3box 2 = 3010423570946486 := by decide
+
+theorem q3box1_threshold : 3*q3box 1 > den^3*3^2 := by rw [q3box1_exact]; decide
+theorem q3box2_threshold : 3*q3box 2 > den^3*3^2 := by rw [q3box2_exact]; decide
+
+#print axioms q3P_correct
+#print axioms q3box1_exact
+#print axioms q3box2_exact
+#print axioms q3box1_threshold
+#print axioms q3box2_threshold
+end NormalizedQuarticBox
