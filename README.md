@@ -287,3 +287,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 [Quartic full-frequency cutoff ingredients](steinerberger-61-squared-error/QuarticTupleCommonGeometry.lean): actual noncommon tuple mixing bounds, uniform microscopic local tuple discrepancy and exact common-root partition. Independently strictly verified; final infinite weighted cutoff transfer remains in progress.
+
+
+[Actual quartic selected cell transport and error](steinerberger-61-squared-error/QuarticTupleCommonError.lean): exact common-root microscopic transport and uniform local test error under scalar midpoint premise. Independent strict verification; global weighted sum and cutoff remain separate.

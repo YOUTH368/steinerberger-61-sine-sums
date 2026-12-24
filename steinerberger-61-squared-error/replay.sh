@@ -474,3 +474,6 @@ run -o "$d/QuarticTupleMixingBound.olean" "$d/QuarticTupleMixingBound.lean"
 run -o "$d/QuarticLocalTupleBounds.olean" "$d/QuarticLocalTupleBounds.lean"
 run -o "$d/QuarticLocalTupleIntegral.olean" "$d/QuarticLocalTupleIntegral.lean"
 run -o "$d/QuarticTupleCommonGeometry.olean" "$d/QuarticTupleCommonGeometry.lean"
+
+run -o "$d/QuarticTupleTransport.olean" "$d/QuarticTupleTransport.lean"
+run -o "$d/QuarticTupleCommonError.olean" "$d/QuarticTupleCommonError.lean"
