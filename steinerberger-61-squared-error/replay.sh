@@ -566,3 +566,7 @@ run -o "$d/NormalizedQuarticActualBoxQ2.olean" "$d/NormalizedQuarticActualBoxQ2.
 run -o "$d/NormalizedQuarticFullCubicQ2.olean" "$d/NormalizedQuarticFullCubicQ2.lean"
 run -o "$d/JointPeriodicCesaro.olean" "$d/JointPeriodicCesaro.lean"
 run -o "$d/QuarticActualJointCesaro.olean" "$d/QuarticActualJointCesaro.lean"
+run -o "$d/EmpiricalWeakCompact.olean" "$d/EmpiricalWeakCompact.lean"
+run -o "$d/ActualEmpiricalWeakMeasure.olean" "$d/ActualEmpiricalWeakMeasure.lean"
+run -o "$d/ActualQuarticEmpiricalWeak.olean" "$d/ActualQuarticEmpiricalWeak.lean"
+run -o "$d/NormalizedQuarticActualResonantLink.olean" "$d/NormalizedQuarticActualResonantLink.lean"

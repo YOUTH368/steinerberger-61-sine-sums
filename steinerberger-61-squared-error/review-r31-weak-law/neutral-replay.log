@@ -1,0 +1,34 @@
+EmpiricalWeakCompact exit=0
+'EmpiricalWeakCompact.exists_probability_limit_of_lipschitz_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EmpiricalWeakCompact.exists_probability_limit_of_continuous_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ActualEmpiricalWeakMeasure exit=0
+'EmpiricalWeakCompact.empiricalProbability_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EmpiricalWeakCompact.empiricalProbability_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EmpiricalWeakCompact.empiricalProbability_weak_limit_of_cesaro' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ActualQuarticEmpiricalWeak exit=0
+'EmpiricalWeakCompact.common_interval_of_eventual_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EmpiricalWeakCompact.empirical_weak_of_lipschitz_cesaro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_normalized_empirical_weak_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_raw_empirical_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticActualResonantLink exit=0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'NormalizedQuarticGap.actualResProfile_q2_cubic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.qWeightMass_eq_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualResProfile_cubic_cos_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualResProfile_q3_cubic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
