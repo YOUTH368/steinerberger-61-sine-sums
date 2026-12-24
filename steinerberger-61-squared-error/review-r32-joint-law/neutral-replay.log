@@ -1,0 +1,56 @@
+JointPeriodicRecurrence exit=0
+'QuarticProfiniteTransfer.joint_recurrent_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MetricEmpiricalWeak exit=0
+'MetricEmpiricalWeak.empiricalProbability_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MetricEmpiricalWeak.empiricalProbability_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MetricEmpiricalWeak.empirical_weak_of_lipschitz_cesaro' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MetricEmpiricalRecurrence exit=0
+'MetricEmpiricalWeak.empiricalProbability_measure_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MetricEmpiricalWeak.mem_support_of_empirical_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MetricEmpiricalShadow exit=0
+'MetricEmpiricalWeak.empirical_support_subset_of_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticJointWeak exit=0
+'SineResonance.jointSpace_dist_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.quarticJointCoordinate_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_joint_empirical_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticJointProfinite exit=0
+'SineResonance.quarticJointLimit_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_joint_shadowing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_joint_recurrent_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_joint_positive_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticJointClusterSet exit=0
+'SineResonance.actualQuartic_joint_cluster_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_joint_cluster_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticJointSupport exit=0
+'SineResonance.actualQuartic_joint_empirical_support_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticNormalizedExplicitSharpCutoff exit=0
+'SineSquareTail.actualQuartic_normalized_cluster_explicit_sharp_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.actualQuartic_normalized_test_cutoff_explicit_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.actualQuartic_normalized_norm_cutoff_explicit_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.quarticNormalizedProfiniteLimit_explicit_sharp_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.actualQuartic_normalized_cluster_finite_explicit_sharp_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.actualQuartic_normalized_extrema_explicit_sharp_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+NormalizedQuarticWeightMassExact exit=0
+'NormalizedQuarticGap.qWeightMass_one_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.qWeightMass_two_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
