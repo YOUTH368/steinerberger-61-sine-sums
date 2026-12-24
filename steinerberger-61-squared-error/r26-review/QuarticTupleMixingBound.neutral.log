@@ -1,0 +1,3 @@
+'SineSquareTail.four_product_noncommon_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuarticTupleMix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuarticTupleMix_integral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

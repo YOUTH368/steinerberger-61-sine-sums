@@ -469,3 +469,8 @@ run -o "$d/CriticalInverseSineAmplitude.olean" "$d/CriticalInverseSineAmplitude.
 run -o "$d/CriticalAbelGlobal.olean" "$d/CriticalAbelGlobal.lean"
 
 run -o "$d/ActualFiniteModeGlobalMeasures.olean" "$d/ActualFiniteModeGlobalMeasures.lean"
+
+run -o "$d/QuarticTupleMixingBound.olean" "$d/QuarticTupleMixingBound.lean"
+run -o "$d/QuarticLocalTupleBounds.olean" "$d/QuarticLocalTupleBounds.lean"
+run -o "$d/QuarticLocalTupleIntegral.olean" "$d/QuarticLocalTupleIntegral.lean"
+run -o "$d/QuarticTupleCommonGeometry.olean" "$d/QuarticTupleCommonGeometry.lean"

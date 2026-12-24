@@ -1,0 +1,3 @@
+'SineSquareTail.quartetCommonRoots_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetSelected_local_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartet_actual_partition' depends on axioms: [propext, Classical.choice, Quot.sound]

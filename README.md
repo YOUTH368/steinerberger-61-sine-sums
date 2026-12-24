@@ -284,3 +284,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 [True global finite-mode measures and probability BL LP limits](steinerberger-61-squared-error/ActualFiniteModeGlobalMeasures.lean): genuine finite withDensity and weighted Dirac objects, actual normalized probabilities, exact periodic BL supremum limits. Independent strict Lean verification of fixed finite frequency mixtures, every p>2.
+
+
+[Quartic full-frequency cutoff ingredients](steinerberger-61-squared-error/QuarticTupleCommonGeometry.lean): actual noncommon tuple mixing bounds, uniform microscopic local tuple discrepancy and exact common-root partition. Independently strictly verified; final infinite weighted cutoff transfer remains in progress.

@@ -1,0 +1,3 @@
+'SineSquareTail.quartet_scalar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.four_product_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetLocalTestError_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
