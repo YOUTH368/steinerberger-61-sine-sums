@@ -1,0 +1,10 @@
+QuarticGenericExtremaLimit
+exit=0
+'QuarticProfiniteTransfer.eventually_between_residue_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.liminf_limsup_of_attained_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.liminf_limsup_of_grid_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticActualExtremaLimit
+exit=0
+'SineResonance.actualQuartic_raw_eventual_finite_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_raw_exact_liminf_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
