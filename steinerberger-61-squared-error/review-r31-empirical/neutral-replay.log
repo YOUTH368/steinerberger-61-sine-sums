@@ -1,0 +1,37 @@
+QuarticNormalizedActualExtrema.lean strict neutral exit=0
+'SineSquareTail.actualQuartic_normalized_cluster_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_normalized_eventual_finite_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.actualQuartic_normalized_exact_liminf_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_normalized_cluster_finite_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineSquareTail.actualQuartic_normalized_cluster_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticPolynomialClusterRate.lean strict neutral exit=0
+'SineResonance.actualQuartic_raw_cluster_polynomial_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_raw_cluster_finite_polynomial_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_raw_extrema_polynomial_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualQuarticNormalizedComplementTransfer.lean strict neutral exit=0
+'SineSquareTail.quarticNormalizedResidueLP_any_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticNormalized_genuine_factorial_complement_same_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+PeriodicallyApproximatedCesaro.lean strict neutral exit=0
+'QuarticProfiniteTransfer.periodic_mean_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.eventual_periodic_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.mean_eventual_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GenericCesaroCutoffs.lean strict neutral exit=0
+'QuarticProfiniteTransfer.cesaro_tests_of_periodic_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticEmpiricalActual.lean strict neutral exit=0
+'SineSquareTail.actualQuartic_normalized_periodic_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_normalized_cesaro_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_raw_periodic_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_raw_cesaro_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
