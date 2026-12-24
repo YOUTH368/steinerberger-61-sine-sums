@@ -302,3 +302,5 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 **R29 additional result:** [Exact raw liminf and limsup](steinerberger-61-squared-error/QuarticActualExtremaLimit.lean) for both bounded-Lipschitz conventions are attained by divergent subsequences of the original full quartic error measure. The same vanishing cutoff controls approximation of these extrema by finite residue LP extrema, and every sufficiently large index lies between the finite extrema with cutoff error plus arbitrary positive slack. Strict independent replays: [scope and receipt](steinerberger-61-squared-error/review-r29/raw-extrema.md).
+
+[Quantitative approximation of the entire raw cluster set](steinerberger-61-squared-error/QuarticRawClusterApproximation.lean): for either budget the finite LP residue values and the genuine cluster set approximate each other within the vanishing cutoff, and the cluster width has an explicit strictly positive lower bound. No claim that the cluster set is an interval.

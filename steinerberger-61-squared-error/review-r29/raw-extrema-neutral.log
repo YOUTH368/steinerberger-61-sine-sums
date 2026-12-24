@@ -8,3 +8,11 @@ QuarticActualExtremaLimit
 exit=0
 'SineResonance.actualQuartic_raw_eventual_finite_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SineResonance.actualQuartic_raw_exact_liminf_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticRawClusterApproximation
+exit=0
+'SineResonance.actualQuartic_raw_cluster_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_raw_cluster_finite_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_raw_cluster_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuarticRawClusterGap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_raw_cluster_width' depends on axioms: [propext, Classical.choice, Quot.sound]
