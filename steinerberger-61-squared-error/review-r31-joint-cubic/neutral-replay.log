@@ -1,0 +1,82 @@
+NormalizedQuarticBoxSum exit=0
+'NormalizedQuarticBox.rect_sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.tripleGrid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticFloorWeights exit=0
+'NormalizedQuarticBox.pSum_eq_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.q3P_lookup' depends on axioms: [propext, Quot.sound]
+'NormalizedQuarticBox.floorWeight2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.floorWeight3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.floorDensity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticIntervalAbs exit=0
+'NormalizedQuarticBox.minAbsInt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.maxAbsInt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.interval_abs_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticIntegerGrid exit=0
+'NormalizedQuarticBox.integerGrid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticWeightSeries exit=0
+'NormalizedQuarticGap.qWeightMass_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.qWeightMass_q2_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.qWeightMass_q3_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticListSumBridge exit=0
+'NormalizedQuarticBox.foldl_range_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.foldl_list_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticWeightedBand exit=0
+'SineResonance.weightedBandProduct_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.weightedBandProduct_integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.weightedBandProduct_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticQ3Geometry exit=0
+'NormalizedQuarticBox.q3Width_finite' depends on axioms: [propext]
+'NormalizedQuarticBox.q3Bounds_finite' depends on axioms: [propext]
+'NormalizedQuarticBox.q3Order_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticBandFloor exit=0
+'NormalizedQuarticBox.weightedBand_floor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.q2_interval_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.q3_interval_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticQ2Grid exit=0
+'NormalizedQuarticBox.q2Lo_get' depends on axioms: [propext]
+'NormalizedQuarticBox.q2W_get' depends on axioms: [propext]
+'NormalizedQuarticBox.q2GridSum_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticQ3Grid exit=0
+'NormalizedQuarticBox.q3Vals_get' depends on axioms: [propext, Quot.sound]
+'NormalizedQuarticBox.q3GridSum1_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.q3GridSum2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticActualBoxQ3 exit=0
+'NormalizedQuarticBox.actual_finite_q3_cubic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticFullWeight exit=0
+'NormalizedQuarticGap.fullResWeight_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fullResWeight_prefix_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fullResWeight_q2_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fullResWeight_q3_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticFullCubicQ3 exit=0
+'NormalizedQuarticGap.fullResCube_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fullResCube_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fullResCube_q3_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticActualBoxQ2 exit=0
+'NormalizedQuarticBox.q2_box_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.q2_band_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.actual_finite_q2_cubic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticFullCubicQ2 exit=0
+'NormalizedQuarticGap.fullResCube_q2_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+JointPeriodicCesaro exit=0
+'QuarticProfiniteTransfer.joint_cesaro_tests_of_periodic_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+QuarticActualJointCesaro exit=0
+'SineResonance.actualQuartic_joint_cesaro_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
