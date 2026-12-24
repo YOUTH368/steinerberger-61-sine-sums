@@ -525,3 +525,4 @@ run -o "$d/QuarticSumProfiniteExtrema.olean" "$d/QuarticSumProfiniteExtrema.lean
 run -o "$d/QuarticGenericExtremaLimit.olean" "$d/QuarticGenericExtremaLimit.lean"
 run -o "$d/QuarticActualExtremaLimit.olean" "$d/QuarticActualExtremaLimit.lean"
 run -o "$d/QuarticRawClusterApproximation.olean" "$d/QuarticRawClusterApproximation.lean"
+run -o "$d/QuarticNormalizedProfiniteClusterMap.olean" "$d/QuarticNormalizedProfiniteClusterMap.lean"
