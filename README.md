@@ -293,3 +293,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 **[Original infinite quartic raw max-BL arithmetic oscillation](steinerberger-61-squared-error/QuarticOriginalProgressionGap.lean)**: unconditional actual p=4 original centered sine measure, n times its raw max-budget bounded-Lipschitz distance to the rational atom measure has no finite limit; a fixed pair of integer progressions stays separated by a positive gap. This supersedes the earlier finite-only scope. Sixteen new modules independently strict verified; [verification and precise scope](steinerberger-61-squared-error/review-r27/README.md).
+
+
+[Two honest factorial limit values](steinerberger-61-squared-error/QuarticFactorialLimitTransfer.lean): full original p4 raw max scaled distance converges to distinct finite numbers along n=2k! and n=2k!−1. [Actual normalized probability uniform cutoff](steinerberger-61-squared-error/ActualQuarticNormalizedProbability.lean) proved separately, no normalized oscillation claim. Both exact new results independently strictly verified.

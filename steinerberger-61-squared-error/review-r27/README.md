@@ -22,3 +22,18 @@ fd31d886907693ecf7eb2fbffa37f46a073c0278e4c4a3a1d6d50b40fd1fea69  QuarticProfile
 ```
 
 See [independent strict transcript](neutral-replay.log), [full closure manifest](full-closure-SHA256SUMS), [full closure topological list](full-closure-modules.txt). Scope: actual original infinite centered sine p=4 raw maximum-budget BL norm nonconvergence, actual fixed progression gap, actual raw norm cutoff both budgets. No full normalized or raw-sum oscillation claim.
+
+
+## Factorial limit and normalized cutoff delta
+
+Five further exact modules independently compile strict with 12 standard-axiom checkpoints. Full raw factorial closure 191 and normalized closure 192 source files, both matched with preceding public package checksums plus the exact reconstructed joined module.
+
+```
+968ee7b6728b4763731d7e7e0c5d37617716300b3e0aaebaebc9279f5f306c6e  QuarticFactorialLimitTransfer.lean
+7a276414ba328ebb8d9ab25c45bd1dac4d4aa51065cd67e6883a58db3020de81  ActualQuarticNormalizedAlgebra.lean
+801f195829911e47f365978a1e3a888bae45d2983e0d7d3ffa385d673f249e42  ActualQuarticNormalizedBounds.lean
+2ecfd1cd130f29076b177a582ea4cbc44693b8ec0a5c809750386809408a2744  ActualQuarticNormalizedCutoff.lean
+c2c7d7863d7e9cb1bc3f2592bd9d9ec4a909a1fb6d532a018af80e85dfbcd9c9  ActualQuarticNormalizedProbability.lean
+```
+
+[Neutral transcript](factorial-normalized-neutral-replay.log); [factorial closure](factorial-full-closure-SHA256SUMS); [normalized closure](normalized-full-closure-SHA256SUMS). The factorial result is actual raw max only; normalized result is a uniform tested approximation, not a normalized oscillation claim.

@@ -2147,3 +2147,12 @@ The stronger [QuarticOriginalProgressionGap.lean](QuarticOriginalProgressionGap.
 Proof structure: actual global tested ordered-quartet error, summable coefficient-weighted majorant, full density and rational atom tuple expansions, uniform n-scaled cutoff for all n≥2, finite canonical atom identity by weak-limit uniqueness, and quantitative fixed-progression transfer. [ActualQuarticUnconditionalCutoff.lean](ActualQuarticUnconditionalCutoff.lean) is the actual unconditional uniform tested cutoff. [ActualQuarticBLNormCutoff.lean](ActualQuarticBLNormCutoff.lean) gives the uniform raw norm cutoff for both BL budget conventions; the full no-limit theorem here is only for the **raw max budget**, not raw sum budget or normalized probability distances. No claim for arbitrary real p>2 or irrational extinction.
 
 All 16 new modules passed strict author and independent source-first delta replay with standard axioms only. The exact 190-source closure is recorded under [review-r27](review-r27/README.md), matched against public package checksums plus reproducible joined source. No claim of fresh whole-repository cold replay or human peer review.
+
+
+### Honest factorial subsequence limits and actual normalized cutoff
+
+[QuarticFactorialLimitTransfer.lean](QuarticFactorialLimitTransfer.lean) strengthens the actual raw max-BL oscillation: both nD_n sequences along n=2k! and n=2k!−1 converge to finite real numbers A and B, with A−B≥δ₄>0. The common cutoff limits along factorial residues are transferred by a direct Cauchy argument using uniform approximation, not merely a failure of convergence. Exact SHA-256 968ee7b6728b4763731d7e7e0c5d37617716300b3e0aaebaebc9279f5f306c6e.
+
+[ActualQuarticNormalizedProbability.lean](ActualQuarticNormalizedProbability.lean), with [ActualQuarticNormalizedCutoff.lean](ActualQuarticNormalizedCutoff.lean), proves uniform n-scaled tested discrepancy approximation of the actual normalized p4 probability measures by the corresponding finite prefix. All sufficiently large n,M, every continuous periodic unit BL test, errors controlled by a vanishing tail and strictly positive mass denominators. Genuine full probability expectation identity and canonical normalized finite expression are proved. This does **not** assert convergence or nonconvergence of the normalized BL coefficient. Exact SHA-256 c2c7d7863d7e9cb1bc3f2592bd9d9ec4a909a1fb6d532a018af80e85dfbcd9c9.
+
+Five more exact modules independently strict replayed. See [R27 verification](review-r27/README.md).

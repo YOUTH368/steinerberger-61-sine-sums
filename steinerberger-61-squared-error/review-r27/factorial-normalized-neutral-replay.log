@@ -1,0 +1,23 @@
+QuarticFactorialLimitTransfer
+'QuarticProfiniteTransfer.common_subsequence_limit_of_cutoffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuarticProfiniteTransfer.factorial_zero_residue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.factorial_last_residue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_factorial_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualQuarticNormalizedAlgebra
+'SineSquareTail.normalized_scaled_diff_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualQuarticNormalizedBounds
+'SineSquareTail.quartic_atom_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartic_full_scaled_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartic_prefix_scaled_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartic_prefix_atom_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualQuarticNormalizedCutoff
+'SineSquareTail.quarticNormalized_uniform_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualQuarticNormalizedProbability
+'SineSquareTail.quarticNormalized_eq_actualProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticCanonicalNormalizedPrefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
