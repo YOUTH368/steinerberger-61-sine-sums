@@ -1,0 +1,7 @@
+'SineResonance.actualQuartic_normalized_max_cluster_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_normalized_max_limsup_liminf_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_normalized_max_empirical_support_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

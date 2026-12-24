@@ -624,3 +624,4 @@ run -o "$d/NormalizedQuarticCanonicalGridUtilities.olean" "$d/NormalizedQuarticC
 run -o "$d/NormalizedQuarticCanonicalActualGap.olean" "$d/NormalizedQuarticCanonicalActualGap.lean"
 run -o "$d/QuarticFiniteDenominatorAggregates.olean" "$d/QuarticFiniteDenominatorAggregates.lean"
 run -o "$d/NormalizedQuarticActualClosedGap.olean" "$d/NormalizedQuarticActualClosedGap.lean"
+run -o "$d/NormalizedQuarticActualGapCorollaries.olean" "$d/NormalizedQuarticActualGapCorollaries.lean"
