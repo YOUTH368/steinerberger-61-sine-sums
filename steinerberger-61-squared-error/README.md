@@ -2064,3 +2064,8 @@ compiled upper and lower prerequisites, and freshly built each new endpoint.
 Not a separate cold replay of every dependency. Exact logs in
 superquad-measure-review/. No claim to solve all local-extrema questions in
 Steinerberger §61, no priority claim. AI assistance used.
+
+
+## Subquadratic genuine measure norm, 1<p<2
+
+The actual normalized and raw periodic BL distances have two-sided order Θ(n^(1−p)), for every real 1<p<2, under both sum and max budgets. [Normalized endpoint](MovingRingNormalizedSubquadraticBL.lean) SHA-256 e2e1ef5cc6ff9d6f7c9cd72fae0eb6ed6a7f5d6ce7371e23a4083010cb741c80; [raw endpoint](MovingRingActualRawSubquadraticBL.lean) SHA-256 82ec6a674384b1e04cc5ce77cb9c5b90fe3ab633f3ddd985cfc5e443becf6a0c. Five exact new sources passed strict author and independent source-first replay; 121-source combined closure, exact previously compiled public prerequisites reused (not a cold full closure). Details and independent logs in subquad-measure-review/. No exact leading coefficient claimed. AI assistance used.

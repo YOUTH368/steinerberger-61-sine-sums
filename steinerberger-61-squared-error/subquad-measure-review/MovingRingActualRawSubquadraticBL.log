@@ -1,0 +1,3 @@
+'SineMovingRing.actualRawSubquadraticMeasure_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.actualRawSubquadraticMeasure_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.actualRawSubquadraticBL_sharp_order' depends on axioms: [propext, Classical.choice, Quot.sound]

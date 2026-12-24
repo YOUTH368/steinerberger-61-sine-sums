@@ -364,3 +364,9 @@ run -o "$d/MovingRingNormalizedSharpBL.olean" "$d/MovingRingNormalizedSharpBL.le
 run -o "$d/MovingRingActualRawSharpBL.olean" "$d/MovingRingActualRawSharpBL.lean"
 run -o "$d/SharpActualSuperquadraticBLFunctional.olean" "$d/SharpActualSuperquadraticBLFunctional.lean"
 run -o "$d/SharpActualSuperquadraticBLTwoSided.olean" "$d/SharpActualSuperquadraticBLTwoSided.lean"
+
+run -o "$d/MovingRingNormalizedRateTransfer.olean" "$d/MovingRingNormalizedRateTransfer.lean"
+run -o "$d/MovingRingSubquadraticRawWithScale.olean" "$d/MovingRingSubquadraticRawWithScale.lean"
+run -o "$d/MovingRingNormalizedSubquadratic.olean" "$d/MovingRingNormalizedSubquadratic.lean"
+run -o "$d/MovingRingNormalizedSubquadraticBL.olean" "$d/MovingRingNormalizedSubquadraticBL.lean"
+run -o "$d/MovingRingActualRawSubquadraticBL.olean" "$d/MovingRingActualRawSubquadraticBL.lean"

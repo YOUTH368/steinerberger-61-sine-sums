@@ -253,3 +253,7 @@ and normalized laws, are now strictly Lean verified independently. See
 [raw actual measure BL](steinerberger-61-squared-error/MovingRingActualRawSharpBL.lean).
 The earlier tested p>2 rate is upgraded to the actual measure norm; no
 leading constant for the general multi-frequency case is claimed.
+
+
+**Genuine raw and probability-normalized sharp BL norms, 1<p<2.**
+The actual finite density and exact rational atomic measures, and their normalized probability laws, have sharp order Θ(n^(1−p)) under both periodic BL test budgets (sum and max). See [normalized theorem](steinerberger-61-squared-error/MovingRingNormalizedSubquadraticBL.lean) and [raw theorem](steinerberger-61-squared-error/MovingRingActualRawSubquadraticBL.lean). Five new exact sources passed independent strict replay. The normalization lower absorbs the mass error with a fixed suitably small ring scale. No exact general leading constant or absolute priority claim.

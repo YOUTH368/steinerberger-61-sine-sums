@@ -1,0 +1,3 @@
+'SineMovingRing.actualSubquadratic_mass_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.normalizedSubquadratic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.normalizedSubquadratic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SineMovingRing.actualSubquadratic_raw_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineMovingRing.actualSubquadratic_fixed_scale_raw_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
