@@ -1,0 +1,5 @@
+'SineResonance.canonicalQuarticGrid_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalQuarticTailGrid_subset_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalQuarticGrid_mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalQuarticGrid_firstMoment_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalQuarticGrid_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

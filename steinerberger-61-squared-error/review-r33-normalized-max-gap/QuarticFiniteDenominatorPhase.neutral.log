@@ -1,0 +1,4 @@
+'SineResonance.phaseFive_add_nat_mul_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.modeAngle_reduced_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_finite_grid_phase_bridge_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_finite_grid_phase_bridge_two' depends on axioms: [propext, Classical.choice, Quot.sound]

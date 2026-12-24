@@ -1,0 +1,4 @@
+'SineResonance.gridFraction_mem_and_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.gridDenom_eq_one_iff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.gridReducedDenom_range_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.gridDenom_sum_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]

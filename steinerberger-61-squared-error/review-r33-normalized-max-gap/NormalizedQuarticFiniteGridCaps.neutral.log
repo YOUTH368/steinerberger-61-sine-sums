@@ -1,0 +1,3 @@
+'SineResonance.finiteGridAtomProbability_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteGridOriginMean_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteGridMass_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

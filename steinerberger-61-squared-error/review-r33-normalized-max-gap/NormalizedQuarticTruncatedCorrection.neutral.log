@@ -1,0 +1,7 @@
+'NormalizedQuarticGap.truncatedB_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedB_two_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedB_three_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedD2_q2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedD2_q3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedD2_small_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedD2_abs_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]

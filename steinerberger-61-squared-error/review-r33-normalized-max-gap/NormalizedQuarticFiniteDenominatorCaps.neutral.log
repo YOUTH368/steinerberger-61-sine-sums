@@ -1,0 +1,5 @@
+'SineResonance.finiteDenominatorAggregate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteGridDenomTail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteGridDenomBbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteGridDenomTbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.finiteGridDenomObar' depends on axioms: [propext, Classical.choice, Quot.sound]

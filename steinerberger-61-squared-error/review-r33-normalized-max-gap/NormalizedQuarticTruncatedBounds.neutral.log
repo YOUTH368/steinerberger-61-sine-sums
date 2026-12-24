@@ -1,0 +1,5 @@
+'NormalizedQuarticGap.truncatedM_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedCubicCoefficient_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedCubicCoefficient_q2_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedCubicCoefficient_q3_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedM_one_eventually_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

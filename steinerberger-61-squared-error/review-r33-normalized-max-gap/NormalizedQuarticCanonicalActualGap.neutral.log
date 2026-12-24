@@ -1,0 +1,1 @@
+'SineResonance.canonicalQuarticGrid_gap_from_aggregates' depends on axioms: [propext, Classical.choice, Quot.sound]

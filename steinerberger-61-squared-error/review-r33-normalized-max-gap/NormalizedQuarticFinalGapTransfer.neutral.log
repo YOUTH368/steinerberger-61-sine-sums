@@ -1,0 +1,6 @@
+'SineResonance.normalizedWeakGap_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.normalized_proxy_weak_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonical_normalized_grid_gap_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_normalized_max_distinct_of_eventual_grid_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

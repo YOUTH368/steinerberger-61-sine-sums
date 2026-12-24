@@ -1,0 +1,6 @@
+'SineResonance.gridDenom_sum_filter_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalGridBtotal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalGridTtail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalGridOtail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalGridMtotal_eventual_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalGrid_originMean_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
