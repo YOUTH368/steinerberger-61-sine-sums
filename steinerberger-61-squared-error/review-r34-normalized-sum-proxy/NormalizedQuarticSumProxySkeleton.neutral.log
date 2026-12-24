@@ -1,0 +1,3 @@
+'NormalizedQuarticGap.sumProxy_test_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.sumProxy_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.sumProxy_budget_split' depends on axioms: [propext, Classical.choice, Quot.sound]

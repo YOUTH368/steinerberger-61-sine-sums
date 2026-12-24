@@ -1,0 +1,4 @@
+'NormalizedQuarticGap.fullResWeightedFourth_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedFirst_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualFirst_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedFirst_tendsto_one' depends on axioms: [propext, Classical.choice, Quot.sound]
