@@ -290,3 +290,6 @@ The actual finite density and exact rational atomic measures, and their normaliz
 
 
 [Actual quartic selected cell transport and error](steinerberger-61-squared-error/QuarticTupleCommonError.lean): exact common-root microscopic transport and uniform local test error under scalar midpoint premise. Independent strict verification; global weighted sum and cutoff remain separate.
+
+
+**[Original infinite quartic raw max-BL arithmetic oscillation](steinerberger-61-squared-error/QuarticOriginalProgressionGap.lean)**: unconditional actual p=4 original centered sine measure, n times its raw max-budget bounded-Lipschitz distance to the rational atom measure has no finite limit; a fixed pair of integer progressions stays separated by a positive gap. This supersedes the earlier finite-only scope. Sixteen new modules independently strict verified; [verification and precise scope](steinerberger-61-squared-error/review-r27/README.md).

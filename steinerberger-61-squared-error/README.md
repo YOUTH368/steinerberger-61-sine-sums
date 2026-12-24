@@ -2136,3 +2136,14 @@ Additional alternative critical p=2 reusable proof ingredients: [CriticalActualC
 
 
 [QuarticTupleTransport.lean](QuarticTupleTransport.lean) verifies periodic transport of selected actual tuple cell to the full microscopic line. [QuarticTupleCommonError.lean](QuarticTupleCommonError.lean) verifies per-root actual common quartet tested mismatch ≤C/n, with explicit scalar midpoint premise. Both exact new sources passed strict author and independent source-first Lean compilation with standard axioms. Remaining global weighted tuple expansion and cutoff transfer; not yet the infinite-frequency oscillation theorem.
+
+
+## R27: complete original infinite-frequency quartic oscillation (2026-12-24)
+
+For the actual centered sine harmonic error E_n, let μ_n=n|E_n|⁴ dx on the period-one interval and ν the actual countable rational atom limit. [QuarticCanonicalAtomBridge.lean](QuarticCanonicalAtomBridge.lean) proves unconditionally that **n times the raw maximum-budget bounded-Lipschitz distance between μ_n and ν does not have a finite real limit**. This is the genuine full infinite-frequency original sine measure, not a two-mode or fixed finite-frequency surrogate. The maximum budget is |ψ|≤1 and Lip ψ≤1 for continuous real period-one tests. Exact final SHA-256 3a2dfad8e35b6d4e24005a0bb5b0cadbb9c7c26e003734390d1ccdf93a895e39.
+
+The stronger [QuarticOriginalProgressionGap.lean](QuarticOriginalProgressionGap.lean) proves there exists a fixed positive integer Q and an explicit positive constant δ₄ (in the original Fourier coefficients) for which, eventually as k tends to infinity, the scaled actual distance at n=Qk exceeds the scaled actual distance at n=Qk+Q−1 by at least δ₄/2. In particular a positive arithmetic oscillation survives the entire infinite Fourier series. Exact SHA-256 35c790eaf822bba0fff7534436c7397124114687b4fcaad610c9b93ac4116290.
+
+Proof structure: actual global tested ordered-quartet error, summable coefficient-weighted majorant, full density and rational atom tuple expansions, uniform n-scaled cutoff for all n≥2, finite canonical atom identity by weak-limit uniqueness, and quantitative fixed-progression transfer. [ActualQuarticUnconditionalCutoff.lean](ActualQuarticUnconditionalCutoff.lean) is the actual unconditional uniform tested cutoff. [ActualQuarticBLNormCutoff.lean](ActualQuarticBLNormCutoff.lean) gives the uniform raw norm cutoff for both BL budget conventions; the full no-limit theorem here is only for the **raw max budget**, not raw sum budget or normalized probability distances. No claim for arbitrary real p>2 or irrational extinction.
+
+All 16 new modules passed strict author and independent source-first delta replay with standard axioms only. The exact 190-source closure is recorded under [review-r27](review-r27/README.md), matched against public package checksums plus reproducible joined source. No claim of fresh whole-repository cold replay or human peer review.

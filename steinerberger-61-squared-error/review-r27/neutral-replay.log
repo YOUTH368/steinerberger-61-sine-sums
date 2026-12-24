@@ -1,0 +1,85 @@
+QuarticTupleSummability
+'QuarticTupleSupport.quartic_tuple_product_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticTupleSupport.quartic_tuple_tail_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticProfiniteTransfer
+'QuarticProfiniteTransfer.progression_tendsto' depends on axioms: [propext, Quot.sound]
+'QuarticProfiniteTransfer.cutoff_subsequence_limit_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.no_limit_of_progression_cutoff_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.fixed_progression_gap_of_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticUniformPrefixTransfer
+'SineResonance.δ₄_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_quartic_grid_max_LP_gap_quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.quartic_actual_no_limit_of_uniform_prefix_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+QuarticTupleGlobalBound
+'SineSquareTail.quartet_actual_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartet_integrated_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetGlobalError_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticOriginalMeasureTransfer
+'SineResonance.originalQuarticScaledBL_eq_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.BLSequenceNorm_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.originalQuarticRawMaxMeasure_no_limit_of_test_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ActualQuarticInfiniteExpansion
+'SineSquareTail.quarticActualCoeff_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetPrefix_density_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetFull_density_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticWeightedMajorant
+'SineSquareTail.quartetWeightedMajorant_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetWeightedTail_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualQuarticInfiniteCutoff
+'SineSquareTail.quartetPrefix_atom_eq_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetFull_atom_eq_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticActualScaledDiff_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_scaled_cutoff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quarticMajorantTail_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticTupleLimit
+'SineSquareTail.quartetFinite_test_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetFiniteTest_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticTupleAtomSummability
+'SineSquareTail.quartet_profile_abs_integral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetWeightedLimit_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.quartetWeightedFinite_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticCanonicalPrefixTransfer
+'SineResonance.positive_sharpFourierWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalQuarticPrefix_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.originalQuarticRawMaxMeasure_no_limit_of_canonical_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ActualQuarticUnconditionalCutoff
+'SineSquareTail.actualQuartic_full_atom_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_full_scaled_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_full_scaled_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_full_uniform_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualQuarticBLNormCutoff
+'SineSquareTail.actualQuartic_BLNorm_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_BLNorm_uniform_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticProfileSharpBounds
+'SineResonance.actual_positive_profile_log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actual_positive_profile_abs_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticCanonicalAtomBridge
+'SineResonance.finiteQuarticGrid_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalQuarticPrefix_atom_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_raw_maxBL_no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticOriginalProgressionGap
+'SineResonance.actualOriginalQuartic_BL_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualOriginalQuartic_raw_maxBL_fixed_progression_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
