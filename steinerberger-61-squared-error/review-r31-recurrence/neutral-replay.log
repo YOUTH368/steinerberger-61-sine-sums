@@ -1,0 +1,22 @@
+GenericProfiniteShadowing exit=0
+'QuarticProfiniteTransfer.shadowing_of_periodic_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.recurrent_residue_of_periodic_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+QuarticActualProfiniteShadowing exit=0
+'SineSquareTail.actualQuartic_normalized_profinite_shadowing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineSquareTail.actualQuartic_normalized_cluster_recurrent_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_raw_profinite_shadowing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_raw_cluster_recurrent_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodicRecurrenceDensity exit=0
+'QuarticProfiniteTransfer.recurrence_positive_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticActualRecurrenceDensity exit=0
+'SineSquareTail.actualQuartic_normalized_cluster_positive_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_raw_cluster_positive_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]

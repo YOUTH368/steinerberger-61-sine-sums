@@ -544,3 +544,7 @@ run -o "$d/ActualQuarticNormalizedComplementTransfer.olean" "$d/ActualQuarticNor
 run -o "$d/PeriodicallyApproximatedCesaro.olean" "$d/PeriodicallyApproximatedCesaro.lean"
 run -o "$d/GenericCesaroCutoffs.olean" "$d/GenericCesaroCutoffs.lean"
 run -o "$d/QuarticEmpiricalActual.olean" "$d/QuarticEmpiricalActual.lean"
+run -o "$d/GenericProfiniteShadowing.olean" "$d/GenericProfiniteShadowing.lean"
+run -o "$d/QuarticActualProfiniteShadowing.olean" "$d/QuarticActualProfiniteShadowing.lean"
+run -o "$d/PeriodicRecurrenceDensity.olean" "$d/PeriodicRecurrenceDensity.lean"
+run -o "$d/QuarticActualRecurrenceDensity.olean" "$d/QuarticActualRecurrenceDensity.lean"
