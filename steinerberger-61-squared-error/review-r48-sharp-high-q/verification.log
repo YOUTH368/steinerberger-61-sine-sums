@@ -1,0 +1,10 @@
+PhaseSevenQHighSharp independent strict exit0
+'NormalizedQuarticGap.abs_sin_nat_mul_le_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseSeven_q_high_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseThreeWeakHighSharpMargin independent strict exit0
+'NormalizedQuarticGap.phaseThreeWeakHighSharpMargin_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseThreeWeakHighSharpGap_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phase_three_weak_high_sharp_gap_of_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

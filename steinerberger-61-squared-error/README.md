@@ -2316,3 +2316,6 @@ The exact trigonometric bound |phaseSeven(rπ/5)|≤13/8 for every natural r and
 
 ### R48: flexible exponent aggregate denominator tail
 One exact independently strict Lean module proves summability and the totient-weighted aggregate denominator tail with any exponent 1<r≤2n under the displayed nonnegative pointwise majorant. This is a conditional analytic estimate with actual full denominator weights, not a complete higher-power oscillation theorem.
+
+### R48: further high-denominator phase margin
+The exact bound |P7(rπ/q)|≤q−7 for q≥7 and the sharpened conditional scalar phase-three comparison (>7.5×10⁻⁶ under the new finer excess-weight hypotheses) independently passed strict Lean. Two modules, five standard-axiom checkpoints. This does not establish the actual refined canonical grid cap or final full-series phase separation.
