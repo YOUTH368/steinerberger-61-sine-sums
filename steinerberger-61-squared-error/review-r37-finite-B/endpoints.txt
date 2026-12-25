@@ -1,0 +1,16 @@
+UniformFiniteUltraTerm.lean: exit 0
+'NormalizedQuarticGap.truncatedBTerm_uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformFiniteUltraBBase.lean: exit 0
+'NormalizedQuarticGap.truncatedB_lower_by_uniform_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformFiniteUltraB2.lean: exit 0
+'NormalizedQuarticGap.truncatedB_two_uniform_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedB_two_ultra_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformFiniteUltraB3.lean: exit 0
+'NormalizedQuarticGap.truncatedB_three_uniform_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedB_three_ultra_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformFiniteUltraBoth.lean: exit 0
+'NormalizedQuarticGap.eventually_truncatedB_ultra_both' depends on axioms: [propext, Classical.choice, Quot.sound]
