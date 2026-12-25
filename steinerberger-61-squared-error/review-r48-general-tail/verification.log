@@ -1,0 +1,3 @@
+Independent strict replay; exact source hashes in SOURCE-SHA256SUMS.
+LargePowerAggregateTailGeneral: exit 0
+'SineLargePower.large_power_aggregate_tail_general' depends on axioms: [propext, Classical.choice, Quot.sound]

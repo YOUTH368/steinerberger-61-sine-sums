@@ -2313,3 +2313,6 @@ R47 adds an actual full normalized Fourier-weight logarithmic sum bound ≤ 663/
 
 ### R48: sharper fifth-denominator phase-three margin
 The exact trigonometric bound |phaseSeven(rπ/5)|≤13/8 for every natural r and the resulting strengthened scalar phase-three margin (>3×10⁻⁶ under the revised sharp fifth-denominator/tail hypothesis and the weaker J=1/3 lower bounds) independently passed strict Lean (two source modules, four standard-axiom checkpoints). This is a narrower potential route to actual normalized quartic phase separation without the heavy ultra-prefix certificate. The remaining actual canonical grid/limit hypotheses have not yet been discharged in Lean; the scalar margin is not the final sequence nonconvergence theorem.
+
+### R48: flexible exponent aggregate denominator tail
+One exact independently strict Lean module proves summability and the totient-weighted aggregate denominator tail with any exponent 1<r≤2n under the displayed nonnegative pointwise majorant. This is a conditional analytic estimate with actual full denominator weights, not a complete higher-power oscillation theorem.

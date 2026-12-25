@@ -831,3 +831,4 @@ run -o "$d/LargePowerGenericCosineTail.olean" "$d/LargePowerGenericCosineTail.le
 run -o "$d/LargePowerSixLogSum.olean" "$d/LargePowerSixLogSum.lean"
 run -o "$d/PhaseSevenQ5Sharp.olean" "$d/PhaseSevenQ5Sharp.lean"
 run -o "$d/PhaseThreeWeakSharpMargin.olean" "$d/PhaseThreeWeakSharpMargin.lean"
+run -o "$d/LargePowerAggregateTailGeneral.olean" "$d/LargePowerAggregateTailGeneral.lean"
