@@ -1,0 +1,8 @@
+QuarticCoherentFactorial.exit
+0
+
+QuarticCoherentFactorial.log
+'QuarticProfiniteTransfer.modulus_last_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.coherentNatR43_tendsto_of_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.coherentGrid_factorial_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticProfiniteTransfer.coherentGrid_factorial_last' depends on axioms: [propext, Classical.choice, Quot.sound]

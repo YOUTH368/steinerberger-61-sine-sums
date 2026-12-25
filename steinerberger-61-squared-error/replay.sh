@@ -795,3 +795,8 @@ run -o "$d/NormalizedQuarticCoarseRealRow14.olean" "$d/NormalizedQuarticCoarseRe
 run -o "$d/NormalizedQuarticCoarseFastRow15.olean" "$d/NormalizedQuarticCoarseFastRow15.lean"
 run -o "$d/NormalizedQuarticCoarseRealRow15.olean" "$d/NormalizedQuarticCoarseRealRow15.lean"
 run -o "$d/NormalizedQuarticActualSumUnconditional.olean" "$d/NormalizedQuarticActualSumUnconditional.lean"
+run -o "$d/NormalizedQuarticPhaseSeven.olean" "$d/NormalizedQuarticPhaseSeven.lean"
+run -o "$d/NormalizedQuarticPhaseThreeMargin.olean" "$d/NormalizedQuarticPhaseThreeMargin.lean"
+run -o "$d/WeightedTotientTannery.olean" "$d/WeightedTotientTannery.lean"
+run -o "$d/NormalizedQuarticExcessProxyGap.olean" "$d/NormalizedQuarticExcessProxyGap.lean"
+run -o "$d/QuarticCoherentFactorial.olean" "$d/QuarticCoherentFactorial.lean"

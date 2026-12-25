@@ -1,0 +1,21 @@
+NormalizedQuarticPhaseSeven: exit 0
+'NormalizedQuarticGap.phaseSeven_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseSeven_q2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseSeven_q3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseSeven_q4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseSeven_q5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseSeven_q6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseSeven_q7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseSeven_q8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticPhaseThreeMargin: exit 0
+'NormalizedQuarticGap.maxPhaseThreeMargin_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.maxPhaseThreeGap_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.max_phase_three_gap_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WeightedTotientTannery: exit 0
+'NormalizedQuarticGap.weighted_totient_tsum_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticExcessProxyGap: exit 0
+'NormalizedQuarticGap.proxy_origin_upper_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.normalized_maxLP_proxy_gap_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
