@@ -686,3 +686,6 @@ run -o "$d/NormalizedQuarticCoarseFineMeshData.olean" "$d/NormalizedQuarticCoars
 run -o "$d/NormalizedQuarticFixedDyadicCombine.olean" "$d/NormalizedQuarticFixedDyadicCombine.lean"
 run -o "$d/NormalizedQuarticOriginScalarLipschitz.olean" "$d/NormalizedQuarticOriginScalarLipschitz.lean"
 run -o "$d/UniformUltraBTransferDirect.olean" "$d/UniformUltraBTransferDirect.lean"
+run -o "$d/NormalizedQuarticOriginScalarScaled.olean" "$d/NormalizedQuarticOriginScalarScaled.lean"
+run -o "$d/NormalizedQuarticOriginLipschitzWeighted.olean" "$d/NormalizedQuarticOriginLipschitzWeighted.lean"
+run -o "$d/NormalizedQuarticOriginLocalIntegral.olean" "$d/NormalizedQuarticOriginLocalIntegral.lean"

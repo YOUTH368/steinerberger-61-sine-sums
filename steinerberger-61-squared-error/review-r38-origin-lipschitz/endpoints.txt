@@ -1,0 +1,15 @@
+NormalizedQuarticOriginScalarScaled.lean: exit 0
+'NormalizedQuarticGap.originScalar_relative_difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginLipschitzWeighted.lean: exit 0
+'NormalizedQuarticGap.originProfile_abs_le_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.originProfile_relative_difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginLocalIntegral.lean: exit 0
+'NormalizedQuarticGap.originWeightedAbsFourth_intervalIntegrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormalizedQuarticGap.originProfile_continuousOn_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.originWeightedFourth_intervalIntegrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
