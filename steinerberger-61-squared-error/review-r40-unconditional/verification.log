@@ -1,0 +1,8 @@
+Final strict independent exit 0
+'SineResonance.actualQuartic_all_coarse_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_origin_middle_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_origin_first_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuarticRawFirstMoment_eventually_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_normalized_sum_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_normalized_sum_limsup_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualQuartic_normalized_sum_empirical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

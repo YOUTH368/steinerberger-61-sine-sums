@@ -1,0 +1,19 @@
+Actual target verified at definition level: n*sum-budget periodic BL between genuine normalized fourth power centered sine error measure and genuine normalized rational atomic target.
+row 0: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 1: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 2: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 3: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 4: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 5: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 6: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 7: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 8: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 9: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 10: 17 distinct literal by-decide Horner point claims, wrapper exact matching node, statuses {'prior-independent': 17}
+row 11: one complete Fin17 by-decide Horner row, wrapper exact matching node
+row 12: one complete Fin17 old-fast by-decide row, wrapper exact matching node
+row 13: one complete Fin17 old-fast by-decide row, wrapper exact matching node
+row 14: one complete Fin17 old-fast by-decide row, wrapper exact matching node
+row 15: one complete Fin17 old-fast by-decide row, wrapper exact matching node
+Point coverage: 11×17 explicit named Horner + 17 Horner whole row + 4×17 old-fast whole rows = 272 exact claimed nodes. Each j∈[0,15],i∈[0,16] occurs exactly once in assembled RealRow family. No gaps or duplicate node names in live DAG.
+Lexical source audit all 454 own-module closure files: no actual sorry/admit/sorryAx/native_decide/unsafe/implemented_by/extern/trustLevel/axiom declaration tokens (comments stripped). This is not equivalent to kernel replay.
