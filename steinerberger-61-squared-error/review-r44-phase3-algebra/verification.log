@@ -1,0 +1,11 @@
+PhaseSevenPeriod: exit 0
+'SineResonance.phaseSeven_add_nat_mul_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseThreeFiniteWeighted: exit 0
+'NormalizedQuarticGap.phaseThreeWeighted_abs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseThreeWeighted_q2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseThreeWeighted_q3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseThreeFiniteExcess: exit 0
+'NormalizedQuarticGap.phaseThreeExcessWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseThreeWeighted_abs_le_excess' depends on axioms: [propext, Classical.choice, Quot.sound]

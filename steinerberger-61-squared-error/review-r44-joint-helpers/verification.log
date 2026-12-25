@@ -1,0 +1,6 @@
+MetricShadowTransfer: exit 0
+'SineResonance.tendsto_of_metric_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ThreePointGeometry: exit 0
+'SineResonance.threePoint_determinant_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.threePoint_not_affine_line' depends on axioms: [propext, Classical.choice, Quot.sound]

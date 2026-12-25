@@ -1,0 +1,13 @@
+LargePowerWeightScaling: exit 0
+'SineLargePower.qWeight_scaled_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.qWeightMass_scaled_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.actual_large_power_weight_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerAggregateTail: exit 0
+'SineLargePower.large_power_aggregate_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerEightScalarMargin: exit 0
+'SineLargePower.large_power_eight_scalar_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerEightLP: exit 0
+'SineLargePower.large_power_eight_normalized_maxLP_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

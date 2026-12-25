@@ -1,0 +1,12 @@
+LargePowerWeightRatioBounds: exit 0
+'SineLargePower.contraction_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.large_power_weight_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerScalarBounds: exit 0
+'SineLargePower.large_power_error_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerNormalizedMaxScalar: exit 0
+'SineLargePower.large_power_scalar_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerNormalizedMaxLP: exit 0
+'SineLargePower.large_power_normalized_maxLP_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
