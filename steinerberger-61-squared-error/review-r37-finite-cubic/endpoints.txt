@@ -1,0 +1,8 @@
+UniformFiniteUltraPrefix.lean: exit 0
+'NormalizedQuarticGap.uniform_prefix_cubic_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformFiniteUltraJ2.lean: exit 0
+'NormalizedQuarticGap.strongJ2_truncated_cube_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformFiniteUltraJ3.lean: exit 0
+'NormalizedQuarticGap.strongJ3_truncated_cube_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

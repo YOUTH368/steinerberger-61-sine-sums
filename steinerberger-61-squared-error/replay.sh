@@ -673,3 +673,6 @@ run -o "$d/NormalizedQuarticFixedCorrectionRecurrence.olean" "$d/NormalizedQuart
 run -o "$d/NormalizedQuarticFixedDyadicInputs.olean" "$d/NormalizedQuarticFixedDyadicInputs.lean"
 run -o "$d/NormalizedQuarticOriginProfile.olean" "$d/NormalizedQuarticOriginProfile.lean"
 run -o "$d/NormalizedQuarticFixedScalarPoint.olean" "$d/NormalizedQuarticFixedScalarPoint.lean"
+run -o "$d/UniformFiniteUltraPrefix.olean" "$d/UniformFiniteUltraPrefix.lean"
+run -o "$d/UniformFiniteUltraJ2.olean" "$d/UniformFiniteUltraJ2.lean"
+run -o "$d/UniformFiniteUltraJ3.olean" "$d/UniformFiniteUltraJ3.lean"
