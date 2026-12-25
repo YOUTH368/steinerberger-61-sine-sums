@@ -414,3 +414,7 @@ The [full Q3]( steinerberger-61-squared-error/NormalizedQuarticFullCubicQ3.lean)
 
 
 **Sixth-power conditional normalized max-budget gap (R44).** [LargePowerSixScalarMargin.lean](steinerberger-61-squared-error/LargePowerSixScalarMargin.lean) and [LargePowerSixLP.lean](steinerberger-61-squared-error/LargePowerSixLP.lean) verify the exact positive scalar and finite LP comparison for p=6 with explicit gap (P·W₃⁵/50000)/M under the stated genuine analytical coefficient, mass, tail, phase and normalization hypotheses. Two more exact independently strict source-replayed modules, two standard-axiom endpoints. Actual sixth-power Fourier coefficient and limit transfer remain to be formalized; these conditional certificates are not an unconditional actual p=6 theorem.
+
+
+### Actual quartic phase-three components (R45/R46)
+Independent strict Lean replay verifies the exact limit of the canonical raw first moment as the totient-weighted denominator series, the truncated third-phase correction and its absolute excess bound, its exact actual finite Fourier-prefix/grid bridge, and the total canonical grid excess bound for N ≥ 9. These are actual Fourier/profile statements, not just scalar LP inputs. The final separation of normalized phase-three limit points is not established by this snapshot. Four modules, eleven standard-axiom checkpoints; exact source manifest and replay log under `review-r46-phase3-actual/`.
