@@ -829,3 +829,5 @@ run -o "$d/LargePowerSignedScalarConstants.olean" "$d/LargePowerSignedScalarCons
 run -o "$d/NormalizedQuarticPhaseThreeArbitraryGridProxyTransfer.olean" "$d/NormalizedQuarticPhaseThreeArbitraryGridProxyTransfer.lean"
 run -o "$d/LargePowerGenericCosineTail.olean" "$d/LargePowerGenericCosineTail.lean"
 run -o "$d/LargePowerSixLogSum.olean" "$d/LargePowerSixLogSum.lean"
+run -o "$d/PhaseSevenQ5Sharp.olean" "$d/PhaseSevenQ5Sharp.lean"
+run -o "$d/PhaseThreeWeakSharpMargin.olean" "$d/PhaseThreeWeakSharpMargin.lean"

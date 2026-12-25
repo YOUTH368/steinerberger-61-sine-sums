@@ -1,0 +1,7 @@
+PhaseSevenQ5Sharp: independent strict exit 0
+'NormalizedQuarticGap.phaseSeven_q5_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseThreeWeakSharpMargin: independent strict exit 0
+'NormalizedQuarticGap.phaseThreeWeakSharpMargin_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phaseThreeWeakSharpGap_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.phase_three_weak_sharp_gap_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

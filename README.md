@@ -432,3 +432,7 @@ Two additional exact modules passed independent strict replay (four standard-axi
 
 
 R47 adds an actual full normalized Fourier-weight logarithmic sum bound ≤ 663/1000 for every q≥2 (`fullResWeight_log_bound_six`), independently strict Lean with standard axioms. This is a p=6 analytic ingredient, not the full actual p=6 signed coefficient or nonconvergence theorem.
+
+
+### R48: sharper fifth-denominator phase-three margin
+The exact trigonometric bound |phaseSeven(rπ/5)|≤13/8 for every natural r and the resulting strengthened scalar phase-three margin (>3×10⁻⁶ under the revised sharp fifth-denominator/tail hypothesis and the weaker J=1/3 lower bounds) independently passed strict Lean (two source modules, four standard-axiom checkpoints). This is a narrower potential route to actual normalized quartic phase separation without the heavy ultra-prefix certificate. The remaining actual canonical grid/limit hypotheses have not yet been discharged in Lean; the scalar margin is not the final sequence nonconvergence theorem.
