@@ -1,0 +1,15 @@
+LargePowerGenericCosineCore: independent strict exit 0
+'SineLargePower.genPowerCosine_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.genPowerCosine_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.reciprocal_power_integral_Ioi_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.genPowerCosine_core_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerMixtureEnvelopeFallback: independent strict exit 0
+'SineLargePower.fullResProfile_log_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.fullResProfile_far_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerSignedScalarConstants: independent strict exit 0
+'SineLargePower.exp_neg_large_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.exp_neg_seven_halves_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.exp_neg_twentyfive_eighths_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.signed_cosine_tail_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]

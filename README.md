@@ -422,3 +422,6 @@ Independent strict Lean replay verifies the exact limit of the canonical raw fir
 
 ### Higher even powers: exact scalar profile and denominator-weight bounds (R46)
 Four independently strict modules establish factorial scalar profile integral bounds, including the sharper bounds (3/10)n! for n ≥ 7 and (51/200)n! for n=5 or 6, the actual scalar logarithmic envelope, and the full normalized denominator weight bound (13/20)/k² for q≥2 and k>0. These are rigorous components of the higher-power analytic transfer; they do not establish actual higher-power oscillation or the full normalized BL limit. Six standard-axiom checkpoints; exact replay under `review-r46-large-power-scalar/`.
+
+
+R46 follow-up: exact actual full normalized resonant mixture log and far envelopes, |H_q(y)| ≤ max(−log|y|−2,1) and ≤1/|y| for q>0 and y≠0, are now independently strict Lean, together with generic signed cosine integrability/core bounds and exact scalar signed-tail constants (three modules, ten standard checkpoints). The actual signed coefficient and full higher-power nonconvergence are not established by these ingredients.
