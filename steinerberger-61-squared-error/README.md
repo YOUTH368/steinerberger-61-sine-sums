@@ -2306,3 +2306,6 @@ R46 follow-up: exact actual full normalized resonant mixture log and far envelop
 
 ### R47 independent finite-grid transfer and signed-integral lower bound
 Two additional exact modules passed independent strict replay (four standard-axiom checkpoints). The phase-three theorem transfers explicit finite-grid phase/probability/total-mass and proxy bounds to the actual normalized quartic LP comparison; the displayed hypotheses are not silently discharged. The generic higher-power signed-integral theorem combines its logarithmic core with exact middle and far-tail lower bounds under the stated envelope/integrability assumptions. The canonical all-frequency phase separation and actual higher-power positive signed coefficient are not established by these two modules alone.
+
+
+R47 adds an actual full normalized Fourier-weight logarithmic sum bound ≤ 663/1000 for every q≥2 (`fullResWeight_log_bound_six`), independently strict Lean with standard axioms. This is a p=6 analytic ingredient, not the full actual p=6 signed coefficient or nonconvergence theorem.

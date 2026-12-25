@@ -828,3 +828,4 @@ run -o "$d/LargePowerMixtureEnvelopeFallback.olean" "$d/LargePowerMixtureEnvelop
 run -o "$d/LargePowerSignedScalarConstants.olean" "$d/LargePowerSignedScalarConstants.lean"
 run -o "$d/NormalizedQuarticPhaseThreeArbitraryGridProxyTransfer.olean" "$d/NormalizedQuarticPhaseThreeArbitraryGridProxyTransfer.lean"
 run -o "$d/LargePowerGenericCosineTail.olean" "$d/LargePowerGenericCosineTail.lean"
+run -o "$d/LargePowerSixLogSum.olean" "$d/LargePowerSixLogSum.lean"

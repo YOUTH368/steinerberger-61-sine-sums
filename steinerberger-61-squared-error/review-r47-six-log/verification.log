@@ -1,0 +1,2 @@
+LargePowerSixLogSum: independent strict exit 0
+'SineLargePower.fullResWeight_log_bound_six' depends on axioms: [propext, Classical.choice, Quot.sound]
