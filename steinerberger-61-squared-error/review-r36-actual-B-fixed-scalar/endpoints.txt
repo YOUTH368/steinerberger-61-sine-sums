@@ -1,0 +1,57 @@
+StrongCubicGrid.lean: exit 0
+
+RadixConvolution.lean: exit 0
+'NormalizedQuarticBox.coeff_eq_radixDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.radix_convolution_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.radix_convolution_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformCubeGrid.lean: exit 0
+'NormalizedQuarticBox.uniformGrid_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.uniformGrid_radix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformCubeTables.lean: exit 0
+
+UniformCubeAnchors.lean: exit 0
+'NormalizedQuarticBox.uniformBox2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.uniformBox2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.uniformBox2_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.uniformBox2_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.uniformBox3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.uniformBox3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.uniformBox3_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticBox.uniformBox3_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformCubeFloor.lean: exit 0
+'NormalizedQuarticBox.strongBand_interval_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformCubeWeight.lean: exit 0
+'NormalizedQuarticGap.fullResWeight_q2_strong_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformCubeFinite.lean: exit 0
+'NormalizedQuarticBox.uniform_finite_cubic_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformCubeActual.lean: exit 0
+'NormalizedQuarticGap.uniform_full_cubic_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformCubeBLower.lean: exit 0
+'NormalizedQuarticGap.actualB_two_ultra_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.actualB_three_ultra_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticFixedCorrection.lean: exit 0
+'NormalizedQuarticGap.fixedCorrectionPoly_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedCorrection_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticFixedCorrectionRecurrence.lean: exit 0
+'NormalizedQuarticGap.fixedCorrectionRecState_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedCorrectionRecPoly_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticFixedDyadicInputs.lean: exit 0
+'NormalizedQuarticGap.fixedDyadic_mantissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedDyadic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginProfile.lean: exit 0
+'NormalizedQuarticGap.originProfile_prefix_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticFixedScalarPoint.lean: exit 0
+'NormalizedQuarticGap.fixedScalarNear_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedScalarFar_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
