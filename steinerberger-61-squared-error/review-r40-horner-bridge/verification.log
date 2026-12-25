@@ -1,0 +1,28 @@
+NormalizedQuarticHomogeneousHorner: exit 0
+'NormalizedQuarticGap.homHornerState_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.homHornerFixedScaled_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticHornerCoefficients: exit 0
+'NormalizedQuarticGap.correctionHornerCoeff_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.logHornerCoeff_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticHornerPolynomials: exit 0
+'NormalizedQuarticGap.fixedCorrectionHorner_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedLogUnitHorner_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedLogDyadicHorner_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticHornerKernelPoint: exit 0
+NormalizedQuarticOriginScalarPolynomialError: exit 0
+'NormalizedQuarticGap.originScalar_polynomial_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticHornerNearThin: exit 0
+'NormalizedQuarticGap.fixedScalarNearHorner_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticHornerModeThin: exit 0
+'NormalizedQuarticGap.fixedModeScalarHorner_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticFixedModeScalarThin: exit 0
+'NormalizedQuarticGap.fixedModeScalar_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticFixedOriginPrefix: exit 0
+'NormalizedQuarticGap.fixedOriginPrefix_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedActualOrigin_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticHornerPrefixPoint: exit 0
+'NormalizedQuarticGap.fixedOriginPrefixHorner_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedActualOriginHorner_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.coarsePointHorner_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticHornerKernelPointBridge: exit 0
+'NormalizedQuarticGap.kernelCoarsePointHorner_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]

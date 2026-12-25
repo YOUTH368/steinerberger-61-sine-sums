@@ -1,0 +1,25 @@
+NormalizedQuarticCoarsePointBound: exit 0
+'NormalizedQuarticGap.coarsePoint_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticCoarseFineRounding: exit 0
+'NormalizedQuarticGap.coarseFine_rounding' depends on axioms: [propext, Quot.sound]
+'NormalizedQuarticGap.coarseFineCap_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticCoarseFineMeshBridge: exit 0
+'NormalizedQuarticGap.coarseFineMeshBand_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.coarseFineMeshWhole_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticCoarseFineReal: exit 0
+'NormalizedQuarticGap.coarsePointReal_of_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.coarseFine_actual_cell_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.coarseFine_actual_middle_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormalizedQuarticCoarseFineFinalRealTransfer: exit 0
+'SineResonance.actualQuarticRawFirstMoment_eventually_small_of_coarse_real_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_normalized_sum_distinct_of_coarse_real_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_normalized_sum_limsup_gap_of_coarse_real_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.actualQuartic_normalized_sum_empirical_gap_of_coarse_real_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
