@@ -1,0 +1,10 @@
+NormalizedQuarticCoarseFineMeshData.lean: exit 0
+'NormalizedQuarticGap.coarseFineRowSum_eq' depends on axioms: [propext]
+'NormalizedQuarticGap.coarseFineTotalCap' depends on axioms: [propext]
+
+NormalizedQuarticFixedDyadicCombine.lean: exit 0
+'NormalizedQuarticGap.fixedDyadic_input_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.fixedDyadic_input_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginScalarLipschitz.lean: exit 0
+'NormalizedQuarticGap.actualProfile_positive_difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
