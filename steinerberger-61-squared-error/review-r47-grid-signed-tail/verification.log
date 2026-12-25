@@ -1,0 +1,10 @@
+stein61-neutral-r47-phase3-lp
+NormalizedQuarticPhaseThreeArbitraryGridProxyTransfer: independent strict exit 0
+'SineResonance.actual_grid_phase_three_gap_of_proxy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+stein61-neutral-r47-fast-tail
+LargePowerGenericCosineTail: independent strict exit 0
+'SineLargePower.genPowerCosine_mid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.genPowerCosine_far_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.genPowerCosine_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+

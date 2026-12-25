@@ -425,3 +425,7 @@ Four independently strict modules establish factorial scalar profile integral bo
 
 
 R46 follow-up: exact actual full normalized resonant mixture log and far envelopes, |H_q(y)| ≤ max(−log|y|−2,1) and ≤1/|y| for q>0 and y≠0, are now independently strict Lean, together with generic signed cosine integrability/core bounds and exact scalar signed-tail constants (three modules, ten standard checkpoints). The actual signed coefficient and full higher-power nonconvergence are not established by these ingredients.
+
+
+### R47 independent finite-grid transfer and signed-integral lower bound
+Two additional exact modules passed independent strict replay (four standard-axiom checkpoints). The phase-three theorem transfers explicit finite-grid phase/probability/total-mass and proxy bounds to the actual normalized quartic LP comparison; the displayed hypotheses are not silently discharged. The generic higher-power signed-integral theorem combines its logarithmic core with exact middle and far-tail lower bounds under the stated envelope/integrability assumptions. The canonical all-frequency phase separation and actual higher-power positive signed coefficient are not established by these two modules alone.
