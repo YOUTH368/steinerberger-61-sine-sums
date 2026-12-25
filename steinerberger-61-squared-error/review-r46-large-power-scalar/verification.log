@@ -1,0 +1,13 @@
+LargePowerScalarMoments: independent strict exit 0
+'SineLargePower.scalar_integral_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.scalar_integral_factorial_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerSixScalarMoments: independent strict exit 0
+'SineLargePower.scalar_integral_factorial_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerScalarEnvelope: independent strict exit 0
+'SineLargePower.log_two_pi_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineLargePower.scalar_profile_log_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LargePowerSixWeightBound: independent strict exit 0
+'SineLargePower.fullResWeight_reciprocal_six' depends on axioms: [propext, Classical.choice, Quot.sound]

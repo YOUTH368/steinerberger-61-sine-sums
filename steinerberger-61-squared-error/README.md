@@ -2295,3 +2295,7 @@ The [full Q3]( NormalizedQuarticFullCubicQ3.lean) and [full Q2]( NormalizedQuart
 
 ### Actual quartic phase-three components (R45/R46)
 Independent strict Lean replay verifies the exact limit of the canonical raw first moment as the totient-weighted denominator series, the truncated third-phase correction and its absolute excess bound, its exact actual finite Fourier-prefix/grid bridge, and the total canonical grid excess bound for N ≥ 9. These are actual Fourier/profile statements, not just scalar LP inputs. The final separation of normalized phase-three limit points is not established by this snapshot. Four modules, eleven standard-axiom checkpoints; exact source manifest and replay log under `review-r46-phase3-actual/`.
+
+
+### Higher even powers: exact scalar profile and denominator-weight bounds (R46)
+Four independently strict modules establish factorial scalar profile integral bounds, including the sharper bounds (3/10)n! for n ≥ 7 and (51/200)n! for n=5 or 6, the actual scalar logarithmic envelope, and the full normalized denominator weight bound (13/20)/k² for q≥2 and k>0. These are rigorous components of the higher-power analytic transfer; they do not establish actual higher-power oscillation or the full normalized BL limit. Six standard-axiom checkpoints; exact replay under `review-r46-large-power-scalar/`.

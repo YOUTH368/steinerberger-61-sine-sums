@@ -819,3 +819,7 @@ run -o "$d/NormalizedQuarticFirstDenominatorLimitExact.olean" "$d/NormalizedQuar
 run -o "$d/NormalizedQuarticTruncatedPhaseThree.olean" "$d/NormalizedQuarticTruncatedPhaseThree.lean"
 run -o "$d/QuarticFiniteDenominatorPhaseThree.olean" "$d/QuarticFiniteDenominatorPhaseThree.lean"
 run -o "$d/QuarticPhaseThreeExcessAggregate.olean" "$d/QuarticPhaseThreeExcessAggregate.lean"
+run -o "$d/LargePowerScalarMoments.olean" "$d/LargePowerScalarMoments.lean"
+run -o "$d/LargePowerSixScalarMoments.olean" "$d/LargePowerSixScalarMoments.lean"
+run -o "$d/LargePowerScalarEnvelope.olean" "$d/LargePowerScalarEnvelope.lean"
+run -o "$d/LargePowerSixWeightBound.olean" "$d/LargePowerSixWeightBound.lean"
