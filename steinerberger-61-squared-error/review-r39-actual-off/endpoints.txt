@@ -1,0 +1,33 @@
+WeightedEvenScale.lean: exit 0
+'NormalizedQuarticGap.weightedEvenScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WeightedEvenScaleCap.lean: exit 0
+'NormalizedQuarticGap.weightedEvenScale_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticWeightedScalarPos.lean: exit 0
+'NormalizedQuarticGap.scalarWeighted_positive_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticWeightedScalarScaleExact.lean: exit 0
+'NormalizedQuarticGap.scalarProfile_weighted_L4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticAllFirstDenomLimits.lean: exit 0
+'NormalizedQuarticGap.truncatedFirst_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticActualFirstGridBridge.lean: exit 0
+'NormalizedQuarticGap.truncatedFirst_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedFirst_grid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.canonicalQuarticRawFirstMoment_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+NormalizedQuarticFirstOffCombined.lean: exit 0
+'SineResonance.canonicalQuarticRawFirstMoment_off_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.canonicalQuarticRawFirstMoment_eventually_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SineResonance.scalarWeightedQuartic_le_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualRawMoment_off_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualRawMoment_off_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualRawMoment_off_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualFirst_denominator_off_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineResonance.actualRawMoment_eventually_small_of_origin' depends on axioms: [propext, Classical.choice, Quot.sound]

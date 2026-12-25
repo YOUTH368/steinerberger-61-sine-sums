@@ -1,0 +1,13 @@
+# Exact independent replay of actual off-origin moment estimates
+
+Seven exact fresh sources, 235-source closure (228 exact earlier independently built artifacts), warnings-as-errors, all exit 0, 16 printed standard-axiom endpoints. Source manifest db458dc6dc12c039bc3e321773565ebefdba7b11708ca7caa6ccd040e727c4a7; closure 0c46c6c78f9c210257ccf4d7d0f2486189425ec96e85958ef808f9bdd55c4af6; new artifacts 05d6304157743faf0bdf59f98b4adeed02fd6ec235194b372c12fc3790686470; receipt ea191698b3a3a502a624670c24dd980024c4ae75a39ba369538882572832c9cb. Genuine scalar weighted fourth moment ≤1/5; actual denominator-specific DCT and exact finite grid denominator decomposition; actual finite off contribution nonnegative ≤1/50000, full actual off sum summable and bounded by same constant. Eventual actual total≤0.0012 follows conditional only on actual origin first moment<59/50000. Not a full unconditional sum-budget nonconvergence theorem. AI-assisted; not human peer review.
+
+```
+9aeffecba9cc1aacfd5495c0a1a3868359813e16bbb23ed3219d19ed86fd0edd  WeightedEvenScale.lean
+dc36b67764d803ee2b793cc1328e1b03ca1b24ecf2403e1b1b240d66e13b3ce0  WeightedEvenScaleCap.lean
+7720f96744a051993ccc3fa2ef44aa17d1c5531401c907eefd1a46d57541e1fc  NormalizedQuarticWeightedScalarPos.lean
+e1cee33ff206eee30a2c9f3010c9c5c5607706fc4af8e262a5cb54bea6f94e94  NormalizedQuarticWeightedScalarScaleExact.lean
+6e38257b8653f53ab596d0ad8877d53535e8b0b5ea6bf64b6396c425ced14538  NormalizedQuarticAllFirstDenomLimits.lean
+cfd3ea25b87f2596c3c62942a6e8889d7a5e04219a939eed5710490ea78c6252  NormalizedQuarticActualFirstGridBridge.lean
+5c43c6336df7c81b4caa6cb063f8e929d6492b5fd282aca7c0cc845f503614c7  NormalizedQuarticFirstOffCombined.lean
+```
