@@ -1,0 +1,43 @@
+NormalizedQuarticOriginNearScalarOnly.lean: exit 0
+'NormalizedQuarticGap.actualScaledScalar_near_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.originLogCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginGenericWeightedEnvelope.lean: exit 0
+'NormalizedQuarticGap.weighted_real_series_abs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.weighted_real_series_abs_bound_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginNearViaGeneric.lean: exit 0
+'NormalizedQuarticGap.originProfile_near_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginFullWeightedInt.lean: exit 0
+'NormalizedQuarticGap.fullResWeightedFourth_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginMomentIntegrable.lean: exit 0
+'NormalizedQuarticGap.originWeighted_positive_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.originWeighted_intervalIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginGenericScaleLite.lean: exit 0
+'NormalizedQuarticGap.weightedFourth_even_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginMomentScaleActual.lean: exit 0
+'NormalizedQuarticGap.actualFirst_one_eq_originIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginScalarTailOnly.lean: exit 0
+'NormalizedQuarticGap.actualScaledScalar_sharper_tail_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticOriginTailViaGeneric.lean: exit 0
+'NormalizedQuarticGap.originProfile_sharper_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticWeightedSharperFar.lean: exit 0
+'NormalizedQuarticGap.weightedQuartic_far_cap_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalizedQuarticWeightedSharperCombine.lean: exit 0
+'NormalizedQuarticGap.weightedQuartic_whole_from_sharper_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+NormalizedQuarticOriginActualMiddleCap.lean: exit 0
+'NormalizedQuarticGap.actualFirst_one_from_middle_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormalizedQuarticGap.truncatedFirst_one_eventually_from_middle_16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
