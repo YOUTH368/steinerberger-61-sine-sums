@@ -676,3 +676,4 @@ run -o "$d/NormalizedQuarticFixedScalarPoint.olean" "$d/NormalizedQuarticFixedSc
 run -o "$d/UniformFiniteUltraPrefix.olean" "$d/UniformFiniteUltraPrefix.lean"
 run -o "$d/UniformFiniteUltraJ2.olean" "$d/UniformFiniteUltraJ2.lean"
 run -o "$d/UniformFiniteUltraJ3.olean" "$d/UniformFiniteUltraJ3.lean"
+run -o "$d/NormalizedQuarticWeighted64MeshData.olean" "$d/NormalizedQuarticWeighted64MeshData.lean"
